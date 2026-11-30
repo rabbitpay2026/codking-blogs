@@ -1,0 +1,230 @@
+---
+title: "Courier NDR Reason Codes: Reading Them, and Not Believing All of Them"
+sidebarTitle: "NDR Reason Codes"
+description: "An NDR code is a claim made by the person who failed the delivery. Here is what each family of codes plausibly means, what else it could mean, and how to audit the ones you cannot act on."
+mode: "custom"
+public: true
+isPublic: true
+hideFooterPagination: true
+tag: "COD & RTO"
+---
+
+<div className="ck-shell">
+  <a href="/blog" className="ck-back">← All articles</a>
+
+  <div className="ck-head">
+    <div className="ck-eyebrow">COD & RTO · November 2026</div>
+    <h1 className="ck-title">Courier NDR Reason Codes: Reading Them, and Not Believing All of Them</h1>
+    <div className="ck-readtime">13 minutes read</div>
+  </div>
+
+  <div className="ck-layout">
+    <div className="ck-col-left">
+      <div className="ck-sticky">
+        <div className="ck-author-mount" data-category="COD & RTO" data-slug="courier-ndr-reason-codes" />
+
+        <div className="ck-navlabel" style={{marginTop:'32px',paddingTop:'24px',borderTop:'1px solid var(--ck-border)'}}>COD & RTO</div>
+
+        <div className="ck-nav">
+          <a href="/blog/courier-ndr-reason-codes" className="is-current">NDR Reason Codes</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange vs Refund</a>
+          <a href="/blog/cod-returns-qc-restocking">Returns QC & Restocking</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging & Damage</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 & Tier-3 COD</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing & Returns</a>
+          <a href="/blog/cod-fraud-repeat-offenders">Fraud & Repeat Refusers</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Payments & Pricing</div>
+
+        <div className="ck-nav">
+          <a href="/blog/prepaid-incentive-design">Prepaid Incentive Design</a>
+          <a href="/blog/courier-weight-disputes">Weight Disputes</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid</a>
+          <a href="/blog/partial-cod-payment-advance-amount">COD Advance Amount</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycle</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Tooling & Checkout</div>
+
+        <div className="ck-nav">
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Choosing a COD App</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Checkout vs COD Form</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-col-main">
+      <div className="ck-cover ck-cover--rto" style={{background:'#F1ECFF','--ck-cover-fg':'#2A1E5C','--ck-cover-accent':'#734DFF',aspectRatio:'2 / 1'}}><div className="ck-cover-art"><svg viewBox="0 0 640 340" style={{width:'100%',height:'auto',display:'block'}} xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A diagram in two parts. The top row traces how an NDR code is produced: the rider closes an attempt, picks from a short list in the delivery app, the courier maps it to a status, the aggregator normalises it, and it lands in your dashboard. The bottom row sorts the arriving code into three owners — buyer side, address side and courier side — each with its own action and the evidence that confirms it."><g fontFamily="system-ui, sans-serif"><text x="16" y="22" fontSize="12" fontWeight="600" fill="#734DFF" letterSpacing="1.1">A CODE IS FOUR TRANSLATIONS AWAY FROM THE DOORSTEP</text><line x1="16" y1="32" x2="624" y2="32" stroke="#DCD2FF" strokeWidth="1" /><rect x="16" y="46" width="108" height="42" rx="7" fill="#FFFFFF" stroke="#734DFF" strokeWidth="2" /><text x="28" y="64" fontSize="11" fontWeight="700" fill="#3613B6">DOORSTEP</text><text x="28" y="79" fontSize="11" fill="#667085">what happened</text><path d="M124 67 L146 67" stroke="#734DFF" strokeWidth="1.5" /><path d="M146 67 L139 63 L139 71 Z" fill="#734DFF" /><rect x="148" y="46" width="108" height="42" rx="7" fill="#FFFFFF" stroke="#DCD2FF" strokeWidth="1.5" /><text x="160" y="64" fontSize="11" fontWeight="700" fill="#3613B6">RIDER APP</text><text x="160" y="79" fontSize="11" fill="#667085">a short dropdown</text><path d="M256 67 L278 67" stroke="#734DFF" strokeWidth="1.5" /><path d="M278 67 L271 63 L271 71 Z" fill="#734DFF" /><rect x="280" y="46" width="108" height="42" rx="7" fill="#FFFFFF" stroke="#DCD2FF" strokeWidth="1.5" /><text x="292" y="64" fontSize="11" fontWeight="700" fill="#3613B6">COURIER</text><text x="292" y="79" fontSize="11" fill="#667085">own code set</text><path d="M388 67 L410 67" stroke="#734DFF" strokeWidth="1.5" /><path d="M410 67 L403 63 L403 71 Z" fill="#734DFF" /><rect x="412" y="46" width="108" height="42" rx="7" fill="#FFFFFF" stroke="#DCD2FF" strokeWidth="1.5" /><text x="424" y="64" fontSize="11" fontWeight="700" fill="#3613B6">AGGREGATOR</text><text x="424" y="79" fontSize="11" fill="#667085">normalised</text><path d="M520 67 L542 67" stroke="#734DFF" strokeWidth="1.5" /><path d="M542 67 L535 63 L535 71 Z" fill="#734DFF" /><rect x="544" y="46" width="80" height="42" rx="7" fill="#F1ECFF" stroke="#734DFF" strokeWidth="2" /><text x="556" y="64" fontSize="11" fontWeight="700" fill="#3613B6">YOUR NDR</text><text x="556" y="79" fontSize="11" fill="#667085">one label</text><text x="16" y="112" fontSize="11" fill="#667085">Detail is lost at every arrow, and only the first box saw the door.</text><line x1="16" y1="126" x2="624" y2="126" stroke="#DCD2FF" strokeWidth="1" /><text x="16" y="150" fontSize="12" fontWeight="600" fill="#734DFF" letterSpacing="1.1">SO SORT BY WHO OWNS THE FIX, NOT BY THE WORDING</text><rect x="16" y="166" width="190" height="104" rx="7" fill="#FFFFFF" stroke="#734DFF" strokeWidth="2" /><text x="30" y="186" fontSize="11" fontWeight="700" fill="#3613B6">BUYER SIDE</text><text x="30" y="204" fontSize="11" fill="#111111">not available · refused</text><text x="30" y="220" fontSize="11" fill="#111111">cash not ready · later</text><line x1="30" y1="230" x2="192" y2="230" stroke="#DCD2FF" strokeWidth="1" /><text x="30" y="246" fontSize="11" fill="#667085">Act: reach the buyer,</text><text x="30" y="262" fontSize="11" fill="#667085">re-confirm, then reattempt</text><rect x="225" y="166" width="190" height="104" rx="7" fill="#FFFFFF" stroke="#DCD2FF" strokeWidth="1.5" /><text x="239" y="186" fontSize="11" fontWeight="700" fill="#3613B6">ADDRESS SIDE</text><text x="239" y="204" fontSize="11" fill="#111111">incomplete · not found</text><text x="239" y="220" fontSize="11" fill="#111111">wrong pincode · moved</text><line x1="239" y1="230" x2="401" y2="230" stroke="#DCD2FF" strokeWidth="1" /><text x="239" y="246" fontSize="11" fill="#667085">Act: repair the address,</text><text x="239" y="262" fontSize="11" fill="#667085">then push it to the courier</text><rect x="434" y="166" width="190" height="104" rx="7" fill="#EEF6E7" stroke="#7CD548" strokeWidth="2" /><text x="448" y="186" fontSize="11" fontWeight="700" fill="#2E4A18">COURIER SIDE</text><text x="448" y="204" fontSize="11" fill="#111111">out of area · no attempt</text><text x="448" y="220" fontSize="11" fill="#111111">disruption · misroute</text><line x1="448" y1="230" x2="610" y2="230" stroke="#C9E6B3" strokeWidth="1" /><text x="448" y="246" fontSize="11" fill="#667085">Act: escalate with proof,</text><text x="448" y="262" fontSize="11" fill="#667085">reallocate the lane</text><text x="16" y="296" fontSize="11" fontWeight="600" fill="#111111">Audit the ones you cannot act on:</text><text x="16" y="314" fontSize="11" fill="#667085">call the buyer the same day · check the attempt timestamp · compare the code mix across couriers on one lane.</text><text x="16" y="334" fontSize="11" fill="#667085">A code is only as good as the incentive of the person who picked it from the dropdown.</text></g></svg></div></div>
+      <div className="ck-summary"><div className="ck-summary-label">Summary</div><p>Every failed COD delivery arrives in your dashboard as a reason code, and most operators treat that code as a fact about the doorstep. It is not. It is a selection made by a rider from a short dropdown, under time pressure, mapped through a courier's own code set and then flattened again by an aggregator before you see it. Some codes are reliable, some are reliable only in aggregate, and a few are best read as "the attempt ended". This article goes family by family through the codes you actually receive: what each one plausibly means, what else it can be hiding, which action it should trigger, and how to tell — with a same-day call, an attempt timestamp and a cross-courier comparison on one lane — whether the code you are being given is true.</p></div>
+
+      <div className="ck-body">
+        <p className="ck-lede">A reason code is not an observation. It is a claim, made by the one party in the transaction who has an incentive to close the attempt quickly and whose pay is rarely affected by which option they tap. That does not make codes useless — it makes them evidence of varying quality, and the first job of an NDR desk is to know which is which.</p>
+
+        <p>The practical consequence is that two different codes often require the same action, and the same code often requires two different actions depending on what else the order tells you. If your NDR workflow is a one-to-one mapping from the courier's wording to a canned response, it is doing less than it looks like it is doing.</p>
+
+        <h2 id="chain">Where the code you read actually comes from</h2>
+
+        <p>Four translations sit between the door and your screen, and each one loses detail.</p>
+
+        <p>First, the rider closes the attempt in a delivery app, choosing from a dropdown of perhaps eight to fifteen options. The list is short by design — it has to be usable one-handed on a scooter — and it rarely contains the option that describes what happened. A buyer who answered, said they would take it tomorrow, and asked the rider to come back after six does not have a row in most dropdowns.</p>
+
+        <p>Second, the courier maps that selection into its own status and reason taxonomy, which exists primarily to drive the courier's internal operations: reattempt eligibility, hub handling, and RTO triggers. It was not designed to tell a merchant what to do next.</p>
+
+        <p>Third, if you ship through an aggregator or a shipping platform rather than direct courier integrations, that platform normalises several couriers' taxonomies into one common set so its own dashboard is consistent. Normalisation means collapsing distinctions. Two couriers' codes that meant different things arrive at you as the same label.</p>
+
+        <p>Fourth, your own tooling or your NDR spreadsheet buckets those labels again into whatever categories your team works with.</p>
+
+        <p>None of this is malice; it is the ordinary compression of a messy event into a field. But it tells you where to look when a code does not make sense: ask your courier account manager for the <strong>raw courier code and sub-reason</strong>, not the normalised label, and ask whether the rider's free-text remark is captured anywhere. Remarks are frequently available on request and are far more informative than the code. If your courier cannot supply the raw code and remark on demand, that is itself a useful fact about how much weight to put on their codes.</p>
+
+        <h2 id="families">The code families, and what each is really telling you</h2>
+
+        <p>Exact wording differs by courier. Sort by meaning, not by string.</p>
+
+        <p><strong>Consignee not available / not reachable / premises locked.</strong> The most common code on COD, and the least informative. It is the default exit from the dropdown: it fits a genuinely absent buyer, a buyer who did not answer an unknown number, a rider who called from a number the buyer could not call back, a building with gate security the rider did not want to argue with, and an attempt that was never physically made. Treat it as "the attempt ended without contact" and nothing more. It is the code that most rewards your own outreach, because a large part of it is reachable — and it is the code that most deserves auditing, for exactly the same reason.</p>
+
+        <p><strong>Refused by consignee / order cancelled / does not want product.</strong> Reliable when it is true and expensive when it is not. A genuine doorstep refusal is a hard outcome and usually the end of the order. But this code also absorbs the buyer who said "not today" and the buyer who asked a question the rider could not answer. Always attempt one contact before accepting a refusal, and when you reach the buyer, record a reason of your own in your own taxonomy — price regret, duplicate order, found it cheaper, damaged packaging, family member refused on their behalf. Your reasons are the ones that drive product and policy changes; the courier's single code cannot.</p>
+
+        <p><strong>Cash not ready / amount not arranged.</strong> The code specific to COD and the most convertible one on the list. It almost always means the parcel arrived at a moment when the money was not in the house, which is a timing problem rather than an intent problem. The right response is not a reattempt tomorrow at the same hour — it is to offer a payment link so the order converts to prepaid and the next attempt carries no collection at all, or to agree a specific day. This is also the code that argues most strongly for collecting a <a href="/blog/partial-cod-payment-advance-amount">partial advance</a>: a buyer who has already paid something has both committed and reduced the doorstep amount.</p>
+
+        <p><strong>Incomplete address / address not found / consignee shifted.</strong> Genuinely informative, and the only family where the fix is yours alone and fully in your control. The order is undeliverable as written, and no number of reattempts will change that. Repair the address with the buyer, then make sure the corrected address actually reaches the courier's system rather than only your own order record — in many setups an edit in Shopify does not propagate to an already-manifested shipment, and the rider goes back to the same wrong door. Everything upstream of this code is the subject of <a href="/blog/address-quality-cod-orders">address quality</a>, and this code family is the clearest measure of whether that work is paying off.</p>
+
+        <p><strong>Out of delivery area / non-serviceable / ODA.</strong> A courier-side code, and a signal about your lane rather than your order. If it appears on a pincode you are accepting COD orders from, the problem is your serviceability gate, not this parcel. One parcel's worth of handling is wasted; the useful action is to update your <a href="/blog/cod-pincode-serviceability">pincode policy</a> or allocate that lane to a courier that actually covers it. Watch for the variant where a pincode is serviceable for prepaid but not for cash collection — that distinction is real and frequently missing from the serviceability file merchants work from.</p>
+
+        <p><strong>Future delivery requested / delivery rescheduled.</strong> The best code you can receive on a failed attempt, because it carries a commitment. It should never sit in a generic queue. Capture the date the buyer gave, suppress reattempts until then, and make sure the courier knows — a reattempt that happens a day early and fails burns one of your limited attempts and converts a cooperative buyer into a "not available" statistic.</p>
+
+        <p><strong>Weather, strike, local disruption, festival closure.</strong> Legitimate, outside everyone's control, and the family most prone to overuse. A day of it on a region is weather. A fortnight of it on one courier while another is delivering the same pincodes is not. The cross-courier comparison described below is what separates the two.</p>
+
+        <p><strong>Self-collect / held at hub / contact branch.</strong> Mechanically a non-delivery, operationally a near-miss. Someone has to tell the buyer which hub and until when, and that someone is usually not the courier. These convert well when worked immediately and go to RTO almost automatically when they are not.</p>
+
+        <p><strong>Damaged in transit / shortage / seal tampered.</strong> Rare, and a different workflow entirely. This is a claims matter, not an NDR matter: it needs evidence captured at the hub, and it belongs in your courier claims process rather than your reattempt queue. It is also worth reading alongside <a href="/blog/packaging-damage-cod-refusals">packaging-driven refusals</a>, because a parcel that looks beaten up often gets coded as a buyer refusal rather than as transit damage.</p>
+
+        <p><strong>No attempt made / undelivered without reason.</strong> Some couriers do expose this honestly. When they do, take it seriously and escalate it, because it is the only code that tells you the attempt budget is being consumed without the parcel ever reaching the door.</p>
+
+        <h2 id="mapping">Build one mapping table and work from it</h2>
+
+        <p>The artefact that makes all of this operational is a single table that your team and your automation both read. Five columns:</p>
+
+        <p><strong>Raw courier code and courier name.</strong> Not the normalised label. Keep the courier name in the key, because the same wording from two couriers often behaves differently and you will want to measure them separately.</p>
+
+        <p><strong>Canonical reason.</strong> Your own name for what is actually going on, from a list you control and keep short. Eight to ten canonical reasons is plenty.</p>
+
+        <p><strong>Owner.</strong> Buyer side, address side, or courier side. This single column determines who does the work, and it is the column most NDR workflows are missing. A buyer-side code goes to the outreach queue; an address-side code goes to the data-repair queue; a courier-side code goes to an escalation list that someone reviews weekly against the lane.</p>
+
+        <p><strong>Action and channel.</strong> The specific first move, and the channel it goes out on. "Cash not ready" gets a payment link, not a reattempt request. "Incomplete address" gets a call, because collecting an address over a messaging flow is slower than it sounds.</p>
+
+        <p><strong>Clock.</strong> How long you have before the courier's own process takes the decision out of your hands. This is the column that makes the table urgent rather than tidy: reattempt windows are finite, and an NDR you work on day three of a three-attempt cycle is an RTO you are merely documenting. The mechanics of working inside that window are the subject of <a href="/blog/ndr-management-cod-orders">NDR management</a>.</p>
+
+        <p>Review the table whenever you add a courier, and re-check it quarterly — couriers add and retire codes without announcing it, and a code that falls through to your default bucket silently stops being worked.</p>
+
+        <h2 id="audit">Three ways to find out whether a code is true</h2>
+
+        <p>You cannot audit every NDR. You can audit a sample, continuously, and the three methods below are cheap enough to run every week.</p>
+
+        <p><strong>The same-day call.</strong> Take a sample of "consignee not available" codes and call the buyer the same day, before memory fades. Ask one question: did anyone try to deliver a parcel to you today? The answer sorts the code into genuinely absent, called but could not reach the door, and no attempt perceived. You are not building a legal case; you are estimating what share of your largest NDR bucket is real. Run this for a few weeks and you will know which couriers' codes you can take at face value, which is the single most valuable thing you can learn about a courier.</p>
+
+        <p><strong>Timestamp forensics.</strong> Attempt timestamps are the cheapest evidence you have and most merchants never look at them. Three patterns are worth flagging automatically: an out-for-delivery scan and a failed-attempt scan separated by very little time; several failed attempts across unrelated addresses recorded within the same few minutes, which is a rider closing a batch rather than visiting a street; and failure scans clustered at the very end of a shift. None of these prove anything on one parcel, which is the point — flag the pattern across a day's worth of NDRs and raise the pattern, not the parcel.</p>
+
+        <p><strong>Cross-courier comparison on one lane.</strong> The strongest test, and it needs no cooperation from anyone. Take a pincode group you ship to with two couriers in similar volume, and compare their reason-code mix, not their overall delivery rate. If one courier reports far more "consignee not available" and far fewer "address incomplete" on the same destinations with the same catalogue and the same buyers, the difference is in their coding behaviour, not in your buyers. That is a conversation you can have with an account manager using their own data, and it is also a direct input into <a href="/blog/courier-allocation-cod-orders">courier allocation</a>.</p>
+
+        <p>When you do escalate, escalate the pattern with the evidence attached and a specific ask — raw codes and rider remarks for a named set of AWBs, or a review of one branch. A general complaint that NDR codes are unreliable goes nowhere; a list of twenty AWBs where the out-for-delivery and failure scans are minutes apart gets a reply.</p>
+
+        <h2 id="measure">What to report</h2>
+
+        <p>Four views, and the comparisons matter more than the levels.</p>
+
+        <p><strong>Code mix by courier, on matched lanes.</strong> Not NDR rate — mix. This is the diagnostic. Hold the destination constant and the differences you see are about the courier.</p>
+
+        <p><strong>Conversion rate by canonical reason.</strong> The share of NDRs in each reason that end as a delivery. This tells you where to put your outreach effort, and it usually shows that cash-not-ready and reschedule convert far better than refusals, which is not obvious until you measure it. It also tells you when a reason has stopped converting, which is often the first sign that an action in your mapping table has quietly broken.</p>
+
+        <p><strong>Share of NDRs in your default bucket.</strong> The health check on the mapping table itself. If codes you have no mapping for are growing, someone's taxonomy changed and your workflow is leaking.</p>
+
+        <p><strong>Attempts consumed before first contact.</strong> How many courier attempts have already been spent by the time your team first reaches the buyer. Reducing this number is usually worth more than any improvement in your outreach scripts, because the cheapest reattempt is the one that happens while the parcel is still in the delivery hub rather than on its way back.</p>
+
+        <p>Report all of it against your own trend. Published NDR and RTO figures vary so much by category, price point and lane mix that they cannot settle whether your numbers are good — the <a href="/blog/rto-benchmarks-india">benchmark problem</a> applies here exactly as it does to RTO.</p>
+
+        <h2 id="upstream">Most code work is upstream work</h2>
+
+        <p>Worth saying plainly, because an NDR desk can become a treadmill: the codes that convert best are the ones you should be preventing. "Cash not ready" argues for an advance or a prepaid nudge. "Incomplete address" argues for validation at checkout. "Not available" argues for confirming intent and a delivery window before dispatch rather than discovering both at the door. "Out of area" argues for a serviceability gate. Each code family points at a decision made before the parcel left, and the reason-code report is one of the better ways to find out which of those decisions is costing you most.</p>
+
+        <h2 id="where">Where COD King fits</h2>
+
+        <p>COD King works on the order before it ships — confirming intent, applying COD rules by pincode and cart value, and collecting a partial advance where the risk justifies one — which is where several of the code families above are decided. An order that was confirmed with a window and carries an advance is less likely to come back as cash-not-ready or as not-available in the first place.</p>
+
+        <p>It is not an NDR platform and it does not replace one. The mapping table, the reattempt queue and the courier escalation are jobs for your shipping platform and your team, and the comparison in <a href="/blog/in-house-ndr-vs-3pl">in-house NDR versus a 3PL</a> is the right place to start on who should own them.</p>
+
+        <h2 id="short">The short version</h2>
+
+        <p>Read a reason code as a claim by the party with the least incentive to be precise, filtered through four translations. Ask your couriers for raw codes and rider remarks rather than the normalised label. Sort every code by who owns the fix — buyer, address or courier — because that is what decides who works it, and keep one mapping table with the raw code, your canonical reason, the owner, the first action and the clock. Treat "not available" as the end of an attempt rather than as information, work cash-not-ready with a payment link instead of a reattempt, and treat a reschedule date as a commitment worth protecting from the courier's own retry cycle. Audit continuously with same-day calls on a sample, attempt-timestamp patterns and a code-mix comparison between two couriers on the same lane, and escalate patterns with AWBs attached rather than complaints. Then watch code mix, conversion by reason, your unmapped share and attempts consumed before first contact — and spend most of what you learn upstream, because every code on the list was decided before the parcel left your warehouse.</p>
+      </div>
+    </div>
+
+    <div className="ck-col-right"><div className="ck-sticky"><div className="ck-toc-label">On this page</div><div className="ck-toc"><a href="#chain">Where the code comes from</a><a href="#families">The code families</a><a href="#mapping">Build one mapping table</a><a href="#audit">Is the code true?</a><a href="#measure">What to report</a><a href="#upstream">Most of it is upstream</a><a href="#where">Where COD King fits</a><a href="#short">The short version</a></div><div className="ck-cta"><input type="email" placeholder="Email address" /><a href="https://codking.tech" className="ck-btn-primary">Start for free</a><a href="https://codking.tech" className="ck-btn-secondary">Contact sales</a></div></div></div>
+  </div>
+
+  <div className="ck-footer">
+    <div className="ck-footer-inner">
+      <div className="ck-footer-brand">
+        <div className="ck-footer-logo">COD King</div>
+        <p className="ck-footer-tagline">Practical guides, strategies, and product insights for Shopify merchants managing Cash on Delivery.</p>
+      </div>
+
+      <div className="ck-footer-cols">
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">Blog</div>
+          <a href="/blog">All articles</a>
+          <a href="/blog/understanding-cod-verification">Understanding COD Verification</a>
+          <a href="/blog/reduce-rto-for-cod-orders">How to Reduce RTO for COD Orders</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging and COD Refusals</a>
+          <a href="/blog/cod-returns-qc-restocking">COD Returns QC and Restocking</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange or Refund on a COD Order</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat COD Buyers</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing and COD Returns</a>
+          <a href="/blog/cod-fraud-repeat-offenders">COD Fraud and Repeat Refusers</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-ndr-reason-codes">Courier NDR Reason Codes</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/address-quality-cod-orders">Address Quality for COD Orders</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">COD Pincode Serviceability</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 and Tier-3 COD Operations</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed for COD Orders</a>
+          <a href="/blog/cod-return-cost-reverse-logistics">What a COD Return Costs</a>
+          <a href="/blog/festive-season-cod-operations">Running COD Through a Festive Peak</a>
+          <a href="/blog/rto-benchmarks-india">RTO Benchmarks for Indian D2C</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid Conversion</a>
+          <a href="/blog/prepaid-incentive-design">Designing a Prepaid Incentive</a>
+          <a href="/blog/partial-cod-payment-advance-amount">How Much COD Advance to Collect</a>
+          <a href="/blog/courier-weight-disputes">Courier Weight Disputes</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Best COD Verification Apps</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Native Checkout vs COD Form</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">How to Reduce COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization for Shopify Stores</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options for Indian E-commerce</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycles and Cash Flow</a>
+        </div>
+
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">COD King</div>
+          <a href="https://apps.shopify.com/cash-on-delivery-cod-order-confirmation" target="_blank" rel="noreferrer">Shopify App Store</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-footer-bottom">© 2026 COD King</div>
+  </div>
+</div>
