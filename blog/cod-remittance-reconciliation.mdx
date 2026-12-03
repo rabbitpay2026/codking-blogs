@@ -1,0 +1,268 @@
+---
+title: "Reconciling COD Remittance: Finding the Money That Never Arrived"
+sidebarTitle: "COD Remittance Reconciliation"
+description: "Delivered is not collected, and collected is not remitted. How to build a three-way COD reconciliation, classify every mismatch, and chase the gaps that are worth chasing."
+mode: "custom"
+public: true
+isPublic: true
+hideFooterPagination: true
+tag: "Payments"
+---
+
+<div className="ck-shell">
+  <a href="/blog" className="ck-back">← All articles</a>
+
+  <div className="ck-head">
+    <div className="ck-eyebrow">Payments · December 2026</div>
+    <h1 className="ck-title">Reconciling COD Remittance: Finding the Money That Never Arrived</h1>
+    <div className="ck-readtime">11 minutes read</div>
+  </div>
+
+  <div className="ck-layout">
+    <div className="ck-col-left">
+      <div className="ck-sticky">
+        <div className="ck-author-mount" data-category="Payments" data-slug="cod-remittance-reconciliation" />
+
+        <div className="ck-navlabel" style={{marginTop:'32px',paddingTop:'24px',borderTop:'1px solid var(--ck-border)'}}>COD & RTO</div>
+
+        <div className="ck-nav">
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing</a>
+          <a href="/blog/courier-ndr-reason-codes">NDR Reason Codes</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange vs Refund</a>
+          <a href="/blog/cod-returns-qc-restocking">Returns QC & Restocking</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging & Damage</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 & Tier-3 COD</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing & Returns</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">Pincode Serviceability</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Payments & Pricing</div>
+
+        <div className="ck-nav">
+          <a href="/blog/cod-remittance-reconciliation" className="is-current">Remittance Reconciliation</a>
+          <a href="/blog/prepaid-incentive-design">Prepaid Incentive Design</a>
+          <a href="/blog/courier-weight-disputes">Weight Disputes</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid</a>
+          <a href="/blog/partial-cod-payment-advance-amount">COD Advance Amount</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycle</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Tooling & Checkout</div>
+
+        <div className="ck-nav">
+          <a href="/blog/shopify-automation-cod-operations">COD Automation Rules</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Choosing a COD App</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Checkout vs COD Form</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-col-main">
+      <div className="ck-cover ck-cover--payments" style={{background:'#EDE9FF','--ck-cover-fg':'#241C57','--ck-cover-accent':'#5B3FD6',aspectRatio:'2 / 1'}}><div className="ck-cover-art"><svg viewBox="0 0 640 300" style={{width:'100%'}} xmlns="http://www.w3.org/2000/svg"><defs><marker id="ckRecArrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#5B3FD6" /></marker></defs><text x="16" y="24" fontSize="11" fontWeight="700" fill="#241C57" letterSpacing="1.3">THE THREE-WAY MATCH</text><rect x="16" y="40" width="176" height="44" rx="8" fill="#FFFFFF" stroke="#CFC2FA" strokeWidth="1.5" /><text x="30" y="60" fontSize="12" fontWeight="700" fill="#241C57">Shopify order</text><text x="30" y="76" fontSize="11" fill="#667085">amount due on delivery</text><rect x="16" y="96" width="176" height="44" rx="8" fill="#FFFFFF" stroke="#CFC2FA" strokeWidth="1.5" /><text x="30" y="116" fontSize="12" fontWeight="700" fill="#241C57">Courier record</text><text x="30" y="132" fontSize="11" fill="#667085">status and amount collected</text><rect x="16" y="152" width="176" height="44" rx="8" fill="#FFFFFF" stroke="#CFC2FA" strokeWidth="1.5" /><text x="30" y="172" fontSize="12" fontWeight="700" fill="#241C57">Bank credit</text><text x="30" y="188" fontSize="11" fill="#667085">remitted, net of charges</text><line x1="196" y1="62" x2="232" y2="104" stroke="#5B3FD6" strokeWidth="1.5" markerEnd="url(#ckRecArrow)" /><line x1="196" y1="118" x2="232" y2="118" stroke="#5B3FD6" strokeWidth="1.5" markerEnd="url(#ckRecArrow)" /><line x1="196" y1="174" x2="232" y2="132" stroke="#5B3FD6" strokeWidth="1.5" markerEnd="url(#ckRecArrow)" /><rect x="240" y="92" width="130" height="52" rx="8" fill="#5B3FD6" /><text x="305" y="114" textAnchor="middle" fontSize="12" fontWeight="700" fill="#FFFFFF">Join on AWB</text><text x="305" y="131" textAnchor="middle" fontSize="11" fill="#E4DCFF">not the order number</text><line x1="374" y1="118" x2="404" y2="118" stroke="#5B3FD6" strokeWidth="1.5" markerEnd="url(#ckRecArrow)" /><rect x="412" y="40" width="212" height="34" rx="7" fill="#FFFFFF" stroke="#7CD548" strokeWidth="2" /><text x="426" y="62" fontSize="11" fontWeight="700" fill="#2E4A18">Matched — close the line</text><rect x="412" y="82" width="212" height="34" rx="7" fill="#FFFFFF" stroke="#CFC2FA" strokeWidth="1.5" /><text x="426" y="104" fontSize="11" fontWeight="600" fill="#241C57">Short — a deduction to explain</text><rect x="412" y="124" width="212" height="34" rx="7" fill="#FFFFFF" stroke="#CFC2FA" strokeWidth="1.5" /><text x="426" y="146" fontSize="11" fontWeight="600" fill="#241C57">Absent — delivered, never remitted</text><rect x="412" y="166" width="212" height="34" rx="7" fill="#FFFFFF" stroke="#CFC2FA" strokeWidth="1.5" /><text x="426" y="188" fontSize="11" fontWeight="600" fill="#241C57">Unexpected — credit with no order</text><line x1="16" y1="222" x2="624" y2="222" stroke="#D9CEFF" strokeWidth="1" /><text x="16" y="246" fontSize="11" fontWeight="700" fill="#241C57" letterSpacing="1.1">WHAT HAPPENS TO THE REST</text><rect x="16" y="256" width="296" height="30" rx="5" fill="#5B3FD6" /><text x="30" y="275" fontSize="11" fontWeight="600" fill="#FFFFFF">Open items age in a register, by week raised</text><rect x="324" y="256" width="300" height="30" rx="5" fill="#FFFFFF" stroke="#5B3FD6" strokeWidth="1.5" /><text x="338" y="275" fontSize="11" fontWeight="600" fill="#241C57">Each one is disputed, recovered or written off</text></svg></div></div>
+      <div className="ck-summary"><div className="ck-summary-label">Summary</div><p>Reconciliation is not the same problem as the cash cycle. The cycle asks when the money arrives; reconciliation asks whether all of it did. This is the match to build, the seven ways a COD rupee goes missing, how to read deduction lines, and when chasing a shortfall stops being worth the hour.</p></div>
+
+      <div className="ck-body">
+        <p className="ck-lede">Three systems hold a view of every Cash on Delivery order you ship. Shopify knows what the customer agreed to pay. The courier knows what its agent marked and what it says it collected. Your bank statement knows what actually landed. Each of those is a different number, and the gap between them is not an accounting curiosity — it is working capital that has already been earned and spent on freight, and that quietly fails to come back.</p>
+
+        <p>Most brands discover this the first time a month looks fine on revenue and thin on cash. The <a href="/blog/cod-remittance-cycle-cash-flow">remittance cycle</a> explains part of that: COD cash arrives late. It does not explain the part that never arrives at all. That is a reconciliation problem, and it needs its own process.</p>
+
+        <h2 id="why">Why this is a separate job</h2>
+
+        <p>Timing and completeness are two different questions, and conflating them is why the gap persists.</p>
+
+        <p>Timing is predictable. It has a median, it has a tail, and you can plan against it. If a remittance is late, waiting resolves it.</p>
+
+        <p>Completeness is not predictable, and waiting resolves nothing. A parcel marked delivered whose cash never shows up will stay missing indefinitely unless somebody notices and raises it. There is no process inside a courier that proactively finds your unremitted order and apologises for it. The asymmetry matters: a deduction that should not have been made will not reverse itself, and the window in which you can argue about it closes while you are not looking.</p>
+
+        <p>So reconciliation is a recurring operational task with an owner and a cadence, not something finance does at year end. Brands that treat it as a monthly clean-up find three-month-old items they can no longer evidence.</p>
+
+        <h2 id="sources">The three records, and why they disagree</h2>
+
+        <p><strong>Shopify.</strong> Holds the order total and, if you are running partial payment, the amount actually due at the door. This is the figure the courier is supposed to collect, and it is only correct if your systems recorded the advance properly. A partial-paid order whose balance was never written back to the shipment will be reconciled against the wrong expectation every single time.</p>
+
+        <p><strong>The courier panel.</strong> Holds the shipment status, the delivery timestamp, and the collected amount. Two things to understand about it. First, status and cash are different facts: a shipment can be marked delivered by an agent and still have no collection recorded against it. Second, the figures on this screen can be restated after the event. Logistics company Delhivery's help documentation describes how its charge revision works for weight mismatches: for prepaid clients, "the initial deduction happens during manifestation," and if a mismatch is found later the seller is "refunded the earlier amount" and "charged the revised amount" — a reversal and a re-charge rather than an edit. The same page notes that "The Raise Claim option is available for delivered shipments only" (page updated March 2024; check your own panel, as these pages change).</p>
+
+        <p><strong>The bank statement.</strong> Holds a single lump credit, net of everything. This is the only record that is unarguable and the only one that tells you nothing by itself. A remittance credit is a sum of many orders minus a stack of charges, and without the accompanying statement file it cannot be decomposed.</p>
+
+        <p>The implication is that reconciliation requires all three. Two of them will agree with each other more often than either agrees with the third, and whichever pair you happen to compare is the pair whose errors you will never find.</p>
+
+        <h2 id="join">Build the match on AWB, not the order number</h2>
+
+        <p>The single most common reason a reconciliation does not work is a bad join key.</p>
+
+        <p>Order numbers break. They get re-used across stores, prefixed differently by different apps, truncated in courier fields, and detached entirely when a shipment is re-booked after a failed pickup. An order split across two parcels has one order number and two shipments. An exchange has a new shipment against an old order.</p>
+
+        <p>The AWB number is the only identifier every party agrees on, because it is the thing the courier's own systems are built around. Shiprocket's own support documentation for raising a delivery dispute bears this out: its first steps are to open Orders and "search for the AWB number of the shipment" before choosing Raise Dispute (article modified July 2023).</p>
+
+        <p>So the structure is: one row per AWB, with four columns beside it — amount due, amount the courier says it collected, amount remitted, and the deductions applied. Everything in this article is a rule for what to do when those four do not line up.</p>
+
+        <p>Two practical notes. Store the AWB on the Shopify order as a tag or metafield at the moment of label generation, not later, so the key exists before anything can go wrong. And keep the shipment-to-order relationship explicit for splits and re-bookings, because a one-to-many relationship recorded as one-to-one produces phantom shortfalls that burn hours.</p>
+
+        <h2 id="taxonomy">The seven ways a COD rupee goes missing</h2>
+
+        <p>Every mismatch you will ever see is one of these. Classifying it correctly is most of the work, because each class has a different owner and a different remedy.</p>
+
+        <p><strong>One: delivered, never remitted.</strong> The clean case. Status says delivered, the collection is recorded, no remittance line exists and the cycle has passed. This is the highest-value class and the one to chase first, because it is unambiguous and the evidence is the courier's own record.</p>
+
+        <p><strong>Two: short collection.</strong> The agent collected less than the amount due. Sometimes the customer negotiated at the door; sometimes the shipment was booked with the wrong COD value. The second cause is yours to fix and is more common than brands expect, particularly where a discount code or a partial advance changed the amount due after the label was generated.</p>
+
+        <p><strong>Three: remitted, then clawed back.</strong> A credit appears and a later statement reverses it. Usually this follows a status correction — the parcel was marked delivered, then re-marked, or a weight revision restated the charges. Legitimate in itself; the problem is that a claw-back reconciles as a mystery debit unless you can tie it to the original AWB.</p>
+
+        <p><strong>Four: RTO marked as delivered.</strong> A parcel that came back to you but shows as delivered in one system. You will catch this from the inbound side if your warehouse logs returns against AWBs, and not otherwise. It cuts both ways: you may be chasing cash for a parcel sitting on your own shelf, which is the fastest way to lose credibility in a dispute.</p>
+
+        <p><strong>Five: deductions you cannot explain.</strong> The remittance is short by an amount that does not correspond to any charge you recognise. Covered in the next section.</p>
+
+        <p><strong>Six: cancelled or undelivered but still invoiced.</strong> Forward freight and handling charged on a shipment that never moved, or a COD handling fee levied on a parcel that collected nothing. Whether the latter is legitimate depends entirely on your rate card — some charge COD handling on the shipment, some only on successful collection. This is worth reading once and knowing permanently, because it changes what an <a href="/blog/cod-return-cost-reverse-logistics">RTO actually costs you</a>.</p>
+
+        <p><strong>Seven: unexpected credits.</strong> Money you cannot attribute to any order. Tempting to ignore, and a mistake to ignore — an unattributed credit is often the other half of a claw-back, a duplicate that will be reversed later, or someone else's remittance. Treat it as an open item like any other.</p>
+
+        <h2 id="deductions">Reading the deduction lines</h2>
+
+        <p>A remittance arrives net. Before you can say whether it is correct you need to be able to rebuild the gross figure from your own data, which means knowing every line that can be subtracted.</p>
+
+        <p>The usual list: forward freight; COD handling or collection charge; return freight on RTO; reverse pickup charges; weight or volumetric revisions; address-correction or re-attempt charges; early-remittance fees where you have opted into a faster cycle; and wallet adjustments that have nothing to do with the orders in that batch.</p>
+
+        <p>Three of these deserve specific attention.</p>
+
+        <p><strong>Weight revisions</strong> are the largest recurring leak for most brands, and they are reconciled against a dimension you control. If you are not already checking them, start with <a href="/blog/courier-weight-disputes">weight disputes</a> — the mechanism matters more than the individual charge, because a mis-slabbed SKU leaks on every parcel until someone corrects the master data.</p>
+
+        <p><strong>Wallet mechanics</strong> can hold a remittance hostage for reasons unrelated to the shipment. Delhivery's help documentation states that a seller must "maintain a positive wallet balance" and that where the balance is negative, "the remittance shall only be processed in the next cycle when the wallet has a positive balance." A remittance that looks missing may simply be netted against a negative balance, which is a cash-flow fact rather than a loss — but you cannot tell the two apart without the statement.</p>
+
+        <p><strong>Early-remittance fees</strong> are easy to forget once enabled. If you opted into a faster cycle during a festive peak and never turned it off, you are paying for speed you no longer need on every order. Check it against the decision you made rather than assuming.</p>
+
+        <h2 id="cadence">Run it weekly, and keep an ageing register</h2>
+
+        <p>The cadence matters more than the sophistication of the spreadsheet.</p>
+
+        <p><strong>Weekly, not monthly.</strong> A week of COD volume is small enough to work through in an hour and recent enough that the courier's own records are still easily retrievable. A month of volume is a project nobody starts.</p>
+
+        <p><strong>One register, not a series of investigations.</strong> Every unmatched line goes into a single list with the AWB, the class from the taxonomy above, the amount at stake, the date it was first flagged, the date it was raised with the courier, and the status. The register is the asset; the weekly session just adds to it and closes items.</p>
+
+        <p><strong>Age the items.</strong> Group open items by the week they were raised. Nothing reveals a stalled dispute process faster than a bucket that stops moving. If items raised six weeks ago are still open and items raised two weeks ago are closing, the old ones are not slow — they are lost, and they need a different escalation route.</p>
+
+        <p><strong>Report two numbers to yourself every week.</strong> Unreconciled value as a share of COD revenue shipped in that period, and the age of the oldest open item. The first tells you how leaky the pipe is; the second tells you whether your chasing works. Both are more useful than a total rupee figure, which grows with the business and so never looks better.</p>
+
+        <h2 id="disputes">Raising a dispute so that it sticks</h2>
+
+        <p>A dispute is a claim, and claims are won on evidence and timing.</p>
+
+        <p><strong>Raise it on the AWB, with the amount.</strong> A ticket that says a remittance looks short will be answered with a request for specifics. A ticket that names the AWB, the delivery date, the amount due, the amount remitted and the difference can be actioned by the first person who reads it.</p>
+
+        <p><strong>Attach evidence, and expect to need images for physical claims.</strong> Shiprocket's support article on filing a delivery dispute instructs sellers to "upload the proof of your dispute which will be the images or videos of your shipment," and notes that without an image it is difficult to determine what happened during delivery. For damage, wrong-item and empty-package claims, that means your outbound process has to generate the evidence before the parcel leaves — a packing photograph taken at dispatch is worth more than any argument made afterwards.</p>
+
+        <p><strong>Treat the window as short, whatever is published.</strong> On the pages we checked on 3 December 2026, neither Shiprocket's delivery-dispute article nor Delhivery's weight-mismatch page stated a filing deadline. The absence of a published window is not a guarantee of an open-ended one — your own contract may specify one, and in practice a claim raised within days of the remittance is handled differently from one raised after two cycles. Assume the window is short and work the register weekly, and the question stops mattering.</p>
+
+        <p><strong>Keep the thread in one place.</strong> Disputes handled across a mix of panel tickets, email and WhatsApp with an account manager are disputes nobody can evidence later. Whatever channel you use, log the reference against the AWB in the register.</p>
+
+        <h2 id="upstream">Most of the leak is preventable upstream</h2>
+
+        <p>Reconciliation finds money. Process fixes stop losing it, and the fixes are mundane.</p>
+
+        <p><strong>Book the right COD amount.</strong> If a discount, an advance or an edit changed what the customer owes, the shipment's COD value has to change with it. A label generated before the final amount is settled will under-collect or over-collect on every such order, and no amount of chasing recovers a short collection the courier executed correctly against the value you gave it.</p>
+
+        <p><strong>Log returns against AWBs at the inbound dock.</strong> This is the control that catches RTOs marked delivered, and it costs nothing beyond scanning what arrives. It also stops you disputing cash for parcels you already have.</p>
+
+        <p><strong>Cancel before dispatch, properly.</strong> An order cancelled in Shopify but not in the courier panel ships, and then has to be unwound through both systems. The reconciliation cost of a sloppy cancellation is several times the handling cost of a clean one.</p>
+
+        <p><strong>Keep SKU weights and dimensions current.</strong> Weight revisions are reconciliation work created by master data nobody owns. One afternoon re-measuring your top fifty SKUs removes a recurring category of mismatch entirely.</p>
+
+        <p><strong>Reconcile per courier, not in aggregate.</strong> Different couriers leak in different ways and at different rates. An aggregate figure hides which relationship is actually costing you, which is also useful information at renewal.</p>
+
+        <h2 id="threshold">When to stop chasing</h2>
+
+        <p>Not every missing rupee is worth an hour. Decide the threshold deliberately rather than abandoning items by attrition.</p>
+
+        <p>Work out roughly what an hour of the person doing this costs you, and how many items that hour typically closes. Below some value, an item costs more to chase than it returns — and the honest move is to write it off the same week rather than let it sit in the register making the ageing buckets look worse than they are.</p>
+
+        <p>Two caveats. First, write off the item, not the pattern: fifty identical small shortfalls on one lane or one courier are a systemic issue worth a single conversation even if no individual line justifies a ticket. Second, re-check the threshold as you grow, because the same per-item value is a rounding error at one volume and a salary at another.</p>
+
+        <p>The point of the threshold is not to recover everything. It is to make sure the items you drop are dropped on purpose, and that the ones you keep are worked until they close.</p>
+
+        <p>Where COD King fits in this: it records what each order was actually supposed to collect at the door — including the balance after a partial advance — so your expected figure is right before the label is generated. That is the input reconciliation depends on, and it is the one most commonly wrong.</p>
+
+        <h2 id="sources-list">Sources</h2>
+
+        <p>Pages checked on 3 December 2026. Courier and aggregator policies change; verify against your own contract and panel.</p>
+
+        <p><a href="https://help.delhivery.com/docs/weight-dispute" target="_blank" rel="noreferrer">Delhivery — Weight Mismatch</a> (page updated March 2024)<br /><a href="https://support.shiprocket.in/support/solutions/articles/43000659105-how-to-file-a-delivery-dispute-for-a-missing-or-incorrectly-delivered-shipment-" target="_blank" rel="noreferrer">Shiprocket — How to file a delivery dispute for a missing or incorrectly delivered shipment</a> (modified July 2023)</p>
+      </div>
+    </div>
+
+    <div className="ck-col-right"><div className="ck-sticky"><div className="ck-toc-label">On this page</div><div className="ck-toc"><a href="#why">A separate job</a><a href="#sources">The three records</a><a href="#join">Match on AWB</a><a href="#taxonomy">Seven ways money goes missing</a><a href="#deductions">Reading deductions</a><a href="#cadence">Weekly cadence</a><a href="#disputes">Raising a dispute</a><a href="#upstream">Preventing the leak</a><a href="#threshold">When to stop chasing</a></div><div className="ck-cta"><input type="email" placeholder="Email address" /><a href="https://codking.tech" className="ck-btn-primary">Start for free</a><a href="https://codking.tech" className="ck-btn-secondary">Contact sales</a></div></div></div>
+  </div>
+
+  <div className="ck-footer">
+    <div className="ck-footer-inner">
+      <div className="ck-footer-brand">
+        <div className="ck-footer-logo">COD King</div>
+        <p className="ck-footer-tagline">Practical guides, strategies, and product insights for Shopify merchants managing Cash on Delivery.</p>
+      </div>
+
+      <div className="ck-footer-cols">
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">Blog</div>
+          <a href="/blog">All articles</a>
+          <a href="/blog/cod-remittance-reconciliation">COD Remittance Reconciliation</a>
+          <a href="/blog/shopify-automation-cod-operations">Automating COD Operations</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing for COD Operations</a>
+          <a href="/blog/courier-ndr-reason-codes">Courier NDR Reason Codes</a>
+          <a href="/blog/understanding-cod-verification">Understanding COD Verification</a>
+          <a href="/blog/reduce-rto-for-cod-orders">How to Reduce RTO for COD Orders</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging and COD Refusals</a>
+          <a href="/blog/cod-returns-qc-restocking">COD Returns QC and Restocking</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange or Refund on a COD Order</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat COD Buyers</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing and COD Returns</a>
+          <a href="/blog/cod-fraud-repeat-offenders">COD Fraud and Repeat Refusers</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/address-quality-cod-orders">Address Quality for COD Orders</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">COD Pincode Serviceability</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 and Tier-3 COD Operations</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed for COD Orders</a>
+          <a href="/blog/cod-return-cost-reverse-logistics">What a COD Return Costs</a>
+          <a href="/blog/festive-season-cod-operations">Running COD Through a Festive Peak</a>
+          <a href="/blog/rto-benchmarks-india">RTO Benchmarks for Indian D2C</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid Conversion</a>
+          <a href="/blog/prepaid-incentive-design">Designing a Prepaid Incentive</a>
+          <a href="/blog/partial-cod-payment-advance-amount">How Much COD Advance to Collect</a>
+          <a href="/blog/courier-weight-disputes">Courier Weight Disputes</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Best COD Verification Apps</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Native Checkout vs COD Form</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">How to Reduce COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization for Shopify Stores</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options for Indian E-commerce</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycles and Cash Flow</a>
+        </div>
+
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">COD King</div>
+          <a href="https://apps.shopify.com/cash-on-delivery-cod-order-confirmation" target="_blank" rel="noreferrer">Shopify App Store</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-footer-bottom">© 2026 COD King</div>
+  </div>
+</div>

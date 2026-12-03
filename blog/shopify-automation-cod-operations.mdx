@@ -39,6 +39,7 @@ tag: "Tooling"
         <div className="ck-navlabel" style={{marginTop:'24px'}}>Payments & Pricing</div>
 
         <div className="ck-nav">
+          <a href="/blog/cod-remittance-reconciliation">Remittance Reconciliation</a>
           <a href="/blog/prepaid-incentive-design">Prepaid Incentive Design</a>
           <a href="/blog/courier-weight-disputes">Weight Disputes</a>
           <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid</a>
@@ -92,7 +93,7 @@ tag: "Tooling"
 
         <p>Three rules make the difference between a vocabulary and a mess:</p>
 
-        <p><strong>One prefix per domain, one writer per prefix.</strong> Everything your COD process writes starts with <code>cod-</code>. More importantly, decide which system owns each namespace. If both your verification app and a Flow rule can write <code>cod-verify-*</code> tags, you will eventually get an order carrying both <code>cod-verify-confirmed</code> and <code>cod-verify-norespond</code>, and no rule downstream can tell which is true. One writer per namespace, always.</p>
+        <p><strong>One prefix per domain, one writer per prefix.</strong> Everything your COD process writes starts with <code>cod-</code>. More importantly, decide which system owns each namespace. If both your verification app and a Flow rule can write <code>cod-verify-\*</code> tags, you will eventually get an order carrying both <code>cod-verify-confirmed</code> and <code>cod-verify-norespond</code>, and no rule downstream can tell which is true. One writer per namespace, always.</p>
 
         <p><strong>States are mutually exclusive; signals are additive.</strong> A verification state is one of a known set and the old value must be removed when the new one is written — Flow has remove-tag actions for exactly this. A signal, like <code>cod-pin-oda</code> or <code>cod-risk-repeat-refuser</code>, is a fact that simply accumulates. Confusing the two is how you end up with contradictory orders.</p>
 
@@ -176,6 +177,7 @@ tag: "Tooling"
         <div className="ck-footer-col">
           <div className="ck-footer-head">Blog</div>
           <a href="/blog">All articles</a>
+          <a href="/blog/cod-remittance-reconciliation">COD Remittance Reconciliation</a>
           <a href="/blog/shopify-automation-cod-operations">Automating COD Operations</a>
           <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing for COD Operations</a>
           <a href="/blog/courier-ndr-reason-codes">Courier NDR Reason Codes</a>
