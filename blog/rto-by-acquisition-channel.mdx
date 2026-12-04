@@ -1,0 +1,279 @@
+---
+title: "RTO by Acquisition Channel: Attributing Returns to the Traffic That Caused Them"
+sidebarTitle: "RTO by Channel"
+description: "Your blended RTO rate averages away the fastest lever you have. How to join Shopify's order attribution data to delivery outcomes, what to measure instead of RTO rate, and which confounders to rule out before you cut a campaign."
+mode: "custom"
+public: true
+isPublic: true
+hideFooterPagination: true
+tag: "COD & RTO"
+---
+
+<div className="ck-shell">
+  <a href="/blog" className="ck-back">← All articles</a>
+
+  <div className="ck-head">
+    <div className="ck-eyebrow">COD & RTO · December 2026</div>
+    <h1 className="ck-title">RTO by Acquisition Channel: Attributing Returns to the Traffic That Caused Them</h1>
+    <div className="ck-readtime">12 minutes read</div>
+  </div>
+
+  <div className="ck-layout">
+    <div className="ck-col-left">
+      <div className="ck-sticky">
+        <div className="ck-author-mount" data-category="COD & RTO" data-slug="rto-by-acquisition-channel" />
+
+        <div className="ck-navlabel" style={{marginTop:'32px',paddingTop:'24px',borderTop:'1px solid var(--ck-border)'}}>COD & RTO</div>
+
+        <div className="ck-nav">
+          <a href="/blog/rto-by-acquisition-channel" className="is-current">RTO by Channel</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing</a>
+          <a href="/blog/courier-ndr-reason-codes">NDR Reason Codes</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange vs Refund</a>
+          <a href="/blog/cod-returns-qc-restocking">Returns QC & Restocking</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging & Damage</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 & Tier-3 COD</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing & Returns</a>
+          <a href="/blog/cod-fraud-repeat-offenders">Fraud & Repeat Refusers</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">Pincode Serviceability</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Payments & Pricing</div>
+
+        <div className="ck-nav">
+          <a href="/blog/cod-remittance-reconciliation">Remittance Reconciliation</a>
+          <a href="/blog/prepaid-incentive-design">Prepaid Incentive Design</a>
+          <a href="/blog/courier-weight-disputes">Weight Disputes</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid</a>
+          <a href="/blog/partial-cod-payment-advance-amount">COD Advance Amount</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycle</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Tooling & Checkout</div>
+
+        <div className="ck-nav">
+          <a href="/blog/shopify-automation-cod-operations">COD Automation Rules</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Choosing a COD App</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Checkout vs COD Form</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-col-main">
+      <div className="ck-cover ck-cover--rto" style={{background:'#F1ECFF','--ck-cover-fg':'#2A1E5C','--ck-cover-accent':'#734DFF',aspectRatio:'2 / 1'}}><div className="ck-cover-art"><svg viewBox="0 0 640 300" style={{width:'100%',height:'auto',display:'block'}} xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A pipeline from ad click to delivery outcome, joined into one row per order, producing a delivered-order rate per channel that feeds back into bidding and COD rules"><defs><marker id="ckChArrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#734DFF" /></marker></defs><g fontFamily="system-ui, sans-serif"><text x="16" y="26" fontSize="12" fontWeight="600" fill="#734DFF" letterSpacing="1.4">THE CHAIN THAT IS USUALLY BROKEN IN THE MIDDLE</text><line x1="16" y1="36" x2="624" y2="36" stroke="#DCD2FB" strokeWidth="1" /><rect x="16" y="50" width="112" height="54" rx="8" fill="#FFFFFF" stroke="#DCD2FB" strokeWidth="1.5" /><text x="72" y="72" textAnchor="middle" fontSize="12" fontWeight="700" fill="#2A1E5C">Ad click</text><text x="72" y="89" textAnchor="middle" fontSize="11" fill="#667085">channel, campaign</text><line x1="128" y1="77" x2="142" y2="77" stroke="#734DFF" strokeWidth="1.5" markerEnd="url(#ckChArrow)" /><rect x="144" y="50" width="112" height="54" rx="8" fill="#FFFFFF" stroke="#DCD2FB" strokeWidth="1.5" /><text x="200" y="72" textAnchor="middle" fontSize="12" fontWeight="700" fill="#2A1E5C">Session</text><text x="200" y="89" textAnchor="middle" fontSize="11" fill="#667085">UTMs, referrer</text><line x1="256" y1="77" x2="270" y2="77" stroke="#734DFF" strokeWidth="1.5" markerEnd="url(#ckChArrow)" /><rect x="272" y="50" width="112" height="54" rx="8" fill="#FFFFFF" stroke="#734DFF" strokeWidth="2.5" /><text x="328" y="72" textAnchor="middle" fontSize="12" fontWeight="700" fill="#3613B6">Order</text><text x="328" y="89" textAnchor="middle" fontSize="11" fill="#667085">stamp it here</text><line x1="384" y1="77" x2="398" y2="77" stroke="#734DFF" strokeWidth="1.5" markerEnd="url(#ckChArrow)" /><rect x="400" y="50" width="112" height="54" rx="8" fill="#FFFFFF" stroke="#DCD2FB" strokeWidth="1.5" /><text x="456" y="72" textAnchor="middle" fontSize="12" fontWeight="700" fill="#2A1E5C">Shipment</text><text x="456" y="89" textAnchor="middle" fontSize="11" fill="#667085">AWB</text><line x1="512" y1="77" x2="526" y2="77" stroke="#734DFF" strokeWidth="1.5" markerEnd="url(#ckChArrow)" /><rect x="528" y="50" width="96" height="54" rx="8" fill="#EEF6E7" stroke="#7CD548" strokeWidth="2.5" /><text x="576" y="72" textAnchor="middle" fontSize="12" fontWeight="700" fill="#2E4A18">Outcome</text><text x="576" y="89" textAnchor="middle" fontSize="11" fill="#667085">paid or RTO</text><text x="16" y="128" fontSize="11" fontWeight="600" fill="#667085" letterSpacing="0.8">WHAT THE JOIN PRODUCES</text><rect x="16" y="138" width="608" height="36" rx="8" fill="#734DFF" /><text x="320" y="161" textAnchor="middle" fontSize="12" fontWeight="700" fill="#FFFFFF">One row per order · channel · campaign · pincode · basket · final outcome</text><line x1="112" y1="174" x2="112" y2="190" stroke="#734DFF" strokeWidth="1.5" markerEnd="url(#ckChArrow)" /><line x1="320" y1="174" x2="320" y2="190" stroke="#734DFF" strokeWidth="1.5" markerEnd="url(#ckChArrow)" /><line x1="528" y1="174" x2="528" y2="190" stroke="#734DFF" strokeWidth="1.5" markerEnd="url(#ckChArrow)" /><rect x="16" y="194" width="192" height="58" rx="8" fill="#FFFFFF" stroke="#734DFF" strokeWidth="2" /><text x="112" y="217" textAnchor="middle" fontSize="12" fontWeight="700" fill="#3613B6">Delivered-order rate</text><text x="112" y="235" textAnchor="middle" fontSize="11" fill="#667085">per channel, per cohort</text><rect x="224" y="194" width="192" height="58" rx="8" fill="#FFFFFF" stroke="#DCD2FB" strokeWidth="1.5" /><text x="320" y="217" textAnchor="middle" fontSize="12" fontWeight="700" fill="#2A1E5C">Cost per delivered order</text><text x="320" y="235" textAnchor="middle" fontSize="11" fill="#667085">the number to bid on</text><rect x="432" y="194" width="192" height="58" rx="8" fill="#FFFFFF" stroke="#DCD2FB" strokeWidth="1.5" /><text x="528" y="217" textAnchor="middle" fontSize="12" fontWeight="700" fill="#2A1E5C">COD rules by channel</text><text x="528" y="235" textAnchor="middle" fontSize="11" fill="#667085">verify · advance · prepaid</text><text x="16" y="276" fontSize="11" fill="#667085">Read a cohort only once every order in it has a final outcome. Open weeks always look better than they are.</text><text x="16" y="292" fontSize="11" fill="#667085">Budget changes come last — three of the four causes are fixable without touching spend.</text></g></svg></div></div>
+      <div className="ck-summary"><div className="ck-summary-label">Summary</div><p>Returns are not spread evenly across the traffic that produced the orders, but almost nobody measures it, because the attribution record sits on the Shopify order and the delivery outcome sits in a courier panel. This is the join to build, the metric to replace RTO rate with, the four reasons a channel's number differs, the confounders that will make you cut the wrong campaign, and the responses available short of turning a channel off.</p></div>
+
+      <div className="ck-body">
+        <p className="ck-lede">Every COD-heavy brand knows its blended RTO rate. It is in the weekly review, it gets compared against last month, and it is close to useless as a decision input — because there is no action you can take on a blend. Underneath that single figure, some campaigns are producing orders that get delivered and paid for, and others are producing orders that travel to a pincode, fail twice and come back. Those two things cost wildly different amounts and are bought at the same price.</p>
+
+        <p>The reason this goes unexamined is structural rather than analytical. The record of where an order came from lives in Shopify. The record of what happened to the parcel lives in a courier panel or an aggregator dashboard. Nothing joins them by default, so the two halves of the question are owned by two different people who look at two different screens, and the question itself never gets asked.</p>
+
+        <h2 id="blended">Why the blended rate hides the fastest lever you have</h2>
+
+        <p>Start with what the ad platforms are actually optimising for, because it explains the whole problem.</p>
+
+        <p>An optimiser maximises the event you give it. You give it a purchase. On a prepaid order that event means money has moved. On a COD order it means somebody tapped a button and committed nothing — the cheapest action a buyer can take on your store. So when you ask a platform to find more COD purchases, you are asking it to find more people who will tap that button, and it will do so with complete indifference to whether the parcel is ever accepted. This is not a flaw in the platform. It is doing exactly what it was told.</p>
+
+        <p>The arithmetic that follows is unforgiving. Take two campaigns at an identical cost per order. If the first gets eight of every ten parcels delivered and paid, and the second gets six, the second campaign's cost per <em>delivered</em> order is a third higher. Then add that the second campaign also pays forward freight, return freight and COD handling on four parcels instead of two, plus the labour of working those NDRs and the inventory that comes back unsellable. Two campaigns that look equal on the dashboard you optimise from are not remotely equal on the only line that matters.</p>
+
+        <p>A blended RTO rate averages that difference out of existence. Worse, it averages away the lever with the shortest feedback loop in the business: media allocation and creative can change this week, whereas a packaging change or a courier renegotiation takes a quarter.</p>
+
+        <h2 id="data">Where the attribution data actually lives</h2>
+
+        <p>You almost certainly already have what you need. Shopify records the sessions that preceded an order, and exposes them.</p>
+
+        <p>Shopify's data-warehouse schema for order attribution interactions lists one row per interaction, carrying <code>referrer_domain</code> (described as the hostname of the site that linked to your store), <code>referrer_url</code>, <code>landing_page_url</code> ("the full URL of the first page visited in the session"), and the UTM set: <code>utm_campaign_source</code>, <code>utm_campaign_medium</code>, <code>utm_campaign</code>, <code>utm_campaign_term</code> and <code>utm_campaign_content</code>. Two boolean fields are the ones to pay attention to: <code>is_first</code>, which marks whether the order was created on the customer's first visit, and <code>is_last</code>, marking the customer's last visit — and the schema notes that each order has exactly one row with each of those set to true.</p>
+
+        <p>That detail decides your attribution model, so decide it deliberately. One order has many interaction rows. If you pick the <code>is_last</code> row you are running last-click and you will credit returns to whatever brought the buyer back, often a retargeting campaign or a branded search. If you pick <code>is_first</code> you credit the channel that originally found them. Neither is right in the abstract. The one that is useful for this specific question is usually first-touch, because the thing you are trying to measure is which audience you bought, and the audience was selected at the top. Whichever you choose, choose one and keep it, because switching models mid-analysis produces changes that look like results.</p>
+
+        <p>For spot-checking individual orders there is the conversion summary on the order page in admin, which Shopify describes as giving "an overview of a customer's previous visits and behavior" and which shows the origin of the customer's first visit, the session referral, the landing page and any UTM parameters. Useful for sanity-checking a weird cohort; not a reporting tool. Note also that Shopify's documentation says those summary details can take up to 48 hours to appear, which is a reason not to build same-day reporting on them.</p>
+
+        <p>Two practical warnings before you trust any of this.</p>
+
+        <p><strong>Stamp the channel onto the order yourself.</strong> Write the source, medium and campaign onto the order as a tag or metafield at the moment of creation. A report built on a field you own does not break when a platform changes a schema, and it survives the order being exported into whatever spreadsheet your operations team actually works in.</p>
+
+        <p><strong>Test that attribution survives your checkout path.</strong> If you run a <a href="/blog/native-checkout-vs-cod-order-form">replacement COD order form</a> rather than native checkout, the order may be created through a different path than a standard session-driven checkout, and session attribution does not necessarily attach the same way. Do not assume either outcome: place a test order through a tagged link on your own store and look at what landed on the order. If the attribution is absent, capturing the UTMs in the form itself and writing them to the order is the fix, and it is better to discover that now than after you have made a budget decision on an empty field.</p>
+
+        <h2 id="join">Build the join: one row per order</h2>
+
+        <p>The deliverable is a single flat table, one row per order, with these columns: order ID, AWB, dispatch date, acquisition channel, campaign, landing page, destination pincode, basket value, payment method, new or repeat buyer, and the final delivery outcome.</p>
+
+        <p>Three things determine whether it works.</p>
+
+        <p><strong>Join to outcomes on the AWB.</strong> Order numbers get re-prefixed, re-used and detached when a shipment is re-booked; the AWB is the identifier every party agrees on. This is the same join key that makes <a href="/blog/cod-remittance-reconciliation">remittance reconciliation</a> possible, and if you have already built that table you are most of the way there — you only need to add the attribution columns to it.</p>
+
+        <p><strong>Snapshot attribution at order creation.</strong> Not at analysis time. Campaign names get renamed, ad sets get restructured and a campaign that has been archived will resolve to nothing in three months. Store the string that was true when the order was placed.</p>
+
+        <p><strong>Use closed cohorts.</strong> Group orders by dispatch week and only read a week once every order in it has reached a final state. An order still in transit is neither delivered nor returned, and since returns resolve later than deliveries, any week that is still open will show a flatteringly low RTO rate. This single discipline prevents the most common error in this whole analysis: looking at the last ten days, concluding something improved, and acting on the lag.</p>
+
+        <h2 id="metrics">Measure the delivered-order rate, not the RTO rate</h2>
+
+        <p>RTO rate is the wrong orientation for this question. It is a loss ratio with a denominator that moves for reasons unrelated to the channel, and it frames the output as damage control rather than as buying.</p>
+
+        <p>Three numbers per channel do the job.</p>
+
+        <p><strong>Delivered-order rate.</strong> Orders delivered and collected, as a share of orders shipped, for a closed dispatch cohort. Plain, bounded, comparable.</p>
+
+        <p><strong>Cost per delivered order.</strong> Channel spend divided by delivered orders, not by orders. This is the number to put in front of whoever buys media, because it is the one that reorders the ranking. Campaigns swap places when you move from cost per order to cost per delivered order, and that reordering is the entire output of the exercise.</p>
+
+        <p><strong>Delivered contribution per rupee of spend.</strong> Contribution margin on delivered orders, minus the all-in cost of the returns that channel generated, divided by spend. Harder to compute and the only version that is actually correct, because it charges each channel for the freight on its own failures. If you have already worked out <a href="/blog/cod-return-cost-reverse-logistics">what a COD return costs you</a>, this is a multiplication away.</p>
+
+        <p>Track one more thing alongside them: <strong>COD share by channel</strong>. A channel can have a perfectly respectable delivered rate on its prepaid orders and a poor one on COD, and the mix between them is itself a property of the traffic. A channel that sends you 85% COD orders is a different proposition from one that sends 50%, even at the same blended delivered rate, because the first has far more exposure to everything that can go wrong at the door.</p>
+
+        <h2 id="causes">Four reasons a channel's number differs</h2>
+
+        <p>Once the table exists you will see spreads. Before deciding what to do about them it is worth knowing what actually produces them, because three of the four are fixable without touching budget.</p>
+
+        <p><strong>Depth of intent.</strong> Someone searching for your product category has a problem they are already trying to solve. Someone interrupted mid-scroll by a discount has been handed a reason to buy that did not exist a second earlier. Both can be profitable; they do not accept parcels at the same rate, and the gap widens as the time between order and delivery grows. This is also why <a href="/blog/dispatch-speed-cod-orders">dispatch speed</a> matters more on impulse-led channels than on search.</p>
+
+        <p><strong>The promise the creative made.</strong> An ad whose headline is the absence of payment selects for people attracted to the absence of payment. Heavy urgency framing, countdowns and "pay nothing now" messaging all recruit the buyer most likely to reconsider by the time the rider arrives. The fix is specific and cheap: look at the top creatives in a high-RTO campaign and read them as a promise about commitment rather than as a conversion asset.</p>
+
+        <p><strong>Landing page and offer construction.</strong> A free-shipping threshold that pushes people to add a second item they did not want produces the parcel that gets partially refused at the door. Bundles assembled by the cart rather than chosen by the buyer behave the same way. If one channel lands on a different page or a different offer than another, you are comparing offers, not audiences.</p>
+
+        <p><strong>Geography and device mix.</strong> Broad targeting reaches different pincodes than tight targeting, and delivery difficulty is not uniform across them. A channel that over-indexes into hard lanes will show a worse number for reasons that have nothing to do with the quality of the buyer — which is the first and most important confounder, and the subject of the next section.</p>
+
+        <h2 id="confounders">Rule these out before you cut anything</h2>
+
+        <p>Channel-level RTO differences are extremely easy to misread, because channel correlates with almost everything else. Six checks, in rough order of how often they are the real explanation.</p>
+
+        <p><strong>Pincode mix.</strong> Compare channels within a pincode tier before comparing them overall. If a channel's disadvantage disappears once you hold geography constant, you have a <a href="/blog/cod-tier-2-tier-3-cities">geography question</a> and a targeting adjustment, not a bad channel.</p>
+
+        <p><strong>Category and SKU mix.</strong> Sized apparel returns differently from everything else. A channel that happens to sell more of your sized range will look worse, and the honest comparison is within a category.</p>
+
+        <p><strong>Basket value band.</strong> Refusal behaviour varies with the amount of cash the buyer has to produce at the door. Compare within bands.</p>
+
+        <p><strong>New versus repeat buyers.</strong> Retargeting and branded search are loaded with people who have bought before and whose delivered rate is structurally better. Giving those channels credit for a quality they inherited from the customer rather than created is how brands end up over-investing in the bottom of the funnel. Segment by <a href="/blog/first-time-vs-repeat-cod-buyers">first-time versus repeat</a> before ranking anything.</p>
+
+        <p><strong>Sample size.</strong> Decide a minimum number of shipped, closed orders before you will read a cell, and write it down before you look at the data rather than after. A campaign with forty shipped orders tells you almost nothing, and the temptation to act on a small cell is strongest exactly when the number looks dramatic.</p>
+
+        <p><strong>Creative age.</strong> A campaign's number belongs to the creative that was running, not to the campaign ID. If the creative was replaced three weeks ago, the cohorts either side of that change are different experiments wearing the same label.</p>
+
+        <p>The discipline is unexciting and it is the difference between an analysis that holds up and one that gets reversed in two months: change one dimension at a time, and prefer a within-segment comparison to a headline one.</p>
+
+        <h2 id="feedback">Feed the outcome back to the platform</h2>
+
+        <p>The highest-leverage change available here is not reallocating budget. It is changing what the optimiser is told counts as success.</p>
+
+        <p>If you report a conversion when the order is created, you are buying order creation. If you report it when the parcel is delivered and the cash collected, with the collected value attached, you are buying delivered revenue — and the optimiser's search changes accordingly. Mechanically this means sending a server-side or offline conversion event at the point of delivery rather than at checkout. The specific mechanism and its requirements differ by platform and change often enough that it is worth reading the current documentation for whichever one you use rather than relying on a description, including how long after the click an event can still be attributed.</p>
+
+        <p>That attribution window is the real constraint. COD delivery takes days, and a platform will not credit an event that arrives after its window closes. Two workable responses.</p>
+
+        <p>Use a <strong>proxy event that fires sooner</strong>: successful order verification. A confirmed COD order is available hours after the order rather than days later, it is a genuine signal of intent, and it sits comfortably inside most attribution windows. Optimise on that, and reconcile it against actual delivered outcomes monthly so you know how good a proxy it is for your catalogue.</p>
+
+        <p>Or <strong>send value rather than count</strong>: report the delivered order at the amount actually collected, net of any advance already taken, rather than reporting every order at basket value. This does not fix the timing problem but it does stop the optimiser treating a refused ₹2,000 parcel as equivalent to a paid one.</p>
+
+        <p>One caution. Changing the conversion event resets the learning on a campaign and makes its history incomparable. Do it deliberately, on a schedule you control, and not in the middle of a peak.</p>
+
+        <h2 id="responses">Responses short of turning a channel off</h2>
+
+        <p>The instinct on seeing a bad cell is to cut spend. That is the bluntest available response and usually not the first one, because cutting a channel forgoes its contribution entirely while the same audience may convert perfectly well against a different offer.</p>
+
+        <p><strong>Apply COD rules by channel.</strong> Orders from a high-RTO campaign route to verification before dispatch. The worst cohorts require a <a href="/blog/partial-cod-payment-advance-amount">partial advance</a>. A specific campaign-and-pincode combination can be prepaid-only. This is the same ladder used for <a href="/blog/cod-fraud-repeat-offenders">repeat refusers</a>, applied to a cohort rather than an individual, and it keeps the channel open while removing its exposure.</p>
+
+        <p><strong>Tier the verification effort.</strong> Verification costs money and attention, so spend it where expected loss is highest instead of uniformly. Channel is one of the cheapest available inputs to that decision and most <a href="/blog/cod-risk-scoring">risk scoring</a> setups ignore it.</p>
+
+        <p><strong>Weight the prepaid incentive by channel.</strong> If a <a href="/blog/prepaid-incentive-design">prepaid discount</a> is worth offering anywhere, it is worth offering most aggressively to the traffic whose COD orders fail most often. A flat incentive across all traffic overpays the cohort that would have accepted delivery anyway.</p>
+
+        <p><strong>Fix the creative and the landing page first.</strong> Of the four causes above, three live in assets you control and can change this week at no media cost.</p>
+
+        <p><strong>Route the risky cohort carefully.</strong> If a channel's orders concentrate in particular lanes, <a href="/blog/courier-allocation-cod-orders">courier allocation</a> by lane is a lever that does not touch marketing at all.</p>
+
+        <p>Budget reallocation comes last, and when it comes it should be expressed in cost per delivered order rather than in RTO rate, because that is the form in which a media buyer can act on it.</p>
+
+        <h2 id="cadence">Cadence and the one report</h2>
+
+        <p>Monthly at channel level is enough; weekly only for campaigns running real volume. Anything more frequent is reading noise, because the cohort-closing lag means recent weeks are not yet readable.</p>
+
+        <p>One report does it: dispatch cohort week, by channel, with shipped orders, delivered-order rate, cost per delivered order and COD share. Add a second view segmented by pincode tier and by new-versus-repeat, since those are the two confounders that will otherwise mislead you every time. Keep the closed-cohort rule visible on the report itself so nobody quotes an open week in a meeting.</p>
+
+        <p>And keep a change log beside it: creative swaps, offer changes, conversion-event changes, courier changes. Six weeks later, the question will be why a number moved, and the log is the only thing that answers it.</p>
+
+        <h2 id="short">The short version</h2>
+
+        <p>Ad platforms optimise for whatever event you report, and a COD order is a commitment-free tap, so left alone they will happily buy you parcels that come back. Your blended RTO rate conceals this because it averages across traffic. Shopify already records the attribution — referrer, landing page and the full UTM set, with explicit first-visit and last-visit flags — so the missing piece is a join from order to delivery outcome on the AWB, snapshotted at order creation and read only on closed dispatch cohorts. Replace RTO rate with delivered-order rate and cost per delivered order, which reorders your campaign ranking. Before cutting anything, hold pincode tier, category, basket band and new-versus-repeat constant, and set a minimum sample size in advance. Then change what the optimiser is paid for: send a delivered or verified event rather than an order-created one. Keep budget cuts as the last response, after creative, offer, COD rules and courier routing — three of the four causes cost nothing to fix.</p>
+
+        <p>Where COD King fits: the channel-level rules this analysis points to have to be enforced at order time, which is where COD King operates — verification before dispatch, partial advance collection and COD availability rules by pincode and order value. The attribution analysis stays yours; the enforcement is the part that has to live in the order flow.</p>
+
+        <p className="ck-sources" style={{marginTop:'32px',paddingTop:'20px',borderTop:'1px solid var(--ck-border)',fontSize:'13px',color:'var(--ck-muted)'}}>Field names, descriptions and quoted phrases are from Shopify's <a href="https://shopify.dev/docs/apps/data-warehouse/reference/schema/order_attribution_interactons" target="_blank" rel="noreferrer">order attribution interactions schema</a> and its <a href="https://help.shopify.com/en/manual/fulfillment/managing-orders/analytics/conversion-summary" target="_blank" rel="noreferrer">Viewing order conversion summary</a> help page, both checked 4 December 2026. Platform schemas and reporting behaviour change; verify against the current pages. No benchmark RTO figures by channel are quoted here because we have no sourced ones — measure your own.</p>
+      </div>
+    </div>
+
+    <div className="ck-col-right"><div className="ck-sticky"><div className="ck-toc-label">On this page</div><div className="ck-toc"><a href="#blended">Why the blend hides it</a><a href="#data">Where the data lives</a><a href="#join">Build the join</a><a href="#metrics">What to measure</a><a href="#causes">Four causes</a><a href="#confounders">Rule these out first</a><a href="#feedback">Feed the outcome back</a><a href="#responses">Responses short of cutting</a><a href="#cadence">Cadence and the report</a></div><div className="ck-cta"><input type="email" placeholder="Email address" /><a href="https://codking.tech" className="ck-btn-primary">Start for free</a><a href="https://codking.tech" className="ck-btn-secondary">Contact sales</a></div></div></div>
+  </div>
+
+  <div className="ck-footer">
+    <div className="ck-footer-inner">
+      <div className="ck-footer-brand">
+        <div className="ck-footer-logo">COD King</div>
+        <p className="ck-footer-tagline">Practical guides, strategies, and product insights for Shopify merchants managing Cash on Delivery.</p>
+      </div>
+
+      <div className="ck-footer-cols">
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">Blog</div>
+          <a href="/blog">All articles</a>
+          <a href="/blog/rto-by-acquisition-channel">RTO by Acquisition Channel</a>
+          <a href="/blog/cod-remittance-reconciliation">COD Remittance Reconciliation</a>
+          <a href="/blog/shopify-automation-cod-operations">Automating COD Operations</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing for COD Operations</a>
+          <a href="/blog/courier-ndr-reason-codes">Courier NDR Reason Codes</a>
+          <a href="/blog/understanding-cod-verification">Understanding COD Verification</a>
+          <a href="/blog/reduce-rto-for-cod-orders">How to Reduce RTO for COD Orders</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging and COD Refusals</a>
+          <a href="/blog/cod-returns-qc-restocking">COD Returns QC and Restocking</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange or Refund on a COD Order</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat COD Buyers</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing and COD Returns</a>
+          <a href="/blog/cod-fraud-repeat-offenders">COD Fraud and Repeat Refusers</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/address-quality-cod-orders">Address Quality for COD Orders</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">COD Pincode Serviceability</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 and Tier-3 COD Operations</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed for COD Orders</a>
+          <a href="/blog/cod-return-cost-reverse-logistics">What a COD Return Costs</a>
+          <a href="/blog/festive-season-cod-operations">Running COD Through a Festive Peak</a>
+          <a href="/blog/rto-benchmarks-india">RTO Benchmarks for Indian D2C</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid Conversion</a>
+          <a href="/blog/prepaid-incentive-design">Designing a Prepaid Incentive</a>
+          <a href="/blog/partial-cod-payment-advance-amount">How Much COD Advance to Collect</a>
+          <a href="/blog/courier-weight-disputes">Courier Weight Disputes</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Best COD Verification Apps</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Native Checkout vs COD Form</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">How to Reduce COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization for Shopify Stores</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options for Indian E-commerce</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycles and Cash Flow</a>
+        </div>
+
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">COD King</div>
+          <a href="https://apps.shopify.com/cash-on-delivery-cod-order-confirmation" target="_blank" rel="noreferrer">Shopify App Store</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-footer-bottom">© 2026 COD King</div>
+  </div>
+</div>
