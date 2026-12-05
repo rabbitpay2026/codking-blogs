@@ -1,0 +1,228 @@
+---
+title: "COD King vs Cashfree CODFIRM: Who Scores the Risk, and What You Pay Per Order"
+sidebarTitle: "COD King vs CODFIRM"
+description: "CODFIRM comes out of a payments company and bills per COD order. COD King sits on your checkout and bills per message. What each listing and Cashfree's own documentation described on 5 December 2026, and which billing shape fits how you actually verify."
+mode: "custom"
+public: true
+isPublic: true
+hideFooterPagination: true
+tag: "Tooling & Checkout"
+---
+
+<div className="ck-shell">
+  <a href="/blog" className="ck-back">← All articles</a>
+
+  <div className="ck-head">
+    <div className="ck-eyebrow">Tooling & Checkout · December 2026</div>
+    <h1 className="ck-title">COD King vs Cashfree CODFIRM: Who Scores the Risk, and What You Pay Per Order</h1>
+    <div className="ck-readtime">13 minutes read</div>
+  </div>
+
+  <div className="ck-layout">
+    <div className="ck-col-left">
+      <div className="ck-sticky">
+        <div className="ck-author-mount" data-category="Tooling & Checkout" data-slug="cod-king-vs-cashfree-codfirm" />
+
+        <div className="ck-navlabel" style={{marginTop:'32px',paddingTop:'24px',borderTop:'1px solid var(--ck-border)'}}>COD & RTO</div>
+
+        <div className="ck-nav">
+          <a href="/blog/rto-by-acquisition-channel">RTO by Channel</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing</a>
+          <a href="/blog/courier-ndr-reason-codes">NDR Reason Codes</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange vs Refund</a>
+          <a href="/blog/cod-returns-qc-restocking">Returns QC & Restocking</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-fraud-repeat-offenders">Fraud & Repeat Refusers</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Payments & Pricing</div>
+
+        <div className="ck-nav">
+          <a href="/blog/cod-remittance-reconciliation">Remittance Reconciliation</a>
+          <a href="/blog/prepaid-incentive-design">Prepaid Incentive Design</a>
+          <a href="/blog/courier-weight-disputes">Weight Disputes</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid</a>
+          <a href="/blog/partial-cod-payment-advance-amount">COD Advance Amount</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycle</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Tooling & Checkout</div>
+
+        <div className="ck-nav">
+          <a href="/blog/cod-king-vs-cashfree-codfirm" className="is-current">COD King vs CODFIRM</a>
+          <a href="/blog/shopify-automation-cod-operations">COD Automation Rules</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Choosing a COD App</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-col-main">
+      <div className="ck-cover ck-cover--verification" style={{background:'#EEF6E7','--ck-cover-fg':'#2E4A18','--ck-cover-accent':'#6FBE3A',aspectRatio:'2 / 1'}}><div className="ck-cover-art"><svg viewBox="0 0 640 342" style={{width:'100%',height:'auto',display:'block'}} xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A two-column diagram comparing where the cash on delivery risk decision is made in each product: the risk signal, who sets the rules, the buyer-side action, and what the merchant is billed on"><g fontFamily="system-ui, sans-serif"><text x="16" y="22" fontSize="12" fontWeight="600" fill="#6FBE3A" letterSpacing="1.2">WHERE THE COD DECISION IS MADE, AND WHAT IT IS BILLED ON</text><line x1="16" y1="32" x2="624" y2="32" stroke="#CFE4BC" strokeWidth="1" /><text x="16" y="56" fontSize="11" fontWeight="700" fill="#2E4A18" letterSpacing="0.7">COD KING</text><text x="336" y="56" fontSize="11" fontWeight="700" fill="#2E4A18" letterSpacing="0.7">CASHFREE CODFIRM</text><rect x="16" y="66" width="288" height="54" rx="7" fill="#FFFFFF" stroke="#CFE4BC" strokeWidth="1.5" /><text x="28" y="84" fontSize="11" fontWeight="600" fill="#111111">RISK SIGNAL</text><text x="28" y="100" fontSize="11" fill="#667085">Your own orders, pincodes and</text><text x="28" y="114" fontSize="11" fill="#667085">refusal history</text><rect x="336" y="66" width="288" height="54" rx="7" fill="#FFFFFF" stroke="#6FBE3A" strokeWidth="2" /><text x="348" y="84" fontSize="11" fontWeight="600" fill="#111111">RISK SIGNAL</text><text x="348" y="100" fontSize="11" fill="#667085">ML model on phone, address, cart,</text><text x="348" y="114" fontSize="11" fill="#667085">merchant history, 10+ parameters</text><rect x="16" y="126" width="288" height="54" rx="7" fill="#FFFFFF" stroke="#6FBE3A" strokeWidth="2" /><text x="28" y="144" fontSize="11" fontWeight="600" fill="#111111">WHO SETS THE RULES</text><text x="28" y="160" fontSize="11" fill="#667085">You, in the app: rules by pincode,</text><text x="28" y="174" fontSize="11" fill="#667085">cart value, product or risk</text><rect x="336" y="126" width="288" height="54" rx="7" fill="#FFFFFF" stroke="#CFE4BC" strokeWidth="1.5" /><text x="348" y="144" fontSize="11" fontWeight="600" fill="#111111">WHO SETS THE RULES</text><text x="348" y="160" fontSize="11" fill="#667085">You supply score bands; Cashfree's</text><text x="348" y="174" fontSize="11" fill="#667085">team applies them on the backend</text><rect x="16" y="186" width="288" height="54" rx="7" fill="#FFFFFF" stroke="#6FBE3A" strokeWidth="2" /><text x="28" y="204" fontSize="11" fontWeight="600" fill="#111111">BUYER-SIDE ACTION</text><text x="28" y="220" fontSize="11" fill="#667085">OTP, then WhatsApp, SMS or IVR;</text><text x="28" y="234" fontSize="11" fill="#667085">partial COD; auto-cancel</text><rect x="336" y="186" width="288" height="54" rx="7" fill="#FFFFFF" stroke="#CFE4BC" strokeWidth="1.5" /><text x="348" y="204" fontSize="11" fontWeight="600" fill="#111111">BUYER-SIDE ACTION</text><text x="348" y="220" fontSize="11" fill="#667085">OTP at checkout, hide or block COD,</text><text x="348" y="234" fontSize="11" fill="#667085">prepaid-first offers, WhatsApp alerts</text><rect x="16" y="246" width="288" height="48" rx="7" fill="#F7FBF3" stroke="#CFE4BC" strokeWidth="1.5" /><text x="28" y="264" fontSize="11" fontWeight="600" fill="#111111">BILLED ON</text><text x="28" y="282" fontSize="11" fill="#667085">Messages sent, plus a % of partial-paid orders</text><rect x="336" y="246" width="288" height="48" rx="7" fill="#F7FBF3" stroke="#CFE4BC" strokeWidth="1.5" /><text x="348" y="264" fontSize="11" fontWeight="600" fill="#111111">BILLED ON</text><text x="348" y="282" fontSize="11" fill="#667085">Every COD order, plus a monthly plan fee</text><line x1="16" y1="308" x2="624" y2="308" stroke="#CFE4BC" strokeWidth="1" /><text x="16" y="326" fontSize="11" fill="#667085">A green border marks the side with the stronger documented claim on that row. Read on 5 December 2026.</text></g></svg></div></div>
+      <div className="ck-summary"><div className="ck-summary-label">Summary</div><p>CODFIRM is a payments company's COD product: its RTO model is documented as machine learning over phone numbers, addresses, cart contents, merchant history and more, and it bills a fee on every COD order you take. COD King is a verification and partial-payment layer that bills on the messages you actually send. The decisive questions are therefore how much of your COD book you intend to intervene on, and whether you are willing to have risk rules configured by a vendor rather than by you. Everything factual below was read on 5 December 2026 from each app's own listing and Cashfree's own documentation.</p></div>
+
+      <div className="ck-body">
+        <p className="ck-lede">Most comparisons in this category pit one verification app against another, and the differences come down to channels and copy. This one is different, because CODFIRM is published by a payments company and prices like one. Its Shopify listing charges a fee on every Cash on Delivery order that passes through your store, whether or not the app did anything to that order. COD King charges for the messages it sends and takes a percentage of orders where it actually collected an advance. That single structural difference decides the comparison for most brands, in one direction or the other, before you get to features.</p>
+
+        <p>A note on method, because comparisons like this are usually written from memory. Everything factual here was read on 5 December 2026 from the Cashfree CODFIRM Shopify App Store listing, from Cashfree's own Cash on Delivery and RTO Intelligence documentation, and from the COD King listing. Where a listing does not describe something, this article says that about the listing rather than claiming the product cannot do it — listings are marketing pages and shipped features routinely never reach them. One of these apps is ours, so there is a section below on where COD King is the wrong choice. Read that first if you are short of time.</p>
+
+        <h2 id="shape">Two different billing shapes</h2>
+
+        <p>CODFIRM's listing publishes four plans. Free is free to install, described as being for "less than 100 COD orders a month", with a per-COD-order charge of \$0.02 in India. Pro at \$5 per month gives unlimited orders at the same per-order rate. Premium at \$9.99 per month adds \$0.01 per OTP for customer login. Enterprise at \$50 per month drops the India per-order rate to \$0.01 and keeps the per-OTP charge. All of it bills in USD every 30 days.</p>
+
+        <p>Read that structure carefully, because it has an operational consequence. The per-order fee attaches to the COD order, not to the intervention. If you run a <a href="/blog/cod-risk-scoring">risk-scored policy</a> where only the worst slice of orders gets friction — which is what we would recommend to almost any brand with enough history to score on — you still pay on the other four fifths. The fee is a tax on COD volume rather than a price for work done.</p>
+
+        <p>COD King's listing prices the other way round. The free tier is free to install, with WhatsApp and SMS billed per message by country and 1.5% on partially paid orders; COD and prepaid orders themselves are free, and the COD form is capped at 60 orders. Pro at \$9.99 per month cuts message rates and the partial-paid fee to 0.8%, and adds COD rules, flexible COD fees, prepaid discounts and a 500-order form cap. Enterprise at \$39 adds a local SMS gateway, branded SMS, your own WhatsApp number at a stated \$0.001 per message plus Meta's own charge, 0.5% on partial-paid orders and a 10,000-order cap. Enterprise Plus at \$59 removes the partial-paid fee entirely, adds a Shopify Plus OTP extension at checkout, removes COD King branding and uncaps the form.</p>
+
+        <p>So the costs move with different things. CODFIRM's moves with how much COD you sell. COD King's moves with how often you talk to buyers and how often you collect an advance. Neither is cheaper in the abstract.</p>
+
+        <p>Work it out on your own book before you decide, with the arithmetic in one direction and then the other. Take your monthly COD order count, multiply by the per-order rate and add the plan fee: that is CODFIRM's floor, and it does not fall if you verify selectively. Then take the share of orders you actually intend to message, multiply by messages per order — a first attempt plus a retry on no-response is two, not one — and by your per-message rate, and add the percentage on however many orders end up part-paid. If you verify nearly everything and message repeatedly, the per-order model will often come out flatter and more predictable. If you verify a minority and lean on partial payment rather than messaging, the per-message model is usually the cheaper one. The point is that the answer is a property of your policy, not of the price list.</p>
+
+        <h2 id="rto">CODFIRM's strongest claim is its risk model, and it is documented</h2>
+
+        <p>Most COD apps say "RTO intelligence" and leave it there. Cashfree publishes more than that, which is to its credit and worth reading before you evaluate anything else.</p>
+
+        <p>Its RTO Intelligence documentation states that the feature uses a machine learning model, that it "goes beyond historical order count", and that the inputs include customer phone numbers, shipping addresses, cart items, merchant transaction history and "10+ other parameters". It describes integrating shipping provider credentials to give end-to-end order visibility, which it says improves prediction accuracy, and it names Delhivery and Selloship as examples. The actions described are disabling COD for high-risk customers and restricting high-risk orders to prepaid.</p>
+
+        <p>That is a materially stronger signal than a single store can build on its own. Our own piece on <a href="/blog/cod-risk-scoring">COD risk scoring</a> is blunt about the ceiling: a model trained on your order history cannot see a buyer who has refused parcels at three other stores, and if your history is thin the ceiling is low. A payments company sitting across many merchants' transaction data does not have that problem to the same degree. If your store is young, this is the single best argument on CODFIRM's side and you should weight it heavily.</p>
+
+        <p>Two things in the same documentation are worth knowing before you plan around it. First, it says you must link shipping provider credentials before the RTO toggle can be turned on, so the feature depends on a courier integration rather than working on Shopify data alone. Second, it describes the configuration path as you providing score ranges for low, medium and high risk and the payment modes to disable for each, with Cashfree's team applying those rules on the backend, and it says activation alone does not complete setup — you contact Cashfree to finish it.</p>
+
+        <p>Neither of those is a flaw. A vendor-configured model is often better configured than a self-serve one, and plenty of operators would rather hand the thresholds to someone who sees the distribution. But it changes the cadence of your work. If you want to tighten a threshold on the Thursday of a festive week because refusals in one lane spiked overnight, a rule you change yourself and a rule a vendor changes for you are different operational objects. Ask, on the call, what the turnaround on a threshold change is.</p>
+
+        <h2 id="codking-side">What the CODFIRM listing does not describe</h2>
+
+        <p>Three differences, stated as facts about the listing on the day we read it rather than as claims about the product.</p>
+
+        <p><strong>Voice as a confirmation channel.</strong> COD King's listing names IVR as one of three confirmation channels alongside WhatsApp and SMS. CODFIRM's listing describes OTP verification at checkout and WhatsApp alerts for confirmation, shipping, out-for-delivery and delivery, and does not mention IVR or automated voice calls. In tier-3 lanes this is not a footnote — a WhatsApp message to a handset shared across a household gets read by nobody in particular, and a ringing phone gets answered. In metros it matters much less. Our breakdown of <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp versus SMS versus IVR</a> explains how to measure reach per channel on your own orders instead of arguing about it.</p>
+
+        <p><strong>Auto-cancelling unconfirmed orders.</strong> COD King's listing describes confirmation with auto-cancel of unconfirmed orders. CODFIRM's listing describes blocking COD for high-risk customers at checkout, which is a different control at a different moment: one decides whether the order may be placed, the other decides what happens to an order already placed but never confirmed. Both are legitimate; which you need depends on whether your leak is at checkout or in the gap before dispatch, and <a href="/blog/dispatch-speed-cod-orders">dispatch speed</a> is usually what determines how wide that gap is.</p>
+
+        <p><strong>Partial payment — with an important correction.</strong> CODFIRM's Shopify listing does not mention partial COD, advance or upfront payment. It would be wrong to conclude from that that Cashfree does not offer it. Cashfree's own Cash on Delivery documentation for One Click Checkout describes partial COD explicitly, as collecting either a flat amount or a percentage of order value upfront, and suggests it for high-value or first-time orders. So the capability exists in the Cashfree stack; what we cannot tell from the pages we read is how it is packaged relative to the app listed on the App Store. That is exactly the sort of thing to put in writing before you sign, and it is why we will not claim a competitor lacks a feature on the strength of a listing alone.</p>
+
+        <p>One more worth asking both vendors rather than inferring: neither listing mentions writing Shopify order tags on confirmation or cancellation. If your picking rules, <a href="/blog/courier-allocation-cod-orders">courier allocation</a> or 3PL integration key off order tags — and they usually should — ask directly.</p>
+
+        <h2 id="listing">Listing details checked today</h2>
+
+        <p>On 5 December 2026, the CODFIRM listing displayed 4.7 across 51 reviews, with 44 five-star, 1 four-star, no three- or two-star and 6 one-star. It is published by CODFIRM of Gurugram, lists cashfree.com as its website, launched on 9 October 2020, and names English as its only interface language. Its "Works with" field lists Checkout, Customer accounts and Shopify Admin alongside the messaging platforms AiSensy, Freshchat, Gupshup, Netcore, Tellephant and Yellow.ai — a set that tells you this is built to sit in front of messaging infrastructure you may already run.</p>
+
+        <p>The COD King listing displayed 5.0 across 1,019 reviews and launched on 20 May 2021.</p>
+
+        <p>Both of those numbers move constantly, and both are weaker signals than they look. Review volume tracks install base and how persistently a vendor asks for reviews at least as much as it tracks quality, and a 51-review sample moves by a whole tenth of a point on two reviews. What is worth your time is reading the one-star reviews on both listings: they tell you which failure modes are live right now better than any comparison table, this one included.</p>
+
+        <h2 id="codfirm-better">Where CODFIRM is the better choice</h2>
+
+        <p>Four cases, none of them marginal.</p>
+
+        <p><strong>Your store is too new to score on its own data.</strong> A model built across a payment company's merchant base will beat anything you can derive from a few thousand orders of your own. This is the strongest argument on its side and it is a structural one, not a feature list.</p>
+
+        <p><strong>You are already a Cashfree merchant.</strong> One vendor, one contract, one support path and one dashboard covering COD controls and payments is a real operational saving, and the per-order economics may look different inside a wider commercial relationship than they do on a public price list. Ask.</p>
+
+        <p><strong>You verify nearly every COD order and message heavily.</strong> This is where a per-order fee beats a per-message one. If every order gets an OTP and a confirmation attempt and a retry, a flat per-order rate is predictable in a way per-message pricing is not.</p>
+
+        <p><strong>You would rather a vendor owned the thresholds.</strong> Some teams have nobody who will own a risk policy. A configured-for-you model that quietly blocks COD on the worst slice is better than a self-serve model nobody tunes. Be honest about which kind of team you are.</p>
+
+        <h2 id="wrong">When COD King is the wrong choice</h2>
+
+        <p>Several cases, and we would rather you found them now than after migrating.</p>
+
+        <p><strong>Your RTO is not an intent problem.</strong> Verification turns a doorstep refusal into a pre-dispatch cancellation, which is cheaper but is not a delivery. If your returns come from sizing, transit damage or parcels arriving two weeks late, no verification app helps. <a href="/blog/apparel-sizing-cod-returns">Sizing</a>, <a href="/blog/packaging-damage-cod-refusals">packaging</a> and dispatch speed are the fixes, and an app that confirms intent will cheerfully confirm intent on orders that were always coming back.</p>
+
+        <p><strong>You need cross-merchant risk data.</strong> We score on your own order history, your own pincode performance and your own refusal patterns. If you do not have enough of that yet, we are the wrong tool for the first few months and a network product is the right one.</p>
+
+        <p><strong>Your volume is small.</strong> At a handful of COD orders a day, a person calling customers is cheaper, warmer and far more informative than any automation, and ten conversations will teach you more than a month of dashboards.</p>
+
+        <p><strong>Nobody will action the output.</strong> Risk flags, COD rules and partial-payment thresholds only pay for themselves if someone changes a courier, a payment option or a pincode policy in response. If no one owns that, the app is a line item. Our wider survey, <a href="/blog/best-cod-verification-apps-shopify">how to choose a COD verification app</a>, applies the same test across the field.</p>
+
+        <h2 id="decide">How to settle it</h2>
+
+        <p>These two can be tested against each other more cleanly than most pairs in this category, because neither requires you to replace your checkout to try it.</p>
+
+        <p>Start with the policy question, because it determines the economics. Decide what share of your COD orders you intend to intervene on. If the honest answer is "nearly all of them", price the per-order model first. If it is "the risky fifth", price the per-message model first. Do not choose a tool and then discover your policy.</p>
+
+        <p>Then ask CODFIRM three specific questions: what the turnaround is on a risk-threshold change, which shipping providers the RTO integration currently supports, and how partial payment is packaged relative to the App Store listing. All three are answerable on a call and none of them is answerable from a web page.</p>
+
+        <p>Then run the cheap test on whichever you are leaning away from. Install it on the free tier, run it for two weeks on a defined slice — every COD order above a value threshold, or every order into your worst twenty pincodes — and record five numbers each week: form or checkout completion rate, the share of orders where you actually reached the customer, the share reaching a confirmed state, median time from order to confirmation, and RTO on the tested slice against an untested control. If the last number does not move, nothing upstream of it mattered.</p>
+
+        <p>Where COD King fits, plainly: it is built for merchants who keep the checkout and gateway they have and want to decide which COD orders ship and on what terms — partial payment, COD fees, prepaid discounts and rules by pincode, cart value, product or risk, with OTP and WhatsApp, SMS or IVR confirmation in front of them, and the thresholds in your own hands. If what you want is a risk model trained on a payments network and someone else holding the dial, that is a different product and we are not it.</p>
+
+        <h2 id="short">The short version</h2>
+
+        <p>CODFIRM bills on COD volume — \$0.02 per COD order in India on its lower plans, \$0.01 at \$50 a month, plus per-OTP charges on the upper two — and its RTO model is documented as machine learning over phone numbers, addresses, cart contents, merchant history and more, requiring a linked courier integration and configured by Cashfree's team from score bands you supply. COD King bills on messages sent plus a percentage of partially paid orders that falls to zero on the top tier, and puts the rules in the merchant's hands. On 5 December 2026 the CODFIRM listing showed 4.7 across 51 reviews, launched October 2020, English only; COD King showed 5.0 across 1,019 reviews, launched May 2021. If your store is young, your COD book is large and uniformly verified, or you want a vendor to own the risk thresholds, CODFIRM has the better case. If you verify selectively, lean on partial payment, and want to change a rule yourself on a Thursday in October, the per-message layer is the cheaper and more responsive answer.</p>
+
+        <p className="ck-sources" style={{marginTop:'32px',paddingTop:'20px',borderTop:'1px solid var(--ck-border)',fontSize:'13px',color:'var(--ck-muted)'}}>All factual claims above were read on 5 December 2026 from the <a href="https://apps.shopify.com/cod-order-confirmation-1" target="_blank" rel="noreferrer">Cashfree CODFIRM Shopify App Store listing</a>, <a href="https://www.cashfree.com/docs/payments/checkout/cod/overview" target="_blank" rel="noreferrer">Cashfree's Cash on Delivery documentation</a>, <a href="https://www.cashfree.com/docs/payments/checkout/cod/rto" target="_blank" rel="noreferrer">Cashfree's RTO Intelligence documentation</a>, and the <a href="https://apps.shopify.com/cash-on-delivery-cod-order-confirmation" target="_blank" rel="noreferrer">COD King Shopify App Store listing</a>. Ratings, review counts, plan names and prices on all of these change frequently; where this article says a listing or page does not mention something, that is a statement about that page on that date and not about the product. Verify anything that would change your decision.</p>
+      </div>
+    </div>
+
+    <div className="ck-col-right"><div className="ck-sticky"><div className="ck-toc-label">On this page</div><div className="ck-toc"><a href="#shape">Two billing shapes</a><a href="#rto">The risk model</a><a href="#codking-side">What the listing omits</a><a href="#listing">Listing details today</a><a href="#codfirm-better">Where CODFIRM wins</a><a href="#wrong">When COD King is wrong</a><a href="#decide">How to settle it</a><a href="#short">The short version</a></div><div className="ck-cta"><input type="email" placeholder="Email address" /><a href="https://codking.tech" className="ck-btn-primary">Start for free</a><a href="https://codking.tech" className="ck-btn-secondary">Contact sales</a></div></div></div>
+  </div>
+
+  <div className="ck-footer">
+    <div className="ck-footer-inner">
+      <div className="ck-footer-brand">
+        <div className="ck-footer-logo">COD King</div>
+        <p className="ck-footer-tagline">Practical guides, strategies, and product insights for Shopify merchants managing Cash on Delivery.</p>
+      </div>
+
+      <div className="ck-footer-cols">
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">Blog</div>
+          <a href="/blog">All articles</a>
+          <a href="/blog/rto-by-acquisition-channel">RTO by Acquisition Channel</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs Cashfree CODFIRM</a>
+          <a href="/blog/cod-remittance-reconciliation">COD Remittance Reconciliation</a>
+          <a href="/blog/shopify-automation-cod-operations">Automating COD Operations</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing for COD Operations</a>
+          <a href="/blog/courier-ndr-reason-codes">Courier NDR Reason Codes</a>
+          <a href="/blog/understanding-cod-verification">Understanding COD Verification</a>
+          <a href="/blog/reduce-rto-for-cod-orders">How to Reduce RTO for COD Orders</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging and COD Refusals</a>
+          <a href="/blog/cod-returns-qc-restocking">COD Returns QC and Restocking</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange or Refund on a COD Order</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat COD Buyers</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing and COD Returns</a>
+          <a href="/blog/cod-fraud-repeat-offenders">COD Fraud and Repeat Refusers</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/address-quality-cod-orders">Address Quality for COD Orders</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">COD Pincode Serviceability</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 and Tier-3 COD Operations</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed for COD Orders</a>
+          <a href="/blog/cod-return-cost-reverse-logistics">What a COD Return Costs</a>
+          <a href="/blog/festive-season-cod-operations">Running COD Through a Festive Peak</a>
+          <a href="/blog/rto-benchmarks-india">RTO Benchmarks for Indian D2C</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid Conversion</a>
+          <a href="/blog/prepaid-incentive-design">Designing a Prepaid Incentive</a>
+          <a href="/blog/partial-cod-payment-advance-amount">How Much COD Advance to Collect</a>
+          <a href="/blog/courier-weight-disputes">Courier Weight Disputes</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Best COD Verification Apps</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Native Checkout vs COD Form</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">How to Reduce COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization for Shopify Stores</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options for Indian E-commerce</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycles and Cash Flow</a>
+        </div>
+
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">COD King</div>
+          <a href="https://apps.shopify.com/cash-on-delivery-cod-order-confirmation" target="_blank" rel="noreferrer">Shopify App Store</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-footer-bottom">© 2026 COD King</div>
+  </div>
+</div>
