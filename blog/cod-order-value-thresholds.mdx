@@ -1,0 +1,287 @@
+---
+title: "COD Order Value Thresholds: Where to Cap, Where to Gate, Where to Switch It Off"
+sidebarTitle: "COD Value Thresholds"
+description: "A single \"COD available up to ₹X\" rule is three separate decisions pretending to be one. How to find the floor, the ceiling and the band between them from your own data — and why a gate beats a wall almost everywhere."
+mode: "custom"
+public: true
+isPublic: true
+hideFooterPagination: true
+tag: "Payments"
+---
+
+<div className="ck-shell">
+  <a href="/blog" className="ck-back">← All articles</a>
+
+  <div className="ck-head">
+    <div className="ck-eyebrow">Payments · December 2026</div>
+    <h1 className="ck-title">COD Order Value Thresholds: Where to Cap, Where to Gate, Where to Switch It Off</h1>
+    <div className="ck-readtime">11 minutes read</div>
+  </div>
+
+  <div className="ck-layout">
+    <div className="ck-col-left">
+      <div className="ck-sticky">
+        <div className="ck-author-mount" data-category="Payments" data-slug="cod-order-value-thresholds" />
+
+        <div className="ck-navlabel" style={{marginTop:'32px',paddingTop:'24px',borderTop:'1px solid var(--ck-border)'}}>COD & RTO</div>
+
+        <div className="ck-nav">
+          <a href="/blog/rto-by-acquisition-channel">RTO by Channel</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing</a>
+          <a href="/blog/courier-ndr-reason-codes">NDR Reason Codes</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange vs Refund</a>
+          <a href="/blog/cod-returns-qc-restocking">Returns QC & Restocking</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging & Damage</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 & Tier-3 COD</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">Pincode Serviceability</a>
+          <a href="/blog/cod-return-cost-reverse-logistics">Cost of a COD Return</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Payments & Pricing</div>
+
+        <div className="ck-nav">
+          <a href="/blog/cod-order-value-thresholds" className="is-current">COD Value Thresholds</a>
+          <a href="/blog/cod-remittance-reconciliation">Remittance Reconciliation</a>
+          <a href="/blog/prepaid-incentive-design">Prepaid Incentive Design</a>
+          <a href="/blog/courier-weight-disputes">Weight Disputes</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid</a>
+          <a href="/blog/partial-cod-payment-advance-amount">COD Advance Amount</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycle</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Tooling & Checkout</div>
+
+        <div className="ck-nav">
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs CODFIRM</a>
+          <a href="/blog/shopify-automation-cod-operations">COD Automation Rules</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Choosing a COD App</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Checkout vs COD Form</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-col-main">
+      <div className="ck-cover ck-cover--payments" style={{background:'#EDE9FF','--ck-cover-fg':'#241C57','--ck-cover-accent':'#5B3FD6',aspectRatio:'2 / 1'}}><div className="ck-cover-art"><svg viewBox="0 0 640 300" style={{width:'100%'}} xmlns="http://www.w3.org/2000/svg"><defs><marker id="ckThrArrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#5B3FD6" /></marker></defs><text x="16" y="22" fontSize="11" fontWeight="700" fill="#241C57" letterSpacing="1.3">ONE LADDER, FOUR TREATMENTS</text><rect x="16" y="32" width="146" height="36" rx="7" fill="#FFFFFF" stroke="#CFC2FA" strokeWidth="1.5" /><text x="30" y="55" fontSize="12" fontWeight="700" fill="#241C57">Below the floor</text><rect x="16" y="76" width="146" height="36" rx="7" fill="#FFFFFF" stroke="#7CD548" strokeWidth="2" /><text x="30" y="99" fontSize="12" fontWeight="700" fill="#2E4A18">Core band</text><rect x="16" y="120" width="146" height="36" rx="7" fill="#FFFFFF" stroke="#CFC2FA" strokeWidth="1.5" /><text x="30" y="143" fontSize="12" fontWeight="700" fill="#241C57">Above comfort</text><rect x="16" y="164" width="146" height="36" rx="7" fill="#5B3FD6" /><text x="30" y="187" fontSize="12" fontWeight="700" fill="#FFFFFF">Above the ceiling</text><line x1="166" y1="50" x2="196" y2="50" stroke="#5B3FD6" strokeWidth="1.5" markerEnd="url(#ckThrArrow)" /><line x1="166" y1="94" x2="196" y2="94" stroke="#5B3FD6" strokeWidth="1.5" markerEnd="url(#ckThrArrow)" /><line x1="166" y1="138" x2="196" y2="138" stroke="#5B3FD6" strokeWidth="1.5" markerEnd="url(#ckThrArrow)" /><line x1="166" y1="182" x2="196" y2="182" stroke="#5B3FD6" strokeWidth="1.5" markerEnd="url(#ckThrArrow)" /><rect x="204" y="32" width="420" height="36" rx="7" fill="#FFFFFF" stroke="#D9CEFF" strokeWidth="1.5" /><text x="220" y="55" fontSize="11" fontWeight="600" fill="#241C57">Prepaid only, or a COD fee the buyer pays — handling eats the margin</text><rect x="204" y="76" width="420" height="36" rx="7" fill="#FFFFFF" stroke="#D9CEFF" strokeWidth="1.5" /><text x="220" y="99" fontSize="11" fontWeight="600" fill="#241C57">COD open, one automated confirmation, standard courier</text><rect x="204" y="120" width="420" height="36" rx="7" fill="#FFFFFF" stroke="#D9CEFF" strokeWidth="1.5" /><text x="220" y="143" fontSize="11" fontWeight="600" fill="#241C57">Gate it: advance payment, verified call, best courier on the lane</text><rect x="204" y="164" width="420" height="36" rx="7" fill="#FFFFFF" stroke="#5B3FD6" strokeWidth="1.5" /><text x="220" y="187" fontSize="11" fontWeight="600" fill="#241C57">COD off — exposure per parcel too large to carry</text><line x1="16" y1="218" x2="624" y2="218" stroke="#D9CEFF" strokeWidth="1" /><text x="16" y="242" fontSize="11" fontWeight="700" fill="#241C57" letterSpacing="1.1">WHAT MOVES WHEN YOU MOVE A LINE</text><rect x="16" y="252" width="196" height="32" rx="5" fill="#5B3FD6" /><text x="30" y="272" fontSize="11" fontWeight="600" fill="#FFFFFF">Orders lost at the gate</text><rect x="222" y="252" width="196" height="32" rx="5" fill="#FFFFFF" stroke="#5B3FD6" strokeWidth="1.5" /><text x="236" y="272" fontSize="11" fontWeight="600" fill="#241C57">Return cost avoided</text><rect x="428" y="252" width="196" height="32" rx="5" fill="#FFFFFF" stroke="#7CD548" strokeWidth="2" /><text x="442" y="272" fontSize="11" fontWeight="600" fill="#2E4A18">Orders that go prepaid instead</text></svg></div></div>
+      <div className="ck-summary"><div className="ck-summary-label">Summary</div><p>Almost every Indian D2C store has a number above which COD disappears, and almost none can say how it was chosen. There are really three lines — a floor, a ceiling and the treatments in between — and each answers a different question. This is how to find all three from your own order table, what to do instead of blocking, where in the stack to enforce it, and how to tell whether a change actually made money.</p></div>
+
+      <div className="ck-body">
+        <p className="ck-lede">Ask ten operators where their COD cap came from and most will say it was already there. It was set once, early, by someone comparing notes with another brand, and it has survived a rate card renegotiation, a category launch and two festive seasons without being looked at. Meanwhile it is one of the few controls that silently decides which orders you are allowed to win.</p>
+
+        <p>The cap is not the problem. The problem is that a single number is being asked to do three unrelated jobs at once, and it can only be right for one of them.</p>
+
+        <h2 id="three">Three lines, not one</h2>
+
+        <p>Write them out separately, because each is answered with different data.</p>
+
+        <p><strong>The floor.</strong> The order value below which a COD order cannot pay for its own handling. Most stores do not have one, which is why their worst-margin orders are also their riskiest.</p>
+
+        <p><strong>The ceiling.</strong> The value above which a single refused parcel costs more than you are willing to lose on one shipment, or above which the cash simply cannot be collected at a door.</p>
+
+        <p><strong>The band between them.</strong> Not a yes or no at all, but a question of how much friction each slice of the band deserves. This is where most of the volume and almost all of the available improvement sits, and it is the part a single cap cannot express.</p>
+
+        <p>Treat them as one number and you get the familiar outcome: COD wide open on ₹399 orders that lose money whether they deliver or not, and shut off at ₹5,000 where a 20% advance would have been enough.</p>
+
+        <h2 id="proxy">What order value is actually standing in for</h2>
+
+        <p>Value is a proxy, and it is a proxy for three things that move in different directions. This is the whole reason one line cannot serve.</p>
+
+        <p><strong>Exposure per parcel.</strong> When a COD parcel is refused you lose forward freight, return freight, handling at both ends, and the time the unit spent out of stock. Most of that is roughly flat in rupees — a ₹400 refusal and a ₹4,000 refusal burn similar freight. What is not flat is the contribution you forfeited and the working capital you tied up. So exposure rises with value, but the fixed component dominates at the bottom of your range and the variable one dominates at the top. If you have not built the per-parcel figure yet, <a href="/blog/cod-return-cost-reverse-logistics">what a COD return actually costs</a> is the input this entire article depends on.</p>
+
+        <p><strong>Probability of refusal.</strong> Higher-value orders invite more hesitation at the door, and in most catalogues the relationship is not a clean straight line. There is usually a mid-band that performs worse than both the cheap impulse purchases and the considered high-value ones, because that is where discount-driven, low-intent orders cluster. Do not assume the direction. Measure it.</p>
+
+        <p><strong>Cash availability.</strong> This is the one that gets misread most often. Above roughly the point where a buyer has to keep physical cash set aside for a day, refusals start to include people who still want the product and did not have the notes when the rider arrived. That is a liquidity failure, not a change of mind, and the remedy is a payment option at the door or a partial advance — not a block.</p>
+
+        <p>Three forces, three shapes. Which is why the output of this exercise should be a small table, not a number.</p>
+
+        <h2 id="bands">Build the bands from your own order table</h2>
+
+        <p>The analysis is a single pass over your own history and takes an afternoon.</p>
+
+        <p>Pull six to twelve months of COD orders. Bucket them by order value into deciles — deciles rather than round numbers, so the buckets hold comparable volume and you are not reading noise at the top. For each bucket compute four things: orders attempted, delivered share, RTO share, and contribution per order <em>attempted</em> using your real return cost rather than just freight.</p>
+
+        <p>That last column is the one that decides. Contribution per attempted order already nets the winners against the losers, so it answers the only question that matters — does shipping COD in this band make money — without you having to reason about rates at all. Where it crosses zero is a candidate for a line.</p>
+
+        <p>Four confounders to rule out before believing the shape.</p>
+
+        <p><strong>Category mix.</strong> Value and category are entangled: your high-value deciles may be dominated by one collection whose returns are a fit problem, not a payment problem. Re-run the table within your two or three largest categories and see whether the shape survives.</p>
+
+        <p><strong>Discounting.</strong> Heavily discounted orders behave differently at the door and sit at particular value points. Flag them and check whether a bad band is really a bad promotion.</p>
+
+        <p><strong>Buyer mix.</strong> First-time buyers are not distributed evenly across value. Split the table by new versus returning, because the right threshold for the two is not the same — the reasoning is in <a href="/blog/first-time-vs-repeat-cod-buyers">first-time and repeat COD buyers</a>.</p>
+
+        <p><strong>Lane mix.</strong> If a value band skews toward lanes you already know are weak, you are looking at a <a href="/blog/cod-pincode-serviceability">serviceability</a> result wearing a value label.</p>
+
+        <p>If the shape holds after all four, you have something to act on. If it dissolves, the honest conclusion is that value is not your binding constraint and the threshold should be left alone while you fix what is.</p>
+
+        <h2 id="floor">The floor, which almost nobody sets</h2>
+
+        <p>Small COD orders carry fees that do not shrink with the order. Whether that is fatal depends entirely on the shape of your rate card, and the shapes genuinely differ.</p>
+
+        <p>India Post's published Cash on Delivery terms are a useful illustration of one shape: the fee is "1.6% of the COD amount recovered" for amounts up to ₹6,500, and above that "₹100 plus 1% of the amount exceeding ₹6,500," with taxes on top. That is proportional at the bottom. An aggregator's card may instead be a flat per-shipment collection charge, which is proportional to nothing and therefore brutal on a ₹350 order. Read your own card and work out which you have, because the two imply opposite floors.</p>
+
+        <p>Four instruments at the floor, roughly in order of how little they cost you in conversion:</p>
+
+        <p><strong>Align the COD floor with your free-shipping threshold.</strong> If shipping is already chargeable below ₹X, making COD unavailable below the same ₹X is a rule customers find coherent rather than arbitrary, and you only have one number to explain.</p>
+
+        <p><strong>Charge a COD fee below the floor and waive it above.</strong> This keeps the order available and prices the handling rather than refusing it. It also does useful selection work: buyers who pay the fee rather than switch to prepaid are telling you something.</p>
+
+        <p><strong>Set a minimum order value for COD.</strong> Blunt, easy to communicate, and it pushes cart value up for the customers who stay. It also loses the ones who do not, and that loss is invisible unless you measure it deliberately.</p>
+
+        <p><strong>Make small orders prepaid only.</strong> The strongest version. Defensible when your table shows the bottom decile is contribution-negative even on delivered orders, which happens more often than operators expect.</p>
+
+        <h2 id="ceiling">The ceiling, and the hard limits you may not know about</h2>
+
+        <p>Before you choose a ceiling, find out whether one has already been chosen for you.</p>
+
+        <p><strong>There are published caps.</strong> India Post's COD terms state that the amount to be collected "shall not exceed fifty thousand rupees (₹50,000/-)" per article, that the service is available to contractual customers under an agreement, and that insurance is optional regardless of the COD amount. Your aggregator and each courier on your panel will have their own per-shipment COD limits and insurance conditions written into the contract or the rate card. Check them rather than assuming, and check them per courier — a cap that binds on one partner may not bind on another, which is itself an allocation decision.</p>
+
+        <p><strong>Cash at the door is a real constraint.</strong> At high values the parcel asks the buyer to have a specific, large sum in notes available on an unannounced day. Where your courier supports a digital collection option on delivery, that single change addresses a chunk of high-value refusals without touching the threshold at all. Where it does not, an advance payment reduces the amount that has to exist as cash, which is the same fix by another route.</p>
+
+        <p><strong>Exposure concentration.</strong> At the top of your range a single refusal can erase the contribution from a meaningful number of delivered orders. The calculation to do is not the RTO rate in that band but how many good orders one bad one costs you — because that number is what tells you whether to gate or to close.</p>
+
+        <p>A ceiling is the right answer when the exposure is genuinely unmanageable or a contractual cap exists. Everywhere else, prefer a gate.</p>
+
+        <h2 id="gates">In the band, use gates rather than walls</h2>
+
+        <p>A wall converts a marginal order into no order. A gate converts it into a cheaper, likelier delivery. The band between the floor and the ceiling should be a ladder of escalating treatments, and the ladder should be ordered by what each rung costs you — not by how reassuring it feels.</p>
+
+        <p>The rungs, cheapest first: an automated confirmation message; an OTP or explicit confirm click; a human call; a partial advance; prepaid only. Each band in your table gets assigned a rung, and the assignment follows the contribution column — you spend friction where the loss it prevents exceeds the orders it costs. The channel economics of the first three are worked through in <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>, and sizing the advance is its own calculation, covered in <a href="/blog/partial-cod-payment-advance-amount">how much COD advance to collect</a>.</p>
+
+        <p>Two rungs that get skipped and should not be. Routing high-value COD to your best-performing courier on that specific lane costs nothing in conversion and is often the single highest-return gate available. And insuring the shipment, where the option exists, converts a variable tail risk into a known line item — which may be exactly what makes a band you had closed worth opening.</p>
+
+        <h2 id="combine">Value alone is a weak signal — combine it</h2>
+
+        <p>A threshold keyed only on cart value treats a customer with six completed deliveries exactly like a first-time buyer with a free-form address. You do not need custom infrastructure to do better.</p>
+
+        <p>Shopify's payment customization function input exposes both the cart cost — <code>subtotalAmount</code>, <code>totalAmount</code>, taxes and duties — and a <code>buyerIdentity</code> object documented as carrying customer data such as <code>amountSpent</code>, <code>numberOfOrders</code> and tags, along with cart attributes, delivery groups and line-item details including product tags and collections. That is enough to express "COD above ₹X only for customers with prior orders" or "no COD on this collection above ₹Y" as a rule in the checkout itself.</p>
+
+        <p>One caution on that. <code>numberOfOrders</code> counts orders placed, not parcels delivered — a serial refuser has a high order count and a terrible delivery record. If you lean on buyer history, lean on your own tag for completed deliveries rather than the raw count, for the reasons set out in the <a href="/blog/cod-fraud-repeat-offenders">repeat refusers</a> piece.</p>
+
+        <h2 id="implementation">Where to enforce it</h2>
+
+        <p>Three places, with different properties. Choose one to own the rule.</p>
+
+        <p><strong>In native checkout.</strong> Shopify's payments functions "rename, reorder, hide the payment methods available to customers during checkout," and its documentation notes that you can activate "a maximum of twenty-five payment customization functions on each store," that "Plan and geographical restrictions apply," and that "Only Shopify Plus stores support hiding specific placements." This is the cleanest enforcement point because the buyer never sees an option they cannot use, so there is no abandoned-at-the-last-step failure.</p>
+
+        <p><strong>In a replacement COD form.</strong> Total control over the rule and the messaging, at the cost of leaving Shopify's own checkout. The trade is laid out in <a href="/blog/native-checkout-vs-cod-order-form">native checkout or a replacement COD form</a>.</p>
+
+        <p><strong>After the order.</strong> Tag the order, hold fulfilment, and send a prepaid conversion link. Worst conversion of the three, and you need it anyway — because amounts change after an order is placed, and an order that crossed your ceiling on an edit has to be caught somewhere. The <a href="/blog/shopify-automation-cod-operations">tags, Flow and holds</a> article covers the wiring.</p>
+
+        <p>The failure mode worth naming: the same threshold implemented in two places with two different numbers. A checkout function that hides COD above ₹5,000 and an app rule that gates above ₹4,000 produces orders nobody can explain and a support queue nobody can answer. Pick the owner, and make the others read from it.</p>
+
+        <p>One more thing that breaks quietly. Whatever the gate does, the amount the courier is told to collect has to match the amount actually due. Delhivery's documentation on how it assigns a payment mode to fetched Shopify orders maps a financial status of "Paid" to Prepaid, and both "Pending" and "Partially Paid" to COD — the mode is right, but the collection figure on a partially paid order is the balance, not the order total. Gate an order into an advance and then ship it at full value, and you have created a short-collection dispute for yourself.</p>
+
+        <h2 id="category">Per-category overrides, not one store-wide number</h2>
+
+        <p>A store selling both ₹499 accessories and ₹8,000 outerwear has no single sensible threshold. Set the default store-wide, then override by product tag where the economics genuinely differ: fragile and bulky items where return handling is worse; categories with a known fit or expectation problem; anything whose return cannot be resold at full value.</p>
+
+        <p>Implement the overrides as tags read by the rule, never as values hardcoded into it. Thresholds change; the point of putting them behind a tag is that the next change is a data edit rather than a deployment.</p>
+
+        <h2 id="measure">Judging a threshold change honestly</h2>
+
+        <p>This is where most threshold work goes wrong, and the trap is specific: <strong>moving a threshold always improves your RTO rate.</strong> You removed the orders most likely to come back, so the ratio has to fall. It tells you nothing about whether you made money.</p>
+
+        <p>Four numbers, measured in the affected value band only, before and after:</p>
+
+        <p><strong>COD orders in the band.</strong> How many you gave up.</p>
+
+        <p><strong>Prepaid orders in the same band.</strong> The substitution rate is the entire question. If most of those buyers switched to prepaid, a wall was nearly free; if they vanished, it was expensive. Looking only at COD volume cannot distinguish the two.</p>
+
+        <p><strong>Delivered contribution from the band.</strong> After the full return cost, not after freight.</p>
+
+        <p><strong>Total store contribution.</strong> Because a band can improve while the store gets worse, if the gate pushed buyers out of a cart they would otherwise have grown.</p>
+
+        <p>Treat the change as a dated event with a clean window either side, and hold your other levers still while it runs. Randomised split testing of payment availability is awkward here for good reasons — you are varying what a customer is allowed to do, not a headline — so the practical approach is a clean before-and-after on one band, with the unaffected bands acting as your control for anything seasonal.</p>
+
+        <h2 id="review">When to revisit the lines</h2>
+
+        <p>Quarterly is enough as a cadence, but there are five events that should trigger a look regardless: a courier rate card change, a shift in courier mix, a new category launch, a change to your free-shipping threshold, and the run-up to a festive peak.</p>
+
+        <p>There is also slow market drift to account for. Data from logistics technology firm ClickPost, covering orders processed between January 2024 and November 2025, reported that "the share of prepaid orders increased to 41% in 2025 from 32% a year earlier." Whatever the exact figure for your own catalogue, a threshold calibrated three years ago was calibrated against a different payment mix and a different level of buyer comfort with paying upfront. The number that was protecting you then may simply be costing you orders now.</p>
+
+        <p>The deliverable from all of this is small and worth writing down: a floor, a ceiling, a treatment for each band in between, the category overrides, and the date you last checked. Four lines in a document beats a number nobody remembers choosing.</p>
+
+        <p>Where COD King fits in this: the rules that decide whether an order gets COD, a confirmation, or an advance request run per order against the cart value and the buyer's history, and the advance it collects is written back as the balance due at the door — so the threshold you set is the one the courier is actually told to collect against.</p>
+
+        <h2 id="sources-list">Sources</h2>
+
+        <p>Pages checked on 6 December 2026. Courier terms, platform capabilities and plan restrictions change; verify against your own contract, rate card and Shopify plan.</p>
+
+        <p><a href="https://indiapost.gov.in/MBE/Pages/Content/COD.aspx" target="_blank" rel="noreferrer">India Post — Cash on Delivery (COD) Facility</a> (COD ceiling and fee structure)<br /><a href="https://shopify.dev/docs/api/functions/reference/payment-customization" target="_blank" rel="noreferrer">Shopify — Payment Customization Function API</a> (function input fields)<br /><a href="https://shopify.dev/docs/apps/build/checkout/payments" target="_blank" rel="noreferrer">Shopify — About functions in payments</a> (capabilities, the twenty-five function limit, plan restrictions)<br /><a href="https://help.delhivery.com/docs/cod-vs-prepaid-assignment" target="_blank" rel="noreferrer">Delhivery — COD vs Prepaid assignment</a> (page updated August 2023)<br /><a href="https://www.socialsamosa.com/report/prepaid-e-commerce-orders-rise-10958917" target="_blank" rel="noreferrer">Social Samosa — Prepaid e-commerce orders rise to 41%</a> (reporting ClickPost data, published 30 December 2025)</p>
+      </div>
+    </div>
+
+    <div className="ck-col-right"><div className="ck-sticky"><div className="ck-toc-label">On this page</div><div className="ck-toc"><a href="#three">Three lines, not one</a><a href="#proxy">What value stands in for</a><a href="#bands">Build the bands</a><a href="#floor">The floor</a><a href="#ceiling">The ceiling</a><a href="#gates">Gates, not walls</a><a href="#combine">Combining signals</a><a href="#implementation">Where to enforce it</a><a href="#category">Category overrides</a><a href="#measure">Judging a change</a><a href="#review">When to revisit</a></div><div className="ck-cta"><input type="email" placeholder="Email address" /><a href="https://codking.tech" className="ck-btn-primary">Start for free</a><a href="https://codking.tech" className="ck-btn-secondary">Contact sales</a></div></div></div>
+  </div>
+
+  <div className="ck-footer">
+    <div className="ck-footer-inner">
+      <div className="ck-footer-brand">
+        <div className="ck-footer-logo">COD King</div>
+        <p className="ck-footer-tagline">Practical guides, strategies, and product insights for Shopify merchants managing Cash on Delivery.</p>
+      </div>
+
+      <div className="ck-footer-cols">
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">Blog</div>
+          <a href="/blog">All articles</a>
+          <a href="/blog/rto-by-acquisition-channel">RTO by Acquisition Channel</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs Cashfree CODFIRM</a>
+          <a href="/blog/cod-remittance-reconciliation">COD Remittance Reconciliation</a>
+          <a href="/blog/shopify-automation-cod-operations">Automating COD Operations</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing for COD Operations</a>
+          <a href="/blog/courier-ndr-reason-codes">Courier NDR Reason Codes</a>
+          <a href="/blog/understanding-cod-verification">Understanding COD Verification</a>
+          <a href="/blog/reduce-rto-for-cod-orders">How to Reduce RTO for COD Orders</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging and COD Refusals</a>
+          <a href="/blog/cod-returns-qc-restocking">COD Returns QC and Restocking</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange or Refund on a COD Order</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat COD Buyers</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing and COD Returns</a>
+          <a href="/blog/cod-fraud-repeat-offenders">COD Fraud and Repeat Refusers</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/address-quality-cod-orders">Address Quality for COD Orders</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">COD Pincode Serviceability</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 and Tier-3 COD Operations</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed for COD Orders</a>
+          <a href="/blog/cod-return-cost-reverse-logistics">What a COD Return Costs</a>
+          <a href="/blog/festive-season-cod-operations">Running COD Through a Festive Peak</a>
+          <a href="/blog/rto-benchmarks-india">RTO Benchmarks for Indian D2C</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid Conversion</a>
+          <a href="/blog/prepaid-incentive-design">Designing a Prepaid Incentive</a>
+          <a href="/blog/partial-cod-payment-advance-amount">How Much COD Advance to Collect</a>
+          <a href="/blog/courier-weight-disputes">Courier Weight Disputes</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Best COD Verification Apps</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Native Checkout vs COD Form</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">How to Reduce COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization for Shopify Stores</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options for Indian E-commerce</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycles and Cash Flow</a>
+          <a href="/blog/cod-order-value-thresholds">COD Order Value Thresholds</a>
+        </div>
+
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">COD King</div>
+          <a href="https://apps.shopify.com/cash-on-delivery-cod-order-confirmation" target="_blank" rel="noreferrer">Shopify App Store</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-footer-bottom">© 2026 COD King</div>
+  </div>
+</div>
