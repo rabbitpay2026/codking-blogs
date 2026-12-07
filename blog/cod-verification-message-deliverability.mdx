@@ -1,0 +1,225 @@
+---
+title: "Why Your COD Verification Messages Don't Arrive"
+sidebarTitle: "Verification Deliverability"
+description: "Confirmation rates fall for two reasons: customers ignoring you, and messages never reaching them. How DLT scrubbing and Meta's template rules silently kill COD verification, and how to tell which is happening."
+mode: "custom"
+public: true
+isPublic: true
+hideFooterPagination: true
+tag: "Tooling"
+---
+
+<div className="ck-shell">
+  <a href="/blog" className="ck-back">← All articles</a>
+
+  <div className="ck-head">
+    <div className="ck-eyebrow">Tooling · December 2026</div>
+    <h1 className="ck-title">Why Your COD Verification Messages Don't Arrive</h1>
+    <div className="ck-readtime">10 minutes read</div>
+  </div>
+
+  <div className="ck-layout">
+    <div className="ck-col-left">
+      <div className="ck-sticky">
+        <div className="ck-author-mount" data-category="Tooling" data-slug="cod-verification-message-deliverability" />
+
+        <div className="ck-navlabel" style={{marginTop:'32px',paddingTop:'24px',borderTop:'1px solid var(--ck-border)'}}>COD & RTO</div>
+
+        <div className="ck-nav">
+          <a href="/blog/rto-by-acquisition-channel">RTO by Channel</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing</a>
+          <a href="/blog/courier-ndr-reason-codes">NDR Reason Codes</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange vs Refund</a>
+          <a href="/blog/cod-returns-qc-restocking">Returns QC & Restocking</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging & Damage</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 & Tier-3 COD</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Payments & Pricing</div>
+
+        <div className="ck-nav">
+          <a href="/blog/cod-remittance-reconciliation">Remittance Reconciliation</a>
+          <a href="/blog/prepaid-incentive-design">Prepaid Incentive Design</a>
+          <a href="/blog/courier-weight-disputes">Weight Disputes</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid</a>
+          <a href="/blog/partial-cod-payment-advance-amount">COD Advance Amount</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options</a>
+          <a href="/blog/cod-order-value-thresholds">COD Value Thresholds</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycle</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Tooling & Checkout</div>
+
+        <div className="ck-nav">
+          <a href="/blog/cod-verification-message-deliverability" className="is-current">Verification Deliverability</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs CODFIRM</a>
+          <a href="/blog/shopify-automation-cod-operations">COD Automation Rules</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-col-main">
+      <div className="ck-cover ck-cover--verification" style={{background:'#EEF6E7','--ck-cover-fg':'#2E4A18','--ck-cover-accent':'#6FBE3A',aspectRatio:'2 / 1'}}><div className="ck-cover-art"><div className="ck-cover-rule" /><svg viewBox="0 0 800 340" style={{width:'100%',height:'auto',display:'block'}} role="img" aria-label="Two verification delivery chains, SMS and WhatsApp, with the checkpoint at which each one silently fails"><text x="14" y="20" fontSize="12" fontWeight="700" fill="#2E4A18" letterSpacing="1.2">WHERE A CONFIRMATION MESSAGE STOPS</text><text x="14" y="56" fontSize="12" fontWeight="700" fill="#667085" letterSpacing="0.8">SMS · DLT SCRUBBING</text><rect x="14" y="66" width="140" height="46" rx="8" fill="#FFFFFF" stroke="#734DFF" strokeWidth="1.5" /><text x="84" y="94" fontSize="13" fill="#111111" textAnchor="middle">Your app</text><line x1="158" y1="89" x2="166" y2="89" stroke="#734DFF" strokeWidth="1.5" /><polygon points="166,85 172,89 166,93" fill="#734DFF" /><rect x="172" y="66" width="140" height="46" rx="8" fill="#FFFFFF" stroke="#734DFF" strokeWidth="1.5" /><text x="242" y="94" fontSize="13" fill="#111111" textAnchor="middle">Aggregator</text><line x1="316" y1="89" x2="324" y2="89" stroke="#734DFF" strokeWidth="1.5" /><polygon points="324,85 330,89 324,93" fill="#734DFF" /><rect x="330" y="66" width="140" height="46" rx="8" fill="#3613B6" /><text x="400" y="94" fontSize="13" fontWeight="700" fill="#FFFFFF" textAnchor="middle">DLT scrub</text><line x1="474" y1="89" x2="482" y2="89" stroke="#734DFF" strokeWidth="1.5" /><polygon points="482,85 488,89 482,93" fill="#734DFF" /><rect x="488" y="66" width="140" height="46" rx="8" fill="#FFFFFF" stroke="#734DFF" strokeWidth="1.5" /><text x="558" y="94" fontSize="13" fill="#111111" textAnchor="middle">Operator</text><line x1="632" y1="89" x2="640" y2="89" stroke="#734DFF" strokeWidth="1.5" /><polygon points="640,85 646,89 640,93" fill="#734DFF" /><rect x="646" y="66" width="140" height="46" rx="8" fill="#FFFFFF" stroke="#7CD548" strokeWidth="2" /><text x="716" y="94" fontSize="13" fontWeight="700" fill="#111111" textAnchor="middle">Handset</text><line x1="242" y1="112" x2="242" y2="126" stroke="#667085" strokeWidth="1" strokeDasharray="3 3" /><text x="242" y="140" fontSize="11" fill="#667085" textAnchor="middle">header not approved</text><line x1="400" y1="112" x2="400" y2="126" stroke="#667085" strokeWidth="1" strokeDasharray="3 3" /><text x="400" y="140" fontSize="11" fill="#667085" textAnchor="middle">template or variable</text><text x="400" y="154" fontSize="11" fill="#667085" textAnchor="middle">untagged</text><line x1="558" y1="112" x2="558" y2="126" stroke="#667085" strokeWidth="1" strokeDasharray="3 3" /><text x="558" y="140" fontSize="11" fill="#667085" textAnchor="middle">preference / DND</text><text x="14" y="196" fontSize="12" fontWeight="700" fill="#667085" letterSpacing="0.8">WHATSAPP · TEMPLATE RULES</text><rect x="14" y="206" width="140" height="46" rx="8" fill="#FFFFFF" stroke="#734DFF" strokeWidth="1.5" /><text x="84" y="234" fontSize="13" fill="#111111" textAnchor="middle">Your app</text><line x1="158" y1="229" x2="166" y2="229" stroke="#734DFF" strokeWidth="1.5" /><polygon points="166,225 172,229 166,233" fill="#734DFF" /><rect x="172" y="206" width="140" height="46" rx="8" fill="#FFFFFF" stroke="#734DFF" strokeWidth="1.5" /><text x="242" y="234" fontSize="13" fill="#111111" textAnchor="middle">BSP</text><line x1="316" y1="229" x2="324" y2="229" stroke="#734DFF" strokeWidth="1.5" /><polygon points="324,225 330,229 324,233" fill="#734DFF" /><rect x="330" y="206" width="140" height="46" rx="8" fill="#3613B6" /><text x="400" y="228" fontSize="13" fontWeight="700" fill="#FFFFFF" textAnchor="middle">Category</text><text x="400" y="243" fontSize="13" fontWeight="700" fill="#FFFFFF" textAnchor="middle">check</text><line x1="474" y1="229" x2="482" y2="229" stroke="#734DFF" strokeWidth="1.5" /><polygon points="482,225 488,229 482,233" fill="#734DFF" /><rect x="488" y="206" width="140" height="46" rx="8" fill="#3613B6" /><text x="558" y="228" fontSize="13" fontWeight="700" fill="#FFFFFF" textAnchor="middle">Per-user</text><text x="558" y="243" fontSize="13" fontWeight="700" fill="#FFFFFF" textAnchor="middle">limit</text><line x1="632" y1="229" x2="640" y2="229" stroke="#734DFF" strokeWidth="1.5" /><polygon points="640,225 646,229 640,233" fill="#734DFF" /><rect x="646" y="206" width="140" height="46" rx="8" fill="#FFFFFF" stroke="#7CD548" strokeWidth="2" /><text x="716" y="234" fontSize="13" fontWeight="700" fill="#111111" textAnchor="middle">Handset</text><line x1="400" y1="252" x2="400" y2="266" stroke="#667085" strokeWidth="1" strokeDasharray="3 3" /><text x="400" y="280" fontSize="11" fill="#667085" textAnchor="middle">read as marketing</text><line x1="558" y1="252" x2="558" y2="266" stroke="#667085" strokeWidth="1" strokeDasharray="3 3" /><text x="558" y="280" fontSize="11" fill="#667085" textAnchor="middle">error 131049</text><text x="14" y="320" fontSize="11" fill="#667085">Every checkpoint fails quietly. None of them look like a customer who ignored you.</text></svg></div></div>
+      <div className="ck-summary"><div className="ck-summary-label">Summary</div><p>A falling confirmation rate has two possible causes, and they need opposite responses. Either customers are seeing your message and not acting, or the message never arrived. Two separate rulebooks — TRAI's DLT framework for SMS and voice, Meta's template rules for WhatsApp — can stop a verification message without telling your dashboard anything useful. This is how to tell the difference and fix the right one.</p></div>
+
+      <div className="ck-body">
+        <p className="ck-lede">Most teams treat verification response rate as a measure of customer behaviour. It usually is, until it isn't. When a confirmation rate drops by a third over a fortnight with no change to your copy, your catalogue or your traffic mix, the likeliest explanation is not that customers suddenly stopped caring. It is that a share of your messages stopped being delivered, and the system that stopped them had no obligation to tell you why.</p>
+
+        <p>This matters more for COD than for almost anything else you send, because the verification message sits on the critical path. A promotional broadcast that fails costs you a sale you might not have made. A confirmation message that fails costs you a dispatch decision: the order either ships unverified or sits in a hold queue until someone calls. Both outcomes are expensive, and both look identical to a non-response.</p>
+
+        <h2 id="chain">Two chains, two rulebooks</h2>
+
+        <p>SMS and voice to Indian numbers run through the Distributed Ledger Technology framework that TRAI's commercial communications regulations require. WhatsApp runs through Meta's own template system. They have nothing to do with each other, they fail for different reasons, and they report failure differently. If you run both channels — and most COD operations do — you are maintaining compliance in two unrelated regimes simultaneously.</p>
+
+        <p>The practical consequence is that "our messages aren't going out" is never a single diagnosis. It is a question about which chain, and at which checkpoint.</p>
+
+        <h2 id="dlt">The SMS chain: three registrations, any of which can break you</h2>
+
+        <p>Sending commercial SMS to Indian numbers requires three separate things to be registered and approved: your entity, your header (the sender ID), and every content template you intend to send. Messaging platform Plivo's DLT documentation states that only entities with approved headers can send SMS at all, and that headers are case-sensitive — <code>CODKNG</code> and <code>codkng</code> are two different registrations.</p>
+
+        <p>The part that catches operators out is the template. Templates are registered as fixed text with variable placeholders, and the message you actually send has to match a registered template. Plivo's documentation lists the common rejection causes, and most of them are mundane: double spaces in the template, template text under six characters, templates made up only of variable insertions, generic template names, and — the one that bites COD brands hardest — URLs, phone numbers and email addresses that have not been whitelisted under your brand, which Plivo notes cause delivery failure.</p>
+
+        <p>If your confirmation SMS contains a short link to a confirmation page, that link's domain has to be whitelisted. Change link shorteners, or let a marketing tool rewrite your URLs for click tracking, and you have silently created a message that no longer matches anything approved.</p>
+
+        <h2 id="variables">The variable-tagging change, and why old templates stopped working</h2>
+
+        <p>In November 2025 TRAI issued a Direction requiring that variable components in SMS content templates be pre-tagged at registration. According to TRAI's own press release on the Direction, dated 18 November 2025, senders must label each variable with its purpose — a URL field tagged as a URL, a callback number tagged as a callback number — because access providers cannot scrub a variable field they cannot identify. TRAI's stated reason was fraud and phishing that exploited untagged fields: an approved template with an unlabelled variable is a hole through which an arbitrary link can be inserted.</p>
+
+        <p>The press release gave existing templates 60 days to be modified, after which messages sent on non-compliant templates would be rejected and not delivered.</p>
+
+        <p>If your verification SMS templates were registered before that change and nobody revisited them, this is the first thing to check. The failure mode is exactly the one that is hardest to notice: the template still exists, your dashboard still shows messages submitted, and the rejection happens at the operator.</p>
+
+        <h2 id="category">Category choice is not a formality</h2>
+
+        <p>DLT content categories determine what scrubbing your message is subjected to, and picking the wrong one is a documented rejection cause rather than a technicality.</p>
+
+        <p>Per Plivo's documentation, the <strong>transactional</strong> category is for OTPs in banking and card transactions, and only banking enterprises should use it. A D2C brand selecting transactional for its order-confirmation OTP is using a category it is not entitled to, and Plivo lists exactly that as a reason templates get rejected.</p>
+
+        <p>The category that actually fits COD verification is <strong>service-implicit</strong>, which Plivo defines as covering any message arising from a customer's action or existing relationship with the enterprise — and explicitly includes transaction confirmations, delivery status updates and verification OTPs. This is the correct home for a confirmation message about an order the customer just placed.</p>
+
+        <p>The trap is content drift. Plivo's documentation notes that service content mixed with promotional content is treated as promotional. A confirmation message that also mentions a discount on the next order has reclassified itself, and promotional messages are subject to consent and preference scrubbing — which means customers who have registered a preference against commercial messages will never see it. Your verification message has quietly become opt-out-able. Keep the upsell in a separate send.</p>
+
+        <h2 id="whatsapp">The WhatsApp chain: category, then limit</h2>
+
+        <p>WhatsApp fails differently. There is no external regulator in the loop; Meta is the gatekeeper, and it enforces at two points.</p>
+
+        <p>The first is categorisation. Meta's template documentation describes three categories: marketing, utility and authentication. Utility must be non-promotional and specific to, requested by, or essential to the user, with order management given as a qualifying use. Authentication is for one-time passcodes only, and Meta's documentation states it requires a Template Library authentication template with a one-time password button, no URLs, media or emojis, and parameters limited to 15 characters.</p>
+
+        <p>Both routes work for COD verification. What you cannot do is write a utility template that reads like marketing, because Meta's documentation states that as of 9 April 2025 a utility template it judges to be marketing is approved as marketing by default — and that since 1 July 2024 it runs a recurring process that moves already-approved utility templates into marketing. The template keeps working. The status stays approved. Meta's documentation says businesses get advance notice, typically one day, through email, a WhatsApp Manager banner and a <code>template_category_update</code> webhook, with 60 days to appeal in Business Support Home.</p>
+
+        <p>One day of notice on a webhook nobody is watching is, operationally, no notice at all. This is worth wiring into an alert.</p>
+
+        <p>The second enforcement point is the one that does real damage to verification, and it only applies once you are in marketing. Meta documents a per-user limit on how many marketing templates an individual can receive from any business in a period, set dynamically from that user's recent marketing read rate and overall message volume. Messages beyond that limit are not delivered: Meta's documentation says the messages webhook fires with status <code>failed</code> and error code <code>131049</code>, and advises waiting at least 24 hours before resending, noting that repeated attempts inside that window can make further attempts to that user unavailable for up to 24 hours.</p>
+
+        <p>Read that against a COD workflow. A customer who is heavily marketed to by other businesses can be at their limit when your confirmation message goes out. If your template is categorised as marketing, your verification simply does not arrive — and the order looks like a non-response. Keeping verification templates genuinely utility-shaped is not a compliance nicety; it is what keeps them outside that limit.</p>
+
+        <p>One useful mechanic sits alongside it. Meta's documentation notes that when a user replies, a 24-hour customer service window opens, and marketing messages sent inside that window do not count toward the per-user limit. A verification flow that gets the customer to reply once — a button tap, a single word — buys you a day of unconstrained conversation. That is the structural argument for making the first message something the customer can respond to in one tap rather than a wall of text with a link.</p>
+
+        <h2 id="diagnosis">Telling non-delivery from non-response</h2>
+
+        <p>The whole problem is that your confirmation dashboard shows one number where there are three distinct events: message not delivered, message delivered and ignored, message delivered and answered. Most COD setups collapse the first two.</p>
+
+        <p>Separate them. For each verification attempt, store the channel, the template or header used, the provider's accepted/rejected status, the delivery callback, and the response. Then a drop in confirmations resolves immediately into one of three shapes:</p>
+
+        <p><strong>Submissions falling.</strong> The problem is upstream of the carrier — your own app, your queue, a credential or a rate limit. Rarely a compliance issue.</p>
+
+        <p><strong>Submissions steady, deliveries falling.</strong> This is the compliance shape. On SMS, check whether the template was recently edited, whether a URL in it changed, and whether variables are tagged. On WhatsApp, check the template's current category against what you registered, and count <code>131049</code> failures.</p>
+
+        <p><strong>Deliveries steady, responses falling.</strong> Now it is genuinely customer behaviour, and the fix is copy, timing, or the ask itself.</p>
+
+        <p>One caveat on SMS delivery data: Exotel's documentation notes that operators stopped sending delivery reports for promotional SMS sent on numeric sender IDs, which it now marks as submitted to the operator rather than delivered. If your verification SMS has drifted into the promotional category, you lose the delivery signal you need to diagnose it — another reason category discipline matters.</p>
+
+        <h2 id="operations">What to actually run</h2>
+
+        <p><strong>Keep a template register of your own.</strong> One sheet: every template you send, its channel, its DLT or Meta category, its registered ID, the URLs and numbers inside it, and the date it was last approved. This takes an hour to build and it is the difference between a ten-minute diagnosis and a week of guessing.</p>
+
+        <p><strong>Treat template text as code.</strong> Nobody edits a live verification template without checking what it is registered as. A marketing team member adding a discount line to a confirmation message is making a compliance change, and will not know it.</p>
+
+        <p><strong>Freeze templates before peak.</strong> Approval is not instant, and a rejected template during a festive rush means verification stops. Lock copy and run approvals weeks ahead.</p>
+
+        <p><strong>Monitor the category webhooks.</strong> Meta's <code>template_category_update</code> webhook and your BSP's notifications should land somewhere a human sees the same day, not in an inbox nobody opens.</p>
+
+        <p><strong>Keep a fallback on a different rulebook.</strong> The strongest argument for running WhatsApp and SMS and voice is not reach, it is independence. A DLT template rejection does not touch your WhatsApp templates, and a Meta recategorisation does not touch your SMS. A verification flow that escalates across channels degrades instead of stopping.</p>
+
+        <p>COD King sends verification across WhatsApp, SMS and IVR and logs per-attempt delivery and response separately, which is what makes the diagnosis above possible. What no app can do for you is hold your DLT registrations or keep your template copy compliant — those sit with your entity and your messaging provider, and they are where this class of problem almost always starts.</p>
+
+        <h2 id="sources">Sources</h2>
+
+        <p className="ck-sources">TRAI, <a href="https://trai.gov.in/sites/default/files/2025-11/PR_No.133_of_2025.PDF" target="_blank" rel="noreferrer">Press Release No. 133/2025 on pre-tagging of variable components in SMS content templates</a>, 18 November 2025 · Plivo, <a href="https://www.plivo.com/docs/sms/concepts/dlt-registration-process" target="_blank" rel="noreferrer">DLT registration process for sending SMS to India</a> · Meta, <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-categorization" target="_blank" rel="noreferrer">Template categorization</a> and <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/marketing-templates/per-user-limits/" target="_blank" rel="noreferrer">per-user marketing template limits</a> · Exotel, <a href="https://docs.exotel.com/messaging-apis/trai-regulations-on-commercial-communications-dlt-portal-sms-in-india" target="_blank" rel="noreferrer">TRAI regulations on commercial communications</a>. All checked 7 December 2026.</p>
+      </div>
+    </div>
+
+    <div className="ck-col-right"><div className="ck-sticky"><div className="ck-toc-label">On this page</div><div className="ck-toc"><a href="#chain">Two rulebooks</a><a href="#dlt">The SMS chain</a><a href="#variables">Variable tagging</a><a href="#category">Category choice</a><a href="#whatsapp">The WhatsApp chain</a><a href="#diagnosis">Diagnosing it</a><a href="#operations">What to run</a></div><div className="ck-cta"><input type="email" placeholder="Email address" /><a href="https://codking.tech" className="ck-btn-primary">Start for free</a><a href="https://codking.tech" className="ck-btn-secondary">Contact sales</a></div></div></div>
+  </div>
+
+  <div className="ck-footer">
+    <div className="ck-footer-inner">
+      <div className="ck-footer-brand">
+        <div className="ck-footer-logo">COD King</div>
+        <p className="ck-footer-tagline">Practical guides, strategies, and product insights for Shopify merchants managing Cash on Delivery.</p>
+      </div>
+
+      <div className="ck-footer-cols">
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">Blog</div>
+          <a href="/blog">All articles</a>
+          <a href="/blog/cod-verification-message-deliverability">Why COD Verification Messages Don't Arrive</a>
+          <a href="/blog/rto-by-acquisition-channel">RTO by Acquisition Channel</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs Cashfree CODFIRM</a>
+          <a href="/blog/cod-remittance-reconciliation">COD Remittance Reconciliation</a>
+          <a href="/blog/shopify-automation-cod-operations">Automating COD Operations</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing for COD Operations</a>
+          <a href="/blog/courier-ndr-reason-codes">Courier NDR Reason Codes</a>
+          <a href="/blog/understanding-cod-verification">Understanding COD Verification</a>
+          <a href="/blog/reduce-rto-for-cod-orders">How to Reduce RTO for COD Orders</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging and COD Refusals</a>
+          <a href="/blog/cod-returns-qc-restocking">COD Returns QC and Restocking</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange or Refund on a COD Order</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat COD Buyers</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing and COD Returns</a>
+          <a href="/blog/cod-fraud-repeat-offenders">COD Fraud and Repeat Refusers</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/address-quality-cod-orders">Address Quality for COD Orders</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">COD Pincode Serviceability</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 and Tier-3 COD Operations</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed for COD Orders</a>
+          <a href="/blog/cod-return-cost-reverse-logistics">What a COD Return Costs</a>
+          <a href="/blog/festive-season-cod-operations">Running COD Through a Festive Peak</a>
+          <a href="/blog/rto-benchmarks-india">RTO Benchmarks for Indian D2C</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid Conversion</a>
+          <a href="/blog/prepaid-incentive-design">Designing a Prepaid Incentive</a>
+          <a href="/blog/partial-cod-payment-advance-amount">How Much COD Advance to Collect</a>
+          <a href="/blog/courier-weight-disputes">Courier Weight Disputes</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Best COD Verification Apps</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Native Checkout vs COD Form</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">How to Reduce COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization for Shopify Stores</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options for Indian E-commerce</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycles and Cash Flow</a>
+          <a href="/blog/cod-order-value-thresholds">COD Order Value Thresholds</a>
+        </div>
+
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">COD King</div>
+          <a href="https://apps.shopify.com/cash-on-delivery-cod-order-confirmation" target="_blank" rel="noreferrer">Shopify App Store</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-footer-bottom">© 2026 COD King</div>
+  </div>
+</div>
