@@ -1,0 +1,234 @@
+---
+title: "Collecting COD Digitally at the Doorstep"
+sidebarTitle: "Digital COD Collection"
+description: "Cash on Delivery describes when the customer pays, not what they pay with. Separating the payment mode from the payment instrument removes a class of delivery failure — and creates a reconciliation problem you have to design for."
+mode: "custom"
+public: true
+isPublic: true
+hideFooterPagination: true
+tag: "Payments"
+---
+
+<div className="ck-shell">
+  <a href="/blog" className="ck-back">← All articles</a>
+
+  <div className="ck-head">
+    <div className="ck-eyebrow">Payments · December 2026</div>
+    <h1 className="ck-title">Collecting COD Digitally at the Doorstep</h1>
+    <div className="ck-readtime">11 minutes read</div>
+  </div>
+
+  <div className="ck-layout">
+    <div className="ck-col-left">
+      <div className="ck-sticky">
+        <div className="ck-author-mount" data-category="Payments" data-slug="digital-cod-collection" />
+
+        <div className="ck-navlabel" style={{marginTop:'32px',paddingTop:'24px',borderTop:'1px solid var(--ck-border)'}}>COD & RTO</div>
+
+        <div className="ck-nav">
+          <a href="/blog/rto-by-acquisition-channel">RTO by Channel</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing</a>
+          <a href="/blog/courier-ndr-reason-codes">NDR Reason Codes</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange vs Refund</a>
+          <a href="/blog/cod-returns-qc-restocking">Returns QC & Restocking</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging & Damage</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 & Tier-3 COD</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Payments & Pricing</div>
+
+        <div className="ck-nav">
+          <a href="/blog/digital-cod-collection" className="is-current">Digital COD Collection</a>
+          <a href="/blog/cod-remittance-reconciliation">Remittance Reconciliation</a>
+          <a href="/blog/prepaid-incentive-design">Prepaid Incentive Design</a>
+          <a href="/blog/courier-weight-disputes">Weight Disputes</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid</a>
+          <a href="/blog/partial-cod-payment-advance-amount">COD Advance Amount</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options</a>
+          <a href="/blog/cod-order-value-thresholds">COD Value Thresholds</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Tooling & Checkout</div>
+
+        <div className="ck-nav">
+          <a href="/blog/cod-verification-message-deliverability">Verification Deliverability</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs CODFIRM</a>
+          <a href="/blog/shopify-automation-cod-operations">COD Automation Rules</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-col-main">
+      <div className="ck-cover ck-cover--payments" style={{background:'#EDE9FF','--ck-cover-fg':'#241C57','--ck-cover-accent':'#5B3FD6',aspectRatio:'2 / 1'}}><div className="ck-cover-art"><div className="ck-cover-rule" /><svg viewBox="0 0 800 340" style={{width:'100%',height:'auto',display:'block'}} role="img" aria-label="The collection sequence at the door, compared: a cash leg with three failure points, and a digital leg with two control points"><text x="14" y="20" fontSize="12" fontWeight="700" fill="#241C57" letterSpacing="1.2">THE COLLECTION SEQUENCE AT THE DOOR</text><text x="14" y="56" fontSize="12" fontWeight="700" fill="#667085" letterSpacing="0.8">CASH</text><rect x="14" y="66" width="140" height="46" rx="8" fill="#FFFFFF" stroke="#5B3FD6" strokeWidth="1.5" /><text x="84" y="94" fontSize="13" fill="#111111" textAnchor="middle">Rider arrives</text><line x1="158" y1="89" x2="166" y2="89" stroke="#5B3FD6" strokeWidth="1.5" /><polygon points="166,85 172,89 166,93" fill="#5B3FD6" /><rect x="172" y="66" width="140" height="46" rx="8" fill="#FFFFFF" stroke="#5B3FD6" strokeWidth="1.5" /><text x="242" y="94" fontSize="13" fill="#111111" textAnchor="middle">Amount tendered</text><line x1="316" y1="89" x2="324" y2="89" stroke="#5B3FD6" strokeWidth="1.5" /><polygon points="324,85 330,89 324,93" fill="#5B3FD6" /><rect x="330" y="66" width="140" height="46" rx="8" fill="#3613B6" /><text x="400" y="88" fontSize="13" fontWeight="700" fill="#FFFFFF" textAnchor="middle">Notes on hand</text><text x="400" y="103" fontSize="13" fontWeight="700" fill="#FFFFFF" textAnchor="middle">and change</text><line x1="474" y1="89" x2="482" y2="89" stroke="#5B3FD6" strokeWidth="1.5" /><polygon points="482,85 488,89 482,93" fill="#5B3FD6" /><rect x="488" y="66" width="140" height="46" rx="8" fill="#FFFFFF" stroke="#5B3FD6" strokeWidth="1.5" /><text x="558" y="94" fontSize="13" fill="#111111" textAnchor="middle">Cash to hub</text><line x1="632" y1="89" x2="640" y2="89" stroke="#5B3FD6" strokeWidth="1.5" /><polygon points="640,85 646,89 640,93" fill="#5B3FD6" /><rect x="646" y="66" width="140" height="46" rx="8" fill="#FFFFFF" stroke="#7CD548" strokeWidth="2" /><text x="716" y="94" fontSize="13" fontWeight="700" fill="#111111" textAnchor="middle">Remitted</text><line x1="242" y1="112" x2="242" y2="126" stroke="#667085" strokeWidth="1" strokeDasharray="3 3" /><text x="242" y="140" fontSize="11" fill="#667085" textAnchor="middle">refusal at the door</text><line x1="400" y1="112" x2="400" y2="126" stroke="#667085" strokeWidth="1" strokeDasharray="3 3" /><text x="400" y="140" fontSize="11" fill="#667085" textAnchor="middle">no cash, no change,</text><text x="400" y="154" fontSize="11" fill="#667085" textAnchor="middle">reattempt tomorrow</text><line x1="558" y1="112" x2="558" y2="126" stroke="#667085" strokeWidth="1" strokeDasharray="3 3" /><text x="558" y="140" fontSize="11" fill="#667085" textAnchor="middle">shortfall, no receipt</text><text x="14" y="196" fontSize="12" fontWeight="700" fill="#667085" letterSpacing="0.8">DIGITAL</text><rect x="14" y="206" width="140" height="46" rx="8" fill="#FFFFFF" stroke="#5B3FD6" strokeWidth="1.5" /><text x="84" y="234" fontSize="13" fill="#111111" textAnchor="middle">Rider arrives</text><line x1="158" y1="229" x2="166" y2="229" stroke="#5B3FD6" strokeWidth="1.5" /><polygon points="166,225 172,229 166,233" fill="#5B3FD6" /><rect x="172" y="206" width="140" height="46" rx="8" fill="#3613B6" /><text x="242" y="228" fontSize="13" fontWeight="700" fill="#FFFFFF" textAnchor="middle">QR tied to</text><text x="242" y="243" fontSize="13" fontWeight="700" fill="#FFFFFF" textAnchor="middle">the AWB</text><line x1="316" y1="229" x2="324" y2="229" stroke="#5B3FD6" strokeWidth="1.5" /><polygon points="324,225 330,229 324,233" fill="#5B3FD6" /><rect x="330" y="206" width="140" height="46" rx="8" fill="#3613B6" /><text x="400" y="234" fontSize="13" fontWeight="700" fill="#FFFFFF" textAnchor="middle">UPI confirms</text><line x1="474" y1="229" x2="482" y2="229" stroke="#5B3FD6" strokeWidth="1.5" /><polygon points="482,225 488,229 482,233" fill="#5B3FD6" /><rect x="488" y="206" width="140" height="46" rx="8" fill="#FFFFFF" stroke="#5B3FD6" strokeWidth="1.5" strokeDasharray="4 4" /><text x="558" y="234" fontSize="13" fill="#667085" textAnchor="middle">no cash leg</text><line x1="632" y1="229" x2="640" y2="229" stroke="#5B3FD6" strokeWidth="1.5" /><polygon points="640,225 646,229 640,233" fill="#5B3FD6" /><rect x="646" y="206" width="140" height="46" rx="8" fill="#FFFFFF" stroke="#7CD548" strokeWidth="2" /><text x="716" y="234" fontSize="13" fontWeight="700" fill="#111111" textAnchor="middle">Remitted</text><line x1="242" y1="252" x2="242" y2="266" stroke="#667085" strokeWidth="1" strokeDasharray="3 3" /><text x="242" y="280" fontSize="11" fill="#667085" textAnchor="middle">never a personal VPA</text><line x1="400" y1="252" x2="400" y2="266" stroke="#667085" strokeWidth="1" strokeDasharray="3 3" /><text x="400" y="280" fontSize="11" fill="#667085" textAnchor="middle">reference per shipment</text><text x="14" y="320" fontSize="11" fill="#667085">The instrument changes which failures are possible. It does not change whether the customer wants the parcel.</text></svg></div></div>
+      <div className="ck-summary"><div className="ck-summary-label">Summary</div><p>"Cash on Delivery" bundles two decisions that do not have to travel together: when the customer pays, and what they pay with. Letting them pay digitally at the door removes the subset of failed deliveries caused by cash logistics rather than by intent, and produces a payment record per shipment. It also introduces a double-collection risk, a payee-identity question, and limits worth knowing before you promise anything at checkout.</p></div>
+
+      <div className="ck-body">
+        <p className="ck-lede">A meaningful share of first-attempt COD failures are not refusals. They are cash problems: the customer is home and wants the parcel, but does not have ₹1,840 in notes, or has a ₹2,000 note and the rider has no change, or the person who actually keeps the cash is out. The order comes back marked undelivered, goes into your NDR queue, and costs you a reattempt — for a reason that has nothing to do with whether the customer wants what they ordered.</p>
+
+        <p>Those failures are an artefact of the instrument, not of the payment mode. A customer who pays on delivery can pay on delivery by UPI. Every courier network in India now moves parcels for buyers who scan rather than hand over notes, and the largest marketplaces built this years ago — Flipkart's own newsroom described launching a contactless QR-code payment facility for its pay-on-delivery shipments in 2021, noting at the time that almost 75% of its customers still chose Cash on Delivery. Delhivery's current COD remittance documentation states plainly that customers can pay in cash or use digital payment methods on receiving the order.</p>
+
+        <p>Most D2C brands have never checked whether their own flow offers it, what their couriers actually support lane by lane, or what happens in their books when it is used. That is the gap this is about.</p>
+
+        <h2 id="two-decisions">Mode and instrument are two decisions</h2>
+
+        <p>Checkout gives the customer one choice — prepaid or COD — and operators tend to reason about the whole business through that binary. It hides a second choice that sits twelve hours later, after the parcel is out for delivery, and that is where a surprising amount of recoverable value lives.</p>
+
+        <p>Pull the two apart deliberately:</p>
+
+        <p><strong>Mode</strong> is when money moves: before dispatch, or at handover. It determines your RTO exposure, your working capital, your verification workflow, your risk scoring. Nothing in this article changes it.</p>
+
+        <p><strong>Instrument</strong> is what moves: notes, or a UPI transfer. It determines whether the handover can fail for logistical reasons, whether you get a transaction reference, who holds the float, and how long reconciliation takes.</p>
+
+        <p>Treating them as one thing produces two common mistakes. The first is assuming digital collection converts COD to prepaid — it does not; the money still arrives at delivery, your remittance cycle still applies, and an RTO still costs you the same forward and reverse freight. The second is the reverse: assuming that because the mode is unchanged, the instrument does not matter. It matters, but only for a specific class of failure.</p>
+
+        <h2 id="what-changes">What the instrument actually changes</h2>
+
+        <p><strong>It removes cash-availability failures.</strong> This is the whole operational case. "Customer did not have the amount", "no change available", "asked to deliver tomorrow after ATM visit" — these are reattempts caused by notes, and they disappear when the amount can be paid from a phone. If you want to size the opportunity before investing any effort, go through a month of NDR remarks and count how many are cash-logistics reasons rather than intent reasons. In most catalogues the share is small but not trivial, and it concentrates in higher cart values, where a single reattempt is also the most expensive.</p>
+
+        <p><strong>It creates a payment record per shipment.</strong> A cash collection produces nothing on your side: you learn the parcel was delivered from a scan, and you learn money exists weeks later when a remittance lands. A digital collection produces a transaction at a timestamp, which gives your three-way match a third leg it did not have. If you are already running an AWB-level reconciliation, digital collections are the rows that never go into the disputed bucket.</p>
+
+        <p><strong>It takes a cash-handling leg out of the chain.</strong> Between the doorstep and your bank account, cash passes through a rider, a hub deposit, and a settlement process. Each step is a place where an amount can be short, misapplied to the wrong AWB, or simply slow. Digital collection skips it.</p>
+
+        <p><strong>It may or may not reach you faster.</strong> Be careful here, because this is where brands assume things that the documentation does not say. Delhivery's remittance page states that the COD amount is transferred to the seller's account within 48 hours and does not distinguish between cash and digital collections. Your contracted cycle is a commercial term, not a function of the instrument. Ask your account manager whether digitally collected amounts settle on a different cycle, and treat any answer you did not get in writing as a no.</p>
+
+        <h2 id="what-doesnt">What it does not fix</h2>
+
+        <p>Nearly every RTO problem is about intent, and intent is untouched by payment rails. A customer who ordered three sizes to try them, who forgot ordering, who found it cheaper elsewhere, who was never reachable, or who is a serial refuser will refuse a QR exactly as readily as cash. Digital collection does not reduce RTO; it reduces the specific slice of reattempts that were a cash inconvenience.</p>
+
+        <p>It also does nothing for the undeliverable address, the unreachable phone, the pincode where the rider attempts once at 2pm when nobody is home. Those are address-quality and courier-allocation problems, and this is not a substitute for working on them.</p>
+
+        <p>Stating this plainly matters, because the failure mode of enthusiasm here is a brand that turns on digital collection, sees RTO unchanged, and concludes the whole idea was marketing. The right expectation is a small reduction in reattempts, a cleaner reconciliation, and a slightly better doorstep experience — not a change in your RTO line.</p>
+
+        <h2 id="limits">Limits to design around</h2>
+
+        <p><strong>Who the payee is.</strong> In a courier-collected digital payment, the money does not go to you. It goes to the logistics provider's collection account and reaches you through remittance, exactly as cash does. That is fine, but it means the customer's UPI app will show the courier or its payment partner as the beneficiary, not your brand. Customers notice. Say so in your out-for-delivery message, or you will field support tickets from people who think they paid the wrong party.</p>
+
+        <p><strong>The agent's own QR is not an acceptable fallback.</strong> This is the one real hazard, and it is worth an explicit policy. A rider who cannot get the official collection flow to work has an obvious workaround: show a personal UPI QR and mark the parcel paid. From the customer's side the payment succeeded. From yours, a stranger holds your money, there is no reference against the AWB, and if the amount never reaches the courier you have a delivered parcel, an unpaid order, and an unwinnable dispute. Any payment that is not against a courier-issued, shipment-linked collection reference should be treated as not collected. Tell your support team to ask, when a customer says they paid digitally but your reconciliation shows nothing, what name appeared in their UPI app.</p>
+
+        <p><strong>Transaction ceilings.</strong> UPI is capped, and the caps differ by use. The person-to-person limit is ₹1 lakh per day. On the merchant side, All India Radio's news service reported in September 2025 that NPCI had raised the person-to-merchant daily limit to ₹10 lakh for selected verified categories. Neither number constrains an ordinary apparel or wellness cart, but the daily limit is a shared ceiling across the customer's own UPI activity, and a high-value order landing late in a customer's heavy spending day can hit it. If you sell in the tens of thousands, keep cash as a parallel option rather than removing it.</p>
+
+        <p><strong>Network availability.</strong> A doorstep QR needs a working data connection on at least one of two phones, in a stairwell, in a basement, in a village on a weak cell. Treat digital as the preferred instrument and cash as the fallback, never the reverse, and never let your checkout copy imply the customer must pay digitally.</p>
+
+        <h2 id="last-mile">The lever you actually control</h2>
+
+        <p>Whether a rider's app offers a QR is your courier's decision. What happens in the hours before that rider knocks is entirely yours, and it is the higher-value half of this.</p>
+
+        <p>When a shipment goes out for delivery, you get a tracking webhook. That event is the last moment at which a COD order can still become a prepaid one, and it is the moment of highest customer attention in the entire order: the parcel is minutes or hours away, the buyer is thinking about it, and "pay now and skip the cash" is a convenience rather than a demand. A payment link sent on the out-for-delivery event converts at a rate no checkout-time nudge gets close to, for a reason that has nothing to do with the discount and everything to do with timing.</p>
+
+        <p>The mechanics that make this work, in order of how often they are got wrong:</p>
+
+        <p><strong>Tell the courier.</strong> This is the hard part and the reason most brands abandon the idea. If the customer pays you online and the rider still collects, you have double-collected. Before you send a single link, establish how you notify your courier that an in-transit COD shipment is now paid, how long that update takes to reach the rider's app, and what happens if it arrives after the attempt. Some providers expose an API or panel action to convert a shipment to prepaid or zero the COD amount; some require an email to an operations contact; some cannot do it reliably at all. Whatever the answer, the cut-off time it implies is the real deadline on your payment link — not the delivery attempt.</p>
+
+        <p><strong>Set the link to expire at that cut-off.</strong> A link that can be paid after the rider has already taken cash is a refund waiting to happen. Expire it, and put the expiry in the message.</p>
+
+        <p><strong>Make the amount identical.</strong> If prepaying saves the customer a COD fee, say the number. If it does not, do not imply a saving. The honest pitch — no cash to arrange, no change to find, done in ten seconds — is enough.</p>
+
+        <p><strong>Write the order back.</strong> The Shopify order has to end up marked paid with the transaction reference, and the COD amount on the shipment has to end up at zero. If either side is left for someone to fix manually on Monday, your reconciliation will be wrong and your remittance match will flag a phantom shortfall.</p>
+
+        <h2 id="double">Double collection, and the path back</h2>
+
+        <p>Assume it will happen. Assume a rider will take cash on a parcel whose COD value was zeroed forty minutes earlier, because the app had not synced or because they did not look. The question is not how to prevent every instance but how fast you detect and close one.</p>
+
+        <p>Detection is a daily query, not a monthly audit: orders marked paid online whose shipment also shows a COD collection. Run it against the previous day. Anything it returns gets a refund initiated the same day, to the instrument the customer used, with a message that explains it before the customer has to ask. A double collection discovered by the customer costs you a chargeback risk and a review; one you find first and refund unprompted is usually forgiven, and occasionally wins you trust.</p>
+
+        <p>The corresponding entry in your remittance reconciliation is the mirror image: a courier remitting cash for an order you have already recorded as paid is not a windfall. Net it against the refund you owe, and keep both legs on the same reference, or your books will drift.</p>
+
+        <h2 id="ops">What to run</h2>
+
+        <p><strong>Audit your couriers lane by lane.</strong> Ask each provider, in writing: is digital collection available for my account, on which lanes and pincodes, with which collection instrument, and does the remittance cycle differ? Support differs by network and by region, and a flow that works in metros may not work in the lanes where your cash failures actually concentrate.</p>
+
+        <p><strong>Count your cash-logistics NDRs.</strong> One month of NDR remarks, sorted into intent versus cash. That number tells you whether any of this is worth engineering time for your catalogue, and it is the only honest basis for the decision.</p>
+
+        <p><strong>Instrument the out-for-delivery link properly before scaling it.</strong> Run it on one courier and one cut-off until the conversion-to-prepaid and double-collection numbers are both known. Then widen.</p>
+
+        <p><strong>Set the rider-QR policy and brief support on it.</strong> Written, specific, and known by whoever answers the phone.</p>
+
+        <p><strong>Track three numbers.</strong> Share of COD collected digitally, by courier. Last-mile prepaid conversion on out-for-delivery links. Double-collection incidents per thousand COD shipments. The first is your courier's performance, the second is your own, and the third is the brake on how fast you push the second.</p>
+
+        <h2 id="wrong">When it is not worth the effort</h2>
+
+        <p>If your average cart is under a few hundred rupees, cash-availability failures are rare — the customer has the notes — and the engineering has nothing to recover. If your NDR remarks are dominated by intent and reachability, fix those first; this will not move your numbers. And if your courier cannot reliably mark an in-transit shipment as paid, do not build the out-for-delivery link at all: you will trade a small reduction in reattempts for a steady stream of double collections, and that is a worse business than you started with.</p>
+
+        <p>COD King's confirmation and payment flows run in this window — a confirmed COD order can be sent a payment link before dispatch or on the out-for-delivery event, and the order is written back as paid when it clears. What the app cannot do is make your courier's rider app offer a doorstep QR, or mark an in-transit shipment prepaid on a network that has no mechanism for it. Those two capabilities sit with your logistics provider, and they are the first thing to establish before any of this is worth building.</p>
+
+        <h2 id="sources">Sources</h2>
+
+        <p className="ck-sources">Delhivery, <a href="https://help.delhivery.com/docs/cod-remittance" target="_blank" rel="noreferrer">COD Remittance documentation</a> · Flipkart Stories, <a href="https://stories.flipkart.com/qr-code-pay-on-delivery-facility" target="_blank" rel="noreferrer">QR code Pay-On-Delivery facility</a>, July 2021 · All India Radio news services, <a href="https://newsonair.gov.in/npci-hikes-upi-limit-for-merchant-payments-to-%E2%82%B910-lakh-per-day/" target="_blank" rel="noreferrer">NPCI hikes UPI limit for merchant payments to ₹10 lakh per day</a>, September 2025. All checked 8 December 2026.</p>
+      </div>
+    </div>
+
+    <div className="ck-col-right"><div className="ck-sticky"><div className="ck-toc-label">On this page</div><div className="ck-toc"><a href="#two-decisions">Mode vs instrument</a><a href="#what-changes">What it changes</a><a href="#what-doesnt">What it does not fix</a><a href="#limits">Limits to design around</a><a href="#last-mile">The lever you control</a><a href="#double">Double collection</a><a href="#ops">What to run</a><a href="#wrong">When not to bother</a></div><div className="ck-cta"><input type="email" placeholder="Email address" /><a href="https://codking.tech" className="ck-btn-primary">Start for free</a><a href="https://codking.tech" className="ck-btn-secondary">Contact sales</a></div></div></div>
+  </div>
+
+  <div className="ck-footer">
+    <div className="ck-footer-inner">
+      <div className="ck-footer-brand">
+        <div className="ck-footer-logo">COD King</div>
+        <p className="ck-footer-tagline">Practical guides, strategies, and product insights for Shopify merchants managing Cash on Delivery.</p>
+      </div>
+
+      <div className="ck-footer-cols">
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">Blog</div>
+          <a href="/blog">All articles</a>
+          <a href="/blog/digital-cod-collection">Collecting COD Digitally at the Doorstep</a>
+          <a href="/blog/cod-verification-message-deliverability">Why COD Verification Messages Don't Arrive</a>
+          <a href="/blog/rto-by-acquisition-channel">RTO by Acquisition Channel</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs Cashfree CODFIRM</a>
+          <a href="/blog/cod-remittance-reconciliation">COD Remittance Reconciliation</a>
+          <a href="/blog/shopify-automation-cod-operations">Automating COD Operations</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing for COD Operations</a>
+          <a href="/blog/courier-ndr-reason-codes">Courier NDR Reason Codes</a>
+          <a href="/blog/understanding-cod-verification">Understanding COD Verification</a>
+          <a href="/blog/reduce-rto-for-cod-orders">How to Reduce RTO for COD Orders</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging and COD Refusals</a>
+          <a href="/blog/cod-returns-qc-restocking">COD Returns QC and Restocking</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange or Refund on a COD Order</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat COD Buyers</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing and COD Returns</a>
+          <a href="/blog/cod-fraud-repeat-offenders">COD Fraud and Repeat Refusers</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/address-quality-cod-orders">Address Quality for COD Orders</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">COD Pincode Serviceability</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 and Tier-3 COD Operations</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed for COD Orders</a>
+          <a href="/blog/cod-return-cost-reverse-logistics">What a COD Return Costs</a>
+          <a href="/blog/festive-season-cod-operations">Running COD Through a Festive Peak</a>
+          <a href="/blog/rto-benchmarks-india">RTO Benchmarks for Indian D2C</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid Conversion</a>
+          <a href="/blog/prepaid-incentive-design">Designing a Prepaid Incentive</a>
+          <a href="/blog/partial-cod-payment-advance-amount">How Much COD Advance to Collect</a>
+          <a href="/blog/courier-weight-disputes">Courier Weight Disputes</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Best COD Verification Apps</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Native Checkout vs COD Form</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">How to Reduce COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization for Shopify Stores</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options for Indian E-commerce</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycles and Cash Flow</a>
+          <a href="/blog/cod-order-value-thresholds">COD Order Value Thresholds</a>
+        </div>
+
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">COD King</div>
+          <a href="https://apps.shopify.com/cash-on-delivery-cod-order-confirmation" target="_blank" rel="noreferrer">Shopify App Store</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-footer-bottom">© 2026 COD King</div>
+  </div>
+</div>
