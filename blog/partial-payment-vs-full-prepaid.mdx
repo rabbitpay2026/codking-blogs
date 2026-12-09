@@ -1,0 +1,243 @@
+---
+title: "Partial Payment or Full Prepaid: Which Lever to Pull on a Risky COD Order"
+sidebarTitle: "Partial vs Full Prepaid"
+description: "Both levers move money before dispatch, and they are not interchangeable. The arithmetic that decides which one a given order should get, the refund leg nobody budgets for, and why most operations end up running both."
+mode: "custom"
+public: true
+isPublic: true
+hideFooterPagination: true
+tag: "Tooling & Checkout"
+---
+
+<div className="ck-shell">
+  <a href="/blog" className="ck-back">← All articles</a>
+
+  <div className="ck-head">
+    <div className="ck-eyebrow">Tooling & Checkout · December 2026</div>
+    <h1 className="ck-title">Partial Payment or Full Prepaid: Which Lever to Pull on a Risky COD Order</h1>
+    <div className="ck-readtime">12 minutes read</div>
+  </div>
+
+  <div className="ck-layout">
+    <div className="ck-col-left">
+      <div className="ck-sticky">
+        <div className="ck-author-mount" data-category="Tooling & Checkout" data-slug="partial-payment-vs-full-prepaid" />
+
+        <div className="ck-navlabel" style={{marginTop:'32px',paddingTop:'24px',borderTop:'1px solid var(--ck-border)'}}>COD & RTO</div>
+
+        <div className="ck-nav">
+          <a href="/blog/rto-by-acquisition-channel">RTO by Channel</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing</a>
+          <a href="/blog/courier-ndr-reason-codes">NDR Reason Codes</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange vs Refund</a>
+          <a href="/blog/cod-returns-qc-restocking">Returns QC & Restocking</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">Pincode Serviceability</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Payments & Pricing</div>
+
+        <div className="ck-nav">
+          <a href="/blog/digital-cod-collection">Digital COD Collection</a>
+          <a href="/blog/cod-order-value-thresholds">COD Value Thresholds</a>
+          <a href="/blog/cod-remittance-reconciliation">Remittance Reconciliation</a>
+          <a href="/blog/prepaid-incentive-design">Prepaid Incentive Design</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid</a>
+          <a href="/blog/partial-cod-payment-advance-amount">COD Advance Amount</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycle</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Tooling & Checkout</div>
+
+        <div className="ck-nav">
+          <a href="/blog/partial-payment-vs-full-prepaid" className="is-current">Partial vs Full Prepaid</a>
+          <a href="/blog/cod-verification-message-deliverability">Verification Deliverability</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs CODFIRM</a>
+          <a href="/blog/shopify-automation-cod-operations">COD Automation Rules</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Checkout vs COD Form</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Choosing a COD App</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-col-main">
+      <div className="ck-cover ck-cover--checkout" style={{background:'#F4F4F7','--ck-cover-fg':'#1A1A22','--ck-cover-accent':'#3613B6',aspectRatio:'2 / 1'}}><div className="ck-cover-art"><svg viewBox="0 0 640 342" style={{width:'100%',height:'auto',display:'block'}} xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A two-column structural comparison of a partial advance payment and a full prepaid requirement across four stages of one cash on delivery order: at the order, who is filtered out, if the parcel comes back, and when the cash lands"><g fontFamily="system-ui, sans-serif"><text x="16" y="24" fontSize="12" fontWeight="600" fill="#3613B6" letterSpacing="1.2">ONE RISKY ORDER, TWO WAYS TO MOVE MONEY FORWARD</text><line x1="16" y1="34" x2="624" y2="34" stroke="#D5D5DE" strokeWidth="1" /><circle cx="22" cy="51" r="5" fill="#734DFF" /><text x="34" y="55" fontSize="11" fontWeight="700" fill="#1A1A22" letterSpacing="0.6">PARTIAL ADVANCE</text><circle cx="334" cy="51" r="5" fill="#3613B6" /><text x="346" y="55" fontSize="11" fontWeight="700" fill="#1A1A22" letterSpacing="0.6">FULL PREPAID</text><rect x="16" y="66" width="296" height="50" rx="7" fill="#FFFFFF" stroke="#734DFF" strokeWidth="1.5" /><text x="30" y="84" fontSize="10" fill="#667085" letterSpacing="0.8">AT THE ORDER</text><text x="30" y="102" fontSize="11" fill="#111111">A small amount clears, balance on delivery</text><rect x="328" y="66" width="296" height="50" rx="7" fill="#FFFFFF" stroke="#3613B6" strokeWidth="1.5" /><text x="342" y="84" fontSize="10" fill="#667085" letterSpacing="0.8">AT THE ORDER</text><text x="342" y="102" fontSize="11" fill="#111111">The whole amount clears before dispatch</text><rect x="16" y="126" width="296" height="50" rx="7" fill="#FFFFFF" stroke="#734DFF" strokeWidth="1.5" /><text x="30" y="144" fontSize="10" fill="#667085" letterSpacing="0.8">WHO DROPS OFF</text><text x="30" y="162" fontSize="11" fill="#111111">Buyers unwilling to commit anything</text><rect x="328" y="126" width="296" height="50" rx="7" fill="#FFFFFF" stroke="#3613B6" strokeWidth="1.5" /><text x="342" y="144" fontSize="10" fill="#667085" letterSpacing="0.8">WHO DROPS OFF</text><text x="342" y="162" fontSize="11" fill="#111111">Those buyers, plus anyone short of funds now</text><rect x="16" y="186" width="296" height="50" rx="7" fill="#FFFFFF" stroke="#734DFF" strokeWidth="1.5" /><text x="30" y="204" fontSize="10" fill="#667085" letterSpacing="0.8">IF THE PARCEL COMES BACK</text><text x="30" y="222" fontSize="11" fill="#111111">Return leg, and the advance to refund</text><rect x="328" y="186" width="296" height="50" rx="7" fill="#FFFFFF" stroke="#3613B6" strokeWidth="1.5" /><text x="342" y="204" fontSize="10" fill="#667085" letterSpacing="0.8">IF THE PARCEL COMES BACK</text><text x="342" y="222" fontSize="11" fill="#111111">Return leg, and the full order to refund</text><rect x="16" y="246" width="296" height="50" rx="7" fill="#FFFFFF" stroke="#734DFF" strokeWidth="1.5" /><text x="30" y="264" fontSize="10" fill="#667085" letterSpacing="0.8">WHEN THE CASH LANDS</text><text x="30" y="282" fontSize="11" fill="#111111">Part at once, the rest on remittance</text><rect x="328" y="246" width="296" height="50" rx="7" fill="#FFFFFF" stroke="#3613B6" strokeWidth="1.5" /><text x="342" y="264" fontSize="10" fill="#667085" letterSpacing="0.8">WHEN THE CASH LANDS</text><text x="342" y="282" fontSize="11" fill="#111111">All of it at gateway settlement</text><text x="16" y="318" fontSize="11" fontWeight="600" fill="#1A1A22">The trade: the advance keeps orders a prepaid wall would lose, and prepaid removes the collection risk entirely.</text><text x="16" y="336" fontSize="11" fill="#667085">Which is right depends on your contribution per delivered order and your cost per return, not on the lever.</text></g></svg></div></div>
+      <div className="ck-summary"><div className="ck-summary-label">Summary</div><p>A partial advance and a full prepaid requirement are both ways of moving money before a parcel moves, and most stores treat them as the same intervention at different intensities. They are not. The advance buys commitment while keeping almost every order; prepaid removes the collection risk entirely but filters on ability to pay today as well as willingness. The break-even between them is a single comparison — the contribution you keep on orders that survive the friction against the return cost you avoid — and it resolves differently for a ₹600 first-order cart in a weak lane than for a ₹4,000 repeat buyer in a metro. The practical answer is almost never one lever for the whole store.</p></div>
+
+      <div className="ck-body">
+        <p className="ck-lede">Every operator running cash on delivery eventually arrives at the same question about a flagged order: ask for a token amount upfront, or insist on the whole thing. The two options get argued about as though one is simply a milder version of the other. They are structurally different interventions with different failure modes, and picking between them by instinct is how stores end up with a policy that quietly costs more than the returns it prevents.</p>
+
+        <p>This article is about the choice itself. If you have already made it and want to know how much to ask for, <a href="/blog/partial-cod-payment-advance-amount">how much COD advance to collect</a> covers the sizing, and <a href="/blog/prepaid-incentive-design">designing a prepaid incentive</a> covers paying people to switch rather than forcing them. What follows is the comparison between the two policies, including the costs each one carries that rarely make it into the spreadsheet.</p>
+
+        <h2 id="two-levers">What each lever actually does</h2>
+
+        <p>A partial advance splits the payment. The buyer clears a small amount through a payment gateway at order time and pays the balance to the rider. The order still travels as a COD consignment, the courier still collects, and your remittance cycle still applies to the balance. What changes is that the buyer has put real money behind an intention, and the parcel is no longer free to refuse.</p>
+
+        <p>Full prepaid removes the COD leg altogether. The money clears before dispatch, the consignment travels as a prepaid parcel, there is nothing for the rider to collect, and the courier's COD handling fee and remittance timetable fall away with it. The parcel can still be refused at the door, but the economics of that refusal are different: you are holding the cash and owe a refund, rather than chasing a collection that never happened.</p>
+
+        <p>Two consequences follow immediately, and they are the whole comparison in miniature. First, the advance filters on willingness while prepaid filters on willingness and liquidity together — a buyer perfectly happy to pay ₹2,400 at the door on Friday may not have ₹2,400 to send you on Tuesday. Second, prepaid converts a collection problem into a refund problem, which is cheaper operationally but not free.</p>
+
+        <h2 id="asymmetry">The asymmetry that decides it</h2>
+
+        <p>Both levers trade orders for order quality. The question is always the exchange rate.</p>
+
+        <p>Prepaid is the stronger filter and the more expensive one. It removes effectively all of the non-payment risk on the orders that convert, and it removes a meaningful share of the orders. The advance is the weaker filter and the cheaper one. It removes the subset of buyers who will not commit a rupee, which in practice is a large share of the orders that were never going to be accepted, and it costs you far fewer conversions because the amount being asked for is small enough to feel like a formality.</p>
+
+        <p>The scale of the underlying gap is worth stating with a source rather than a guess. Unicommerce's India D2C report, published in April 2026 and read on 8 December 2026, puts COD returns at 58% during the festive quarter against under 15% for prepaid orders. Those are marketplace-wide figures across their client base and not a benchmark for your store, but the direction and the size of the gap are the reason this decision carries real money: payment mode is one of the few order attributes that correlates with delivery outcome strongly enough to be worth engineering around.</p>
+
+        <p>That gap also explains why the advance works at all. You do not need to turn a COD order into a prepaid order to get most of the benefit. You need the buyer to have made a decision they can feel.</p>
+
+        <h2 id="math">The arithmetic, in your own numbers</h2>
+
+        <p>Four numbers settle it, and you already have three of them.</p>
+
+        <p><strong>C</strong> is contribution per delivered order: selling price minus product cost, forward freight, packaging, gateway fees and the payment-mode handling charges. <strong>R</strong> is the all-in cost of a parcel that comes back, which is substantially more than the courier's return charge — <a href="/blog/cod-return-cost-reverse-logistics">what a COD return actually costs</a> breaks out the seven lines that belong in it. <strong>p</strong> is the probability that an order in the segment you are deciding about comes back. And <strong>d</strong> is the share of orders in that segment you lose by applying the friction, which is the only one you have to measure rather than look up.</p>
+
+        <p>Leave the segment alone and each hundred orders earns you a hundred times the expected value of one order: the contribution on the ones delivered, minus the return cost on the ones that bounce. Apply friction and you keep fewer orders, but the ones you keep bounce much less often. Friction is worth it when the return cost you avoid exceeds the contribution you gave up — which is to say, roughly, when the reduction in return rate multiplied by (C plus R) beats the orders you lost multiplied by what each was worth.</p>
+
+        <p>Written that way, the structure becomes obvious. High return cost relative to contribution favours the stronger filter. Thin margins on low-value carts favour the weaker one, because every lost order hurts and there is not much to lose on the ones that bounce. A segment with a high base return rate favours prepaid; a segment already delivering reliably should be left alone entirely, because you are buying insurance against an event that is not happening.</p>
+
+        <p>Here is a worked illustration with invented numbers, purely to show the shape of it. Suppose a segment of 100 orders at ₹1,500 each, contribution of ₹400 on delivery, ₹250 all-in when one returns, and a 40% return rate. Left alone, that is 60 deliveries at ₹400 and 40 returns at ₹250, so ₹24,000 minus ₹10,000, or ₹14,000. Ask for a ₹100 advance, lose 10% of the orders and suppose the return rate on the rest falls to 22%: 90 orders, 70 delivered at ₹400 and 20 returned at ₹250, so ₹28,000 minus ₹5,000, or ₹23,000. Force prepaid, lose 35% of the orders and suppose returns fall to 10%: 65 orders, 58 delivered and 7 returned, roughly ₹23,200 minus ₹1,750, or ₹21,450. On these made-up numbers the advance and prepaid land close together and both beat doing nothing — and the ranking flips if the conversion loss on prepaid is 25% instead of 35%, or if the return cost is ₹600 rather than ₹250. That sensitivity is the point. Do not import anyone's conclusion here, including this one; run the subtraction on your own four numbers.</p>
+
+        <h2 id="refund">The cost of partial payment nobody budgets for</h2>
+
+        <p>Partial payment creates an obligation that full COD does not: if the order is cancelled or refused, you are holding the buyer's money and you have to give it back. Most teams discover the consequences of this in month two.</p>
+
+        <p>Each refund carries a gateway cost that may not be reversed with it, a reconciliation line that someone has to match against the gateway settlement report and the order, a support contact that is far more likely than on a plain cancellation because the buyer is now owed something, and a window of days before the money lands back in their account during which they are unhappy with you specifically. At low volumes this is invisible. At a few hundred advances a month with a non-trivial cancellation rate, it is a recurring task that needs an owner and a daily queue.</p>
+
+        <p>Three things make it manageable. Decide and document the refund turnaround before you launch the policy, and state it on the form, because the complaint is almost always about silence rather than delay. Automate the refund trigger off the cancellation rather than leaving it to a person to notice. And reconcile advances separately from COD remittance, since they arrive through a different rail on a different timetable — <a href="/blog/cod-remittance-reconciliation">reconciling COD remittance</a> explains why mixing two money flows in one register is how shortfalls go unnoticed.</p>
+
+        <p>There is a second, subtler cost. An advance that is too small does not filter anything; it just adds a payment step to the checkout for every buyer. If your advance is set low enough that nobody thinks twice, you are paying the conversion cost of the extra step without buying the commitment it was meant to buy. That is the most common way this policy fails, and it looks like a success in the dashboard because the advance collection rate is high.</p>
+
+        <h2 id="prepaid-costs">What full prepaid costs you</h2>
+
+        <p>Prepaid is operationally cleaner — one money flow, cash before dispatch, no COD handling fee, no remittance gap, no collection to reconcile — and that cleanliness makes it tempting to apply more widely than the numbers support.</p>
+
+        <p>The cost is concentrated at the top of the funnel and it is invisible in your order data, because the orders you never received leave no trace. A prepaid wall on a first-time buyer in a category where trust is the binding constraint does not convert a risky order into a safe one; it converts a customer into a non-customer. That loss is real but unmeasurable after the fact, which is exactly why prepaid-only policies tend to look better in review than they were in reality.</p>
+
+        <p>Prepaid also shifts the complaint profile. Refusals do not disappear: a buyer who has paid can still refuse a damaged box or an obviously wrong item, and when they do, you owe a full refund rather than nothing. If your damage or mis-pick rate is material, prepaid converts a cheap non-collection into an expensive refund plus a return leg. <a href="/blog/packaging-damage-cod-refusals">Packaging and COD refusals</a> is the right place to start if that describes you, and the fix is upstream of payment mode entirely.</p>
+
+        <p>And there is a category of buyer for whom prepaid is simply not available in practice — no card, an account balance that is not funded until payday, a shared family handset where the person placing the order is not the person holding the payment app. Treating those buyers as unwilling rather than unable is a diagnosis error that costs real volume in exactly the lanes where COD exists for a reason. <a href="/blog/cod-tier-2-tier-3-cities">Running COD outside the metros</a> covers what else is different about those lanes.</p>
+
+        <h2 id="segments">Decide per segment, not per store</h2>
+
+        <p>Almost every store that gets this right ends up with a policy that varies, because the inputs vary enormously inside one catalogue. Five splits do most of the work.</p>
+
+        <p><strong>Buyer history.</strong> A customer with completed deliveries behind them should face less friction than a first-time buyer, and the right key is usually the phone number rather than the email or the customer account. <a href="/blog/first-time-vs-repeat-cod-buyers">First-time and repeat buyers should not get the same rules</a> covers how to count that properly, including why counting orders rather than deliveries will mislead you.</p>
+
+        <p><strong>Cart value.</strong> At the bottom of your range the return cost can approach the whole contribution, which argues for strong friction, but the conversion loss on a cheap impulse cart is also brutal. At the top, the absolute loss on a return is large enough that prepaid is defensible even at a steep conversion cost. <a href="/blog/cod-order-value-thresholds">COD order value thresholds</a> works through where the floor and ceiling fall.</p>
+
+        <p><strong>Lane.</strong> Your worst pincodes are not evenly bad, and the tail is usually shorter than people assume. A geographic rule — prepaid-only, or advance-required, in a defined set of pincodes — is far more precise than a store-wide policy and far less destructive than closing the lane. <a href="/blog/cod-pincode-serviceability">Pincode serviceability</a> explains how to build that list from your own delivery outcomes rather than courier flags.</p>
+
+        <p><strong>Category and SKU.</strong> Fit-dependent apparel, fragile goods and anything with a high genuine-dissatisfaction rate behave differently from accessories. If returns in a category are driven by the product rather than by intent, neither payment lever helps and both will mask the problem.</p>
+
+        <p><strong>Risk score.</strong> If you already compute something per order, attach the lever to the score band rather than to a single attribute. <a href="/blog/cod-risk-scoring">COD risk scoring</a> covers building one from fields already in your order table.</p>
+
+        <h2 id="ladder">The ladder most operations land on</h2>
+
+        <p>Put those together and the policy that usually survives contact with reality is a ladder rather than a switch: plain COD for buyers with delivery history in reliable lanes, an advance for first-time buyers or mid-band carts or weaker lanes, and prepaid-only reserved for the narrow intersection of high value, poor lane and no history — plus anyone on a blocklist you can defend.</p>
+
+        <p>Two implementation notes matter more than the tiering itself. Make the step feel like a choice rather than a penalty, because the same requirement framed as "pay ₹100 now to confirm" converts differently from "COD unavailable". And put a prepaid option alongside the advance at the same decision point, discounted if the arithmetic in <a href="/blog/prepaid-incentive-design">prepaid incentive design</a> supports it — a surprising share of buyers presented with both will simply pay in full, which is the cheapest possible outcome for you and requires no wall at all.</p>
+
+        <h2 id="test">Testing it in four weeks</h2>
+
+        <p>The measurement trap here is unusually easy to fall into: both levers reduce your RTO percentage reliably, and that number can improve while your business gets worse. If you filter out a third of your orders and the remainder deliver beautifully, the dashboard looks excellent and the bank balance does not.</p>
+
+        <p>So measure contribution, not rates. Pick one segment where you believe the policy should apply. Split it by a stable attribute that is not correlated with buyer quality — alternate pincodes from the same risk tier works better than alternate days, which picks up weekday effects. Run four weeks, or long enough that the slowest returns in your lanes have resolved, because measuring at two weeks counts the conversion loss and misses the returns it bought you.</p>
+
+        <p>Record five things per arm. Orders started versus orders completed, which is where the conversion cost shows up. The share of started orders that completed the payment step. Delivery rate. All-in cost per return. And the number that decides it: total contribution for the arm, divided by sessions or ad spend rather than by orders, since dividing by orders hides the fact that you have fewer of them.</p>
+
+        <p>Then change one thing and re-run. The advance amount, the segment boundary, or the framing — not all three.</p>
+
+        <h2 id="wrong">Where each lever fails, and when COD King is the wrong choice</h2>
+
+        <p>Neither lever is a fix for returns that were never about intent. If your parcels come back because the size was wrong, the box arrived crushed, or the order took eleven days, the buyer who refuses had every intention of accepting when they ordered, and a payment step in front of that order simply collects money you will refund. <a href="/blog/apparel-sizing-cod-returns">Sizing</a>, <a href="/blog/packaging-damage-cod-refusals">packaging</a> and <a href="/blog/dispatch-speed-cod-orders">dispatch speed</a> are the fixes, and they are cheaper than either policy.</p>
+
+        <p>Partial payment specifically fails when the advance is too small to mean anything, when nobody owns the refund queue, or when your gateway's failure rate on small-value transactions is high enough that legitimate buyers get stuck at the step. Check that last one before launching; a payment step that fails for a fraction of buyers is a conversion leak that looks like reluctance.</p>
+
+        <p>Full prepaid fails when it is applied store-wide to solve a problem concentrated in a minority of orders, when the category depends on trust that you have not yet earned, and when it is used as a substitute for fixing the lanes and couriers underneath. It is also the wrong first move if you have never measured your own return cost, because without R you cannot know whether the conversion you are giving up was worth more than the returns you prevented.</p>
+
+        <p>Where our own product sits, plainly: COD King's COD form supports a partial advance and prepaid-only rules by pincode, cart value, product or risk band, with OTP and WhatsApp, SMS or IVR confirmation in front of them, so the ladder above can be configured rather than hand-run. That is useful if the decision you want to make is per-segment. It is the wrong tool if your returns are a product or logistics problem, if nobody will own the refund queue, or if your volume is low enough that calling customers yourself is both cheaper and more informative — at a handful of COD orders a day it genuinely is, and you will learn more from ten conversations than from a month of charts. Our survey of <a href="/blog/best-cod-verification-apps-shopify">how to choose a COD verification app</a> applies the same test across the field, ours included.</p>
+
+        <h2 id="short">The short version</h2>
+
+        <p>A partial advance filters on willingness and costs you few orders; full prepaid filters on willingness and liquidity together, removes the collection risk entirely, and costs you orders you will never see in your data. Which one wins in a given segment depends on four numbers — contribution per delivered order, all-in cost per return, that segment's base return rate, and the conversion you lose — and the ranking flips across plausible values of the last two, so the subtraction has to be done on your own figures. Budget for the refund leg that partial payment creates and give it an owner. Reserve prepaid-only for the narrow intersection of high value, weak lane and no buyer history. Measure contribution per session rather than RTO percentage, because both levers improve the percentage by design. And if returns in a segment are driven by fit, damage or transit time, fix that first: no payment lever has ever repaired a product problem.</p>
+
+        <p className="ck-sources" style={{marginTop:'32px',paddingTop:'20px',borderTop:'1px solid var(--ck-border)',fontSize:'13px',color:'var(--ck-muted)'}}>Return-rate figures by payment mode are from <a href="https://unicommerce.com/india-d2c-report-2026-april/" target="_blank" rel="noreferrer">Unicommerce's India D2C Report (April 2026)</a>, read on 8 December 2026; they describe their own client base over the festive quarter and are not a benchmark for any individual store. The worked example in this article uses invented numbers chosen to show the structure of the calculation, and is not drawn from any store's data. Every figure that would change your decision should be computed from your own orders.</p>
+      </div>
+    </div>
+
+    <div className="ck-col-right"><div className="ck-sticky"><div className="ck-toc-label">On this page</div><div className="ck-toc"><a href="#two-levers">What each lever does</a><a href="#asymmetry">The asymmetry</a><a href="#math">The arithmetic</a><a href="#refund">The refund leg</a><a href="#prepaid-costs">What prepaid costs</a><a href="#segments">Decide per segment</a><a href="#ladder">The ladder</a><a href="#test">Testing it</a><a href="#wrong">Where each fails</a></div><div className="ck-cta"><input type="email" placeholder="Email address" /><a href="https://codking.tech" className="ck-btn-primary">Start for free</a><a href="https://codking.tech" className="ck-btn-secondary">Contact sales</a></div></div></div>
+  </div>
+
+  <div className="ck-footer">
+    <div className="ck-footer-inner">
+      <div className="ck-footer-brand">
+        <div className="ck-footer-logo">COD King</div>
+        <p className="ck-footer-tagline">Practical guides, strategies, and product insights for Shopify merchants managing Cash on Delivery.</p>
+      </div>
+
+      <div className="ck-footer-cols">
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">Blog</div>
+          <a href="/blog">All articles</a>
+          <a href="/blog/partial-payment-vs-full-prepaid">Partial Payment or Full Prepaid</a>
+          <a href="/blog/digital-cod-collection">Collecting COD Digitally at the Doorstep</a>
+          <a href="/blog/cod-verification-message-deliverability">Why COD Verification Messages Don't Arrive</a>
+          <a href="/blog/rto-by-acquisition-channel">RTO by Acquisition Channel</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs Cashfree CODFIRM</a>
+          <a href="/blog/cod-remittance-reconciliation">COD Remittance Reconciliation</a>
+          <a href="/blog/shopify-automation-cod-operations">Automating COD Operations</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing for COD Operations</a>
+          <a href="/blog/courier-ndr-reason-codes">Courier NDR Reason Codes</a>
+          <a href="/blog/understanding-cod-verification">Understanding COD Verification</a>
+          <a href="/blog/reduce-rto-for-cod-orders">How to Reduce RTO for COD Orders</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging and COD Refusals</a>
+          <a href="/blog/cod-returns-qc-restocking">COD Returns QC and Restocking</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange or Refund on a COD Order</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat COD Buyers</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing and COD Returns</a>
+          <a href="/blog/cod-fraud-repeat-offenders">COD Fraud and Repeat Refusers</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/address-quality-cod-orders">Address Quality for COD Orders</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">COD Pincode Serviceability</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 and Tier-3 COD Operations</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed for COD Orders</a>
+          <a href="/blog/cod-return-cost-reverse-logistics">What a COD Return Costs</a>
+          <a href="/blog/festive-season-cod-operations">Running COD Through a Festive Peak</a>
+          <a href="/blog/rto-benchmarks-india">RTO Benchmarks for Indian D2C</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid Conversion</a>
+          <a href="/blog/prepaid-incentive-design">Designing a Prepaid Incentive</a>
+          <a href="/blog/partial-cod-payment-advance-amount">How Much COD Advance to Collect</a>
+          <a href="/blog/courier-weight-disputes">Courier Weight Disputes</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Best COD Verification Apps</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Native Checkout vs COD Form</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">How to Reduce COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization for Shopify Stores</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options for Indian E-commerce</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycles and Cash Flow</a>
+          <a href="/blog/cod-order-value-thresholds">COD Order Value Thresholds</a>
+        </div>
+
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">COD King</div>
+          <a href="https://apps.shopify.com/cash-on-delivery-cod-order-confirmation" target="_blank" rel="noreferrer">Shopify App Store</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-footer-bottom">© 2026 COD King</div>
+  </div>
+</div>
