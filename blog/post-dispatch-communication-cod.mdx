@@ -78,52 +78,70 @@ tag: "COD & RTO"
     </div>
 
     <div className="ck-col-main">
-      <div className="ck-cover ck-cover--codrto" style={{background:'#F1ECFF','--ck-cover-fg':'#2A1E5C','--ck-cover-accent':'#734DFF',aspectRatio:'2 / 1'}}><div className="ck-cover-art">
-        <svg viewBox="0 0 640 300" style={{width:'100%',height:'auto',display:'block'}} role="img" aria-label="Timeline from dispatch to delivery attempt with the message sent at each stage, branching into delivered or NDR">
-          <text x="20" y="24" fontSize="11" fontWeight="700" fill="#3613B6" letterSpacing="1.4">AFTER DISPATCH, BEFORE NDR</text>
+      <div className="ck-cover ck-cover--codrto" style={{background:'#F1ECFF','--ck-cover-fg':'#2A1E5C','--ck-cover-accent':'#734DFF',aspectRatio:'2 / 1'}}>
+        <div className="ck-cover-art">
+          <div style={{width:'100%',display:'flex',flexDirection:'column',gap:'18px',textAlign:'left'}}>
+            <div style={{fontSize:'12px',fontWeight:'700',letterSpacing:'1.4px',color:'#3613B6'}}>AFTER DISPATCH, BEFORE NDR</div>
 
-          <line x1="30" y1="76" x2="612" y2="76" stroke="#734DFF" strokeWidth="2" />
+            <div style={{display:'flex',alignItems:'stretch',gap:'10px'}}>
+              <div style={{flex:'1'}}>
+                <div style={{fontSize:'14px',fontWeight:'700',color:'#111111'}}>Dispatched</div>
 
-          <text x="80" y="60" textAnchor="middle" fontSize="12" fontWeight="700" fill="#111111">Dispatched</text>
-          <text x="240" y="60" textAnchor="middle" fontSize="12" fontWeight="700" fill="#111111">In transit</text>
-          <text x="400" y="60" textAnchor="middle" fontSize="12" fontWeight="700" fill="#111111">Out for delivery</text>
-          <text x="560" y="60" textAnchor="middle" fontSize="12" fontWeight="700" fill="#111111">Attempt</text>
+                <div style={{height:'3px',background:'#734DFF',borderRadius:'2px',margin:'8px 0 10px'}} />
 
-          <circle cx="80" cy="76" r="7" fill="#734DFF" />
-          <circle cx="240" cy="76" r="7" fill="#734DFF" />
-          <circle cx="400" cy="76" r="7" fill="#3613B6" />
-          <circle cx="560" cy="76" r="7" fill="#734DFF" />
+                <div style={{background:'#FFFFFF',border:'1px solid #D9CDFF',borderRadius:'8px',padding:'10px 12px',fontSize:'13px',lineHeight:'1.4',color:'#667085'}}><span style={{color:'#111111'}}>Shipped, with</span><br />tracking link</div>
+              </div>
 
-          <rect x="16" y="94" width="128" height="44" rx="7" fill="#FFFFFF" stroke="#D9CDFF" />
-          <text x="80" y="112" textAnchor="middle" fontSize="11" fill="#111111">Shipped, with</text>
-          <text x="80" y="127" textAnchor="middle" fontSize="11" fill="#667085">tracking link</text>
+              <div style={{alignSelf:'center',color:'#734DFF',fontSize:'15px',fontWeight:'700'}}>→</div>
 
-          <rect x="176" y="94" width="128" height="44" rx="7" fill="#FFFFFF" stroke="#D9CDFF" />
-          <text x="240" y="112" textAnchor="middle" fontSize="11" fill="#111111">Silence —</text>
-          <text x="240" y="127" textAnchor="middle" fontSize="11" fill="#667085">exceptions only</text>
+              <div style={{flex:'1'}}>
+                <div style={{fontSize:'14px',fontWeight:'700',color:'#111111'}}>In transit</div>
 
-          <rect x="336" y="94" width="128" height="44" rx="7" fill="#FFFFFF" stroke="#734DFF" strokeWidth="2" />
-          <text x="400" y="112" textAnchor="middle" fontSize="11" fontWeight="700" fill="#111111">Arriving today</text>
-          <text x="400" y="127" textAnchor="middle" fontSize="11" fill="#667085">amount + cash ready</text>
+                <div style={{height:'3px',background:'#734DFF',borderRadius:'2px',margin:'8px 0 10px'}} />
 
-          <rect x="496" y="94" width="128" height="44" rx="7" fill="#FFFFFF" stroke="#D9CDFF" />
-          <text x="560" y="112" textAnchor="middle" fontSize="11" fill="#111111">Missed? Same-day</text>
-          <text x="560" y="127" textAnchor="middle" fontSize="11" fill="#667085">reschedule reply</text>
+                <div style={{background:'#FFFFFF',border:'1px solid #D9CDFF',borderRadius:'8px',padding:'10px 12px',fontSize:'13px',lineHeight:'1.4',color:'#667085'}}><span style={{color:'#111111'}}>Silence —</span><br />exceptions only</div>
+              </div>
 
-          <line x1="400" y1="140" x2="230" y2="196" stroke="#7CD548" strokeWidth="2" />
-          <line x1="400" y1="140" x2="470" y2="196" stroke="#667085" strokeWidth="2" strokeDasharray="5 4" />
+              <div style={{alignSelf:'center',color:'#734DFF',fontSize:'15px',fontWeight:'700'}}>→</div>
 
-          <rect x="120" y="198" width="220" height="48" rx="8" fill="#FFFFFF" stroke="#7CD548" strokeWidth="2" />
-          <text x="230" y="218" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#111111">Expected the parcel</text>
-          <text x="230" y="234" textAnchor="middle" fontSize="11" fill="#667085">cash on hand, door answered</text>
+              <div style={{flex:'1'}}>
+                <div style={{fontSize:'14px',fontWeight:'700',color:'#3613B6'}}>Out for delivery</div>
 
-          <rect x="360" y="198" width="220" height="48" rx="8" fill="#FFFFFF" stroke="#C6CBD4" strokeWidth="2" />
-          <text x="470" y="218" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#111111">Surprised by the parcel</text>
-          <text x="470" y="234" textAnchor="middle" fontSize="11" fill="#667085">no cash, not home, refused</text>
+                <div style={{height:'3px',background:'#3613B6',borderRadius:'2px',margin:'8px 0 10px'}} />
 
-          <text x="20" y="282" fontSize="11" fill="#667085">Four messages decide which box the order lands in.</text>
-        </svg>
-      </div></div>
+                <div style={{background:'#FFFFFF',border:'2px solid #734DFF',borderRadius:'8px',padding:'9px 11px',fontSize:'13px',lineHeight:'1.4',color:'#667085'}}><span style={{color:'#111111',fontWeight:'700'}}>Arriving today</span><br />amount + cash ready</div>
+              </div>
+
+              <div style={{alignSelf:'center',color:'#734DFF',fontSize:'15px',fontWeight:'700'}}>→</div>
+
+              <div style={{flex:'1'}}>
+                <div style={{fontSize:'14px',fontWeight:'700',color:'#111111'}}>Attempt</div>
+
+                <div style={{height:'3px',background:'#734DFF',borderRadius:'2px',margin:'8px 0 10px'}} />
+
+                <div style={{background:'#FFFFFF',border:'1px solid #D9CDFF',borderRadius:'8px',padding:'10px 12px',fontSize:'13px',lineHeight:'1.4',color:'#667085'}}><span style={{color:'#111111'}}>Missed? Same-day</span><br />reschedule reply</div>
+              </div>
+            </div>
+
+            <div style={{fontSize:'12px',color:'#667085'}}>↓ the attempt lands in one of two states</div>
+
+            <div style={{display:'flex',gap:'12px'}}>
+              <div style={{flex:'1',background:'#FFFFFF',border:'2px solid #7CD548',borderRadius:'10px',padding:'12px 14px'}}>
+                <div style={{fontSize:'13px',fontWeight:'700',color:'#111111'}}>Expected the parcel</div>
+                <div style={{fontSize:'12px',color:'#667085',marginTop:'3px'}}>cash on hand, door answered</div>
+              </div>
+
+              <div style={{flex:'1',background:'#FFFFFF',border:'2px solid #C6CBD4',borderRadius:'10px',padding:'12px 14px'}}>
+                <div style={{fontSize:'13px',fontWeight:'700',color:'#111111'}}>Surprised by the parcel</div>
+                <div style={{fontSize:'12px',color:'#667085',marginTop:'3px'}}>no cash, not home, refused</div>
+              </div>
+            </div>
+
+            <div style={{fontSize:'12px',color:'#667085'}}>Four messages decide which box the order lands in.</div>
+          </div>
+        </div>
+      </div>
+
       <div className="ck-summary"><div className="ck-summary-label">Summary</div><p>Verification confirms the order. NDR handling reacts to a failure. Between them sits two to five days in which the customer hears nothing, forgets the order, and is not holding cash when the rider arrives. Four messages, placed deliberately, close most of that gap.</p></div>
 
       <div className="ck-body">
