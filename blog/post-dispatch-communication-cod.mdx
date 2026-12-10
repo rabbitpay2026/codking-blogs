@@ -1,0 +1,306 @@
+---
+title: "The Dispatch-to-Delivery Window"
+sidebarTitle: "Post-Dispatch Comms"
+description: "Most COD communication stops at verification and restarts at NDR. The days in between are where refusals are made — and where a handful of well-timed messages still change the outcome."
+mode: "custom"
+public: true
+isPublic: true
+hideFooterPagination: true
+tag: "COD & RTO"
+---
+
+<div className="ck-shell">
+  <a href="/blog" className="ck-back">← All articles</a>
+
+  <div className="ck-head">
+    <div className="ck-eyebrow">COD & RTO · December 2026</div>
+    <h1 className="ck-title">The Dispatch-to-Delivery Window</h1>
+    <div className="ck-readtime">9 minutes read</div>
+  </div>
+
+  <div className="ck-layout">
+    <div className="ck-col-left">
+      <div className="ck-sticky">
+        <div className="ck-author-mount" data-category="COD & RTO" data-slug="post-dispatch-communication-cod" />
+
+        <div className="ck-navlabel" style={{marginTop:'32px',paddingTop:'24px',borderTop:'1px solid var(--ck-border)'}}>COD & RTO</div>
+
+        <div className="ck-nav">
+          <a href="/blog/post-dispatch-communication-cod" className="is-current">Post-Dispatch Comms</a>
+          <a href="/blog/rto-by-acquisition-channel">RTO by Channel</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing</a>
+          <a href="/blog/courier-ndr-reason-codes">NDR Reason Codes</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange vs Refund</a>
+          <a href="/blog/cod-returns-qc-restocking">Returns QC & Restocking</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging & Damage</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 & Tier-3 COD</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing & Returns</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">Pincode Serviceability</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Payments & Pricing</div>
+
+        <div className="ck-nav">
+          <a href="/blog/digital-cod-collection">Digital COD Collection</a>
+          <a href="/blog/cod-remittance-reconciliation">Remittance Reconciliation</a>
+          <a href="/blog/prepaid-incentive-design">Prepaid Incentive Design</a>
+          <a href="/blog/courier-weight-disputes">Weight Disputes</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid</a>
+          <a href="/blog/partial-cod-payment-advance-amount">COD Advance Amount</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options</a>
+          <a href="/blog/cod-order-value-thresholds">COD Value Thresholds</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Tooling & Checkout</div>
+
+        <div className="ck-nav">
+          <a href="/blog/partial-payment-vs-full-prepaid">Partial vs Full Prepaid</a>
+          <a href="/blog/cod-verification-message-deliverability">Verification Deliverability</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs CODFIRM</a>
+          <a href="/blog/shopify-automation-cod-operations">COD Automation Rules</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Choosing a COD App</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Checkout vs COD Form</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-col-main">
+      <div className="ck-cover ck-cover--codrto" style={{background:'#F1ECFF','--ck-cover-fg':'#2A1E5C','--ck-cover-accent':'#734DFF',aspectRatio:'2 / 1'}}><div className="ck-cover-art">
+        <svg viewBox="0 0 640 300" style={{width:'100%',height:'auto',display:'block'}} role="img" aria-label="Timeline from dispatch to delivery attempt with the message sent at each stage, branching into delivered or NDR">
+          <text x="20" y="24" fontSize="11" fontWeight="700" fill="#3613B6" letterSpacing="1.4">AFTER DISPATCH, BEFORE NDR</text>
+
+          <line x1="30" y1="76" x2="612" y2="76" stroke="#734DFF" strokeWidth="2" />
+
+          <text x="80" y="60" textAnchor="middle" fontSize="12" fontWeight="700" fill="#111111">Dispatched</text>
+          <text x="240" y="60" textAnchor="middle" fontSize="12" fontWeight="700" fill="#111111">In transit</text>
+          <text x="400" y="60" textAnchor="middle" fontSize="12" fontWeight="700" fill="#111111">Out for delivery</text>
+          <text x="560" y="60" textAnchor="middle" fontSize="12" fontWeight="700" fill="#111111">Attempt</text>
+
+          <circle cx="80" cy="76" r="7" fill="#734DFF" />
+          <circle cx="240" cy="76" r="7" fill="#734DFF" />
+          <circle cx="400" cy="76" r="7" fill="#3613B6" />
+          <circle cx="560" cy="76" r="7" fill="#734DFF" />
+
+          <rect x="16" y="94" width="128" height="44" rx="7" fill="#FFFFFF" stroke="#D9CDFF" />
+          <text x="80" y="112" textAnchor="middle" fontSize="11" fill="#111111">Shipped, with</text>
+          <text x="80" y="127" textAnchor="middle" fontSize="11" fill="#667085">tracking link</text>
+
+          <rect x="176" y="94" width="128" height="44" rx="7" fill="#FFFFFF" stroke="#D9CDFF" />
+          <text x="240" y="112" textAnchor="middle" fontSize="11" fill="#111111">Silence —</text>
+          <text x="240" y="127" textAnchor="middle" fontSize="11" fill="#667085">exceptions only</text>
+
+          <rect x="336" y="94" width="128" height="44" rx="7" fill="#FFFFFF" stroke="#734DFF" strokeWidth="2" />
+          <text x="400" y="112" textAnchor="middle" fontSize="11" fontWeight="700" fill="#111111">Arriving today</text>
+          <text x="400" y="127" textAnchor="middle" fontSize="11" fill="#667085">amount + cash ready</text>
+
+          <rect x="496" y="94" width="128" height="44" rx="7" fill="#FFFFFF" stroke="#D9CDFF" />
+          <text x="560" y="112" textAnchor="middle" fontSize="11" fill="#111111">Missed? Same-day</text>
+          <text x="560" y="127" textAnchor="middle" fontSize="11" fill="#667085">reschedule reply</text>
+
+          <line x1="400" y1="140" x2="230" y2="196" stroke="#7CD548" strokeWidth="2" />
+          <line x1="400" y1="140" x2="470" y2="196" stroke="#667085" strokeWidth="2" strokeDasharray="5 4" />
+
+          <rect x="120" y="198" width="220" height="48" rx="8" fill="#FFFFFF" stroke="#7CD548" strokeWidth="2" />
+          <text x="230" y="218" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#111111">Expected the parcel</text>
+          <text x="230" y="234" textAnchor="middle" fontSize="11" fill="#667085">cash on hand, door answered</text>
+
+          <rect x="360" y="198" width="220" height="48" rx="8" fill="#FFFFFF" stroke="#C6CBD4" strokeWidth="2" />
+          <text x="470" y="218" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#111111">Surprised by the parcel</text>
+          <text x="470" y="234" textAnchor="middle" fontSize="11" fill="#667085">no cash, not home, refused</text>
+
+          <text x="20" y="282" fontSize="11" fill="#667085">Four messages decide which box the order lands in.</text>
+        </svg>
+      </div></div>
+      <div className="ck-summary"><div className="ck-summary-label">Summary</div><p>Verification confirms the order. NDR handling reacts to a failure. Between them sits two to five days in which the customer hears nothing, forgets the order, and is not holding cash when the rider arrives. Four messages, placed deliberately, close most of that gap.</p></div>
+
+      <div className="ck-body">
+        <p className="ck-lede">Almost every COD operation is built at two points: the moment the order is placed, where verification happens, and the moment delivery fails, where NDR handling kicks in. The days in between get an automated "your order has shipped" and then nothing. That gap is not neutral. It is where a confirmed order quietly turns into a refused one.</p>
+
+        <p>The mechanism is simple and it is not about intent. A customer who genuinely wanted the product on Monday is, by Thursday, at work, out of cash, or has simply stopped thinking about it. The rider arrives unannounced, asks for an amount the customer has not mentally set aside, and gets a "not now." The order is logged as a refusal or an unavailability, and your NDR team spends two days recovering something that a message on Thursday morning would have prevented.</p>
+
+        <p>This is the cheapest RTO lever most brands have not pulled, because it requires no change to pricing, no checkout friction, and no courier renegotiation.</p>
+
+        <h2 id="three-facts">What the customer actually needs to know</h2>
+
+        <p>Strip away the marketing and a COD buyer needs three facts before the rider knocks, and only three:</p>
+
+        <p><strong>That a parcel is coming.</strong> Not that it has been dispatched — that it is arriving, on a specific day. Dispatch is your event, not theirs.</p>
+
+        <p><strong>How much cash to have ready.</strong> The single most skipped fact in Indian post-purchase messaging. The customer knows they ordered something; they frequently do not remember the exact amount, and almost never recall it to the rupee. A rider asking for ₹1,849 when the customer has ₹1,500 in the house is a failed delivery caused entirely by a missing line in a message.</p>
+
+        <p><strong>What to do if the timing is wrong.</strong> A customer who knows the parcel is arriving today and will not be home has two options: refuse it when it arrives, or tell you now. Only one of those is cheap for you, and it only exists if you have given them a reply path.</p>
+
+        <p>Everything else — brand voice, cross-sells, review requests, social links — belongs after delivery, not before it.</p>
+
+        <h2 id="four-messages">The four messages that earn their place</h2>
+
+        <p>More messages is not better. Post-purchase over-communication trains customers to ignore your sender ID, which costs you the one message that mattered. A disciplined sequence has four.</p>
+
+        <p><strong>1. Dispatched.</strong> Sent when the parcel actually leaves, not when the label is generated. Content: what shipped, the courier, the tracking link, the COD amount, and the expected delivery window as a range of days rather than a single promised date. This message is primarily a receipt — it is the one customers screenshot and refer back to.</p>
+
+        <p><strong>2. In transit — exceptions only.</strong> The default here is silence. Daily "your parcel reached Nagpur" updates are noise, and noise is what gets your messages muted. Send something only when the plan changes: the parcel is held, misrouted, stuck at a hub beyond the normal transit time, or the delivery window has slipped past what you promised. A proactive message about a delay is one of the few pieces of post-purchase communication customers genuinely value, precisely because it is rare.</p>
+
+        <p><strong>3. Out for delivery.</strong> The highest-leverage message in the entire sequence, and the one most often left to the courier's generic template. Sent on the morning of the attempt. Content: it is arriving today, the exact amount to keep ready, and a one-tap way to say "not today."</p>
+
+        <p><strong>4. Attempt failed.</strong> Sent within the hour, not the next day. Content: we tried to deliver, here is what the rider reported, reply to pick a day. Speed matters here because the customer still remembers the knock, the missed call, or the fact that they were in a meeting. By tomorrow the context is gone and the message reads as an accusation.</p>
+
+        <h2 id="out-for-delivery">Why out-for-delivery does the most work</h2>
+
+        <p>The out-for-delivery message is where a post-dispatch programme either pays for itself or does not, for a structural reason: it is the last point at which the customer can still change the outcome at no cost to you.</p>
+
+        <p>Before it, the parcel is in motion and nothing is at stake. After it, every option is expensive — a reattempt, an NDR call cycle, a return journey, a restock. The out-for-delivery window is the only moment where a customer saying "I'm not home today, come Saturday" is a <em>good</em> outcome rather than a failure. A reschedule requested before the attempt costs you a day. The same reschedule requested after a failed attempt costs you a delivery attempt, an NDR entry, and a materially higher chance of the parcel coming back.</p>
+
+        <p>Treat this message as an operational instrument rather than a notification. It has one job: convert silent uncertainty into either cash-at-the-door or a reschedule.</p>
+
+        <h2 id="writing">Writing them so they get read</h2>
+
+        <p>A few patterns separate messages that work from messages that get swiped away.</p>
+
+        <p><strong>Lead with the amount.</strong> In the out-for-delivery message, the rupee figure should be in the first line and visually distinct. Customers scan; if the amount is in the fourth sentence, it is not in the message as far as they are concerned.</p>
+
+        <p><strong>Name the product, not the order number.</strong> "Your black kurta set" is recognised instantly. "Order #4821" requires the customer to go and look something up, which they will not do.</p>
+
+        <p><strong>Give one action, not a menu.</strong> Each message should have exactly one obvious next step. "Reply 1 to reschedule" works. "Reply 1 to reschedule, 2 to cancel, 3 to change address, 4 for support" produces no replies at all — and offering cancellation unprompted at the moment of delivery is an own goal.</p>
+
+        <p><strong>Write it as a person, not a system.</strong> Transactional templates full of block capitals and reference codes read as spam, and in a WhatsApp-first market they sit next to messages from actual humans. Plain, short sentences outperform formal ones.</p>
+
+        <p><strong>Say the courier's name.</strong> Riders usually call from a local number before arriving. A customer who has been told that a Delhivery or Ecom Express rider will call is far more likely to pick up an unknown number than one who has not.</p>
+
+        <h2 id="channel">Channel and timing</h2>
+
+        <p>WhatsApp is the primary channel for this sequence in India for one reason: it is where replies are possible. SMS delivers, but a customer cannot usefully respond to it, and the out-for-delivery and attempt-failed messages are both built around a reply. Keep SMS as the fallback for customers who have not opted in or whose number is not on WhatsApp.</p>
+
+        <p>Timing matters more than channel. The out-for-delivery message needs to land before the rider does, which in practice means early morning on the day the courier marks the parcel out. If your trigger fires off a courier webhook, check the actual lag between the status change and the first attempt on your lanes — on some routes it is hours, on others the status flips when the rider is already in the building, and in the second case the message arrives too late to do anything.</p>
+
+        <p>For the attempt-failed message, the constraint is the courier's status update latency. Some couriers mark failures in near real time; others batch them to end of day. You cannot send within the hour if you learn about it at 9 pm, which is one more reason to look at status-update speed when you review courier performance.</p>
+
+        <h2 id="replies">Someone has to read the replies</h2>
+
+        <p>This is where most post-dispatch programmes break. The messages go out automatically, customers reply, and the replies land in an inbox nobody owns. A customer who asked to reschedule on Tuesday and was ignored, then had the parcel attempted on Wednesday anyway, is now a refusal <em>and</em> a bad review.</p>
+
+        <p>Before you turn the sequence on, settle three things:</p>
+
+        <p><strong>Who reads the inbox, and within what window.</strong> Reschedule requests are time-critical — a reply read six hours late is worthless. If nobody can watch it during delivery hours, send fewer messages rather than inviting replies you cannot action.</p>
+
+        <p><strong>How a reschedule reaches the courier.</strong> A customer's requested date is only real if your team can get it onto the courier's system before the next attempt. Know the mechanism for each courier you use — panel, API, or an account manager — and how long it takes.</p>
+
+        <p><strong>What happens to cancellation requests.</strong> Some customers will use the reply path to cancel. If the parcel can still be intercepted, that is a far better outcome than a refusal at the door: no delivery attempt, no RTO leg, and sometimes a recoverable sale if you ask why.</p>
+
+        <h2 id="measure">What to measure</h2>
+
+        <p>The temptation is to measure the messages. Open rates and delivery rates tell you the plumbing works; they do not tell you whether the programme is doing anything. Four numbers do.</p>
+
+        <p><strong>First-attempt delivery rate.</strong> The headline. If post-dispatch comms are working, more parcels land on the first attempt. Everything else follows from this.</p>
+
+        <p><strong>Pre-attempt reschedules.</strong> Count them separately, because they look like a cost and are actually the programme working. Every reschedule requested before the attempt is a failed delivery that did not happen.</p>
+
+        <p><strong>NDR volume by reason code.</strong> Split by reason rather than totalled. A working sequence should pull down "customer not available" and "customer did not have cash" specifically. If those codes are flat, your out-for-delivery message is either arriving late or not being read.</p>
+
+        <p><strong>Inbound "where is my order" contacts.</strong> These should fall. They are a direct read on whether customers feel informed, and they are the part of the gain that shows up as support capacity rather than revenue.</p>
+
+        <p>Measure them on a cohort basis against a holdout if you can — a slice of orders that get the dispatch message only — for long enough to clear your normal transit time twice over. Comparing this month to last month across a festive boundary or a courier change will tell you nothing.</p>
+
+        <h2 id="restraint">Where to send less</h2>
+
+        <p>Two cases deserve restraint.</p>
+
+        <p><strong>Repeat customers with a clean delivery history.</strong> They know how your process works and they have never refused a parcel. The dispatch and out-for-delivery messages are still useful; the rest is clutter.</p>
+
+        <p><strong>Prepaid orders.</strong> The cash-ready instruction is the core of this sequence and it does not apply. Prepaid orders need tracking and delay notifications, not a reschedule prompt — and sending a COD-shaped sequence to a prepaid customer makes the whole programme look automated in the worst sense.</p>
+
+        <p>And one thing not to do at all: never put a cancellation link in a pre-delivery message. You are messaging a customer at the exact moment their commitment is weakest, about an order they have not paid for. Offer a reschedule, handle cancellation when they ask for it, and do not suggest it.</p>
+
+        <h2 id="close">The shape of the win</h2>
+
+        <p>None of this is clever. It is four messages, one of which matters a great deal, plus an inbox that somebody actually reads. The reason it is worth doing is that it attacks RTO at the only point where the fix is still free — before a rider has made a journey, before a parcel has entered the return leg, before anyone has had to be called.</p>
+
+        <p>Brands that run this well tend to describe the result the same way: not a dramatic drop in RTO, but a noticeably quieter NDR queue. That is the same thing measured from the other end.</p>
+
+        <p>COD King handles the verification side of this and the order rules around it; the post-dispatch sequence runs off your courier's status events, so the practical work is wiring those triggers to a WhatsApp sender and giving the replies an owner. If you are already using COD King for verification, the customer has an established WhatsApp thread with you by the time the parcel ships — which is the thread these messages should continue rather than starting a new one.</p>
+      </div>
+    </div>
+
+    <div className="ck-col-right"><div className="ck-sticky"><div className="ck-toc-label">On this page</div><div className="ck-toc"><a href="#three-facts">What they need to know</a><a href="#four-messages">The four messages</a><a href="#out-for-delivery">Out for delivery</a><a href="#writing">Writing them</a><a href="#channel">Channel and timing</a><a href="#replies">Reading the replies</a><a href="#measure">What to measure</a><a href="#restraint">Where to send less</a></div><div className="ck-cta"><input type="email" placeholder="Email address" /><a href="https://codking.tech" className="ck-btn-primary">Start for free</a><a href="https://codking.tech" className="ck-btn-secondary">Contact sales</a></div></div></div>
+  </div>
+
+  <div className="ck-footer">
+    <div className="ck-footer-inner">
+      <div className="ck-footer-brand">
+        <div className="ck-footer-logo">COD King</div>
+        <p className="ck-footer-tagline">Practical guides, strategies, and product insights for Shopify merchants managing Cash on Delivery.</p>
+      </div>
+
+      <div className="ck-footer-cols">
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">Blog</div>
+          <a href="/blog">All articles</a>
+          <a href="/blog/post-dispatch-communication-cod">The Dispatch-to-Delivery Window</a>
+          <a href="/blog/partial-payment-vs-full-prepaid">Partial Payment or Full Prepaid</a>
+          <a href="/blog/digital-cod-collection">Collecting COD Digitally at the Doorstep</a>
+          <a href="/blog/cod-verification-message-deliverability">Why COD Verification Messages Don't Arrive</a>
+          <a href="/blog/rto-by-acquisition-channel">RTO by Acquisition Channel</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs Cashfree CODFIRM</a>
+          <a href="/blog/cod-remittance-reconciliation">COD Remittance Reconciliation</a>
+          <a href="/blog/shopify-automation-cod-operations">Automating COD Operations</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing for COD Operations</a>
+          <a href="/blog/courier-ndr-reason-codes">Courier NDR Reason Codes</a>
+          <a href="/blog/understanding-cod-verification">Understanding COD Verification</a>
+          <a href="/blog/reduce-rto-for-cod-orders">How to Reduce RTO for COD Orders</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging and COD Refusals</a>
+          <a href="/blog/cod-returns-qc-restocking">COD Returns QC and Restocking</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange or Refund on a COD Order</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat COD Buyers</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing and COD Returns</a>
+          <a href="/blog/cod-fraud-repeat-offenders">COD Fraud and Repeat Refusers</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/address-quality-cod-orders">Address Quality for COD Orders</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">COD Pincode Serviceability</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 and Tier-3 COD Operations</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed for COD Orders</a>
+          <a href="/blog/cod-return-cost-reverse-logistics">What a COD Return Costs</a>
+          <a href="/blog/festive-season-cod-operations">Running COD Through a Festive Peak</a>
+          <a href="/blog/rto-benchmarks-india">RTO Benchmarks for Indian D2C</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid Conversion</a>
+          <a href="/blog/prepaid-incentive-design">Designing a Prepaid Incentive</a>
+          <a href="/blog/partial-cod-payment-advance-amount">How Much COD Advance to Collect</a>
+          <a href="/blog/courier-weight-disputes">Courier Weight Disputes</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Best COD Verification Apps</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Native Checkout vs COD Form</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">How to Reduce COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization for Shopify Stores</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options for Indian E-commerce</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycles and Cash Flow</a>
+          <a href="/blog/cod-order-value-thresholds">COD Order Value Thresholds</a>
+        </div>
+
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">COD King</div>
+          <a href="https://apps.shopify.com/cash-on-delivery-cod-order-confirmation" target="_blank" rel="noreferrer">Shopify App Store</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-footer-bottom">© 2026 COD King</div>
+  </div>
+</div>
