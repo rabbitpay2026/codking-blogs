@@ -1,0 +1,275 @@
+---
+title: "Inventory Planning for a COD Business: The Stock You Can't Sell Yet"
+sidebarTitle: "Inventory Planning"
+description: "A dispatched COD unit is not a sold unit. Four buckets of stock sit between your purchase order and a delivered sale — and only one of them shows up in Shopify."
+mode: "custom"
+public: true
+isPublic: true
+hideFooterPagination: true
+tag: "COD & RTO"
+---
+
+<div className="ck-shell">
+  <a href="/blog" className="ck-back">← All articles</a>
+
+  <div className="ck-head">
+    <div className="ck-eyebrow">COD & RTO · December 2026</div>
+    <h1 className="ck-title">Inventory Planning for a COD Business: The Stock You Can't Sell Yet</h1>
+    <div className="ck-readtime">11 minutes read</div>
+  </div>
+
+  <div className="ck-layout">
+    <div className="ck-col-left">
+      <div className="ck-sticky">
+        <div className="ck-author-mount" data-category="COD & RTO" data-slug="cod-inventory-planning" />
+
+        <div className="ck-navlabel" style={{marginTop:'32px',paddingTop:'24px',borderTop:'1px solid var(--ck-border)'}}>COD & RTO</div>
+
+        <div className="ck-nav">
+          <a href="/blog/cod-inventory-planning" className="is-current">Inventory Planning</a>
+          <a href="/blog/post-dispatch-communication-cod">Post-Dispatch Comms</a>
+          <a href="/blog/rto-by-acquisition-channel">RTO by Channel</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing</a>
+          <a href="/blog/courier-ndr-reason-codes">NDR Reason Codes</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange vs Refund</a>
+          <a href="/blog/cod-returns-qc-restocking">Returns QC & Restocking</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging & Damage</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 & Tier-3 COD</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing & Returns</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">Pincode Serviceability</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Payments & Pricing</div>
+
+        <div className="ck-nav">
+          <a href="/blog/digital-cod-collection">Digital COD Collection</a>
+          <a href="/blog/cod-remittance-reconciliation">Remittance Reconciliation</a>
+          <a href="/blog/prepaid-incentive-design">Prepaid Incentive Design</a>
+          <a href="/blog/courier-weight-disputes">Weight Disputes</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid</a>
+          <a href="/blog/partial-cod-payment-advance-amount">COD Advance Amount</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options</a>
+          <a href="/blog/cod-order-value-thresholds">COD Value Thresholds</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Tooling & Checkout</div>
+
+        <div className="ck-nav">
+          <a href="/blog/partial-payment-vs-full-prepaid">Partial vs Full Prepaid</a>
+          <a href="/blog/cod-verification-message-deliverability">Verification Deliverability</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs CODFIRM</a>
+          <a href="/blog/shopify-automation-cod-operations">COD Automation Rules</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Choosing a COD App</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Checkout vs COD Form</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-col-main">
+      <div className="ck-cover ck-cover--codrto" style={{background:'#F1ECFF','--ck-cover-fg':'#2A1E5C','--ck-cover-accent':'#734DFF',aspectRatio:'2 / 1'}}><div className="ck-cover-art"><svg viewBox="0 0 640 340" style={{width:'100%',height:'auto',display:'block'}} xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A COD unit's path from on-hand stock through commitment, transit and either delivery or refusal, back through the reverse leg and the grading bench to sellable stock, with the four buckets that make up COD inventory float shown below"><g fontFamily="system-ui, sans-serif"><text x="16" y="22" fontSize="12" fontWeight="600" fill="#734DFF" letterSpacing="1.2">ONE UNIT, ONE COD ORDER — AND THE LOOP IT MIGHT TAKE</text><line x1="16" y1="32" x2="624" y2="32" stroke="#DCD2FF" strokeWidth="1" /><rect x="16" y="44" width="104" height="46" rx="7" fill="#FFFFFF" stroke="#734DFF" strokeWidth="2" /><text x="27" y="64" fontSize="11" fontWeight="600" fill="#111111">On hand</text><text x="27" y="80" fontSize="11" fill="#667085">sellable</text><path d="M122 67 L136 67" stroke="#734DFF" strokeWidth="1.5" /><path d="M136 67 L130 63.5 L130 70.5 Z" fill="#734DFF" /><rect x="138" y="44" width="104" height="46" rx="7" fill="#FFFFFF" stroke="#DCD2FF" strokeWidth="1.5" /><text x="149" y="64" fontSize="11" fontWeight="600" fill="#111111">Committed</text><text x="149" y="80" fontSize="11" fill="#667085">order placed</text><path d="M244 67 L258 67" stroke="#734DFF" strokeWidth="1.5" /><path d="M258 67 L252 63.5 L252 70.5 Z" fill="#734DFF" /><rect x="260" y="44" width="104" height="46" rx="7" fill="#FFFFFF" stroke="#DCD2FF" strokeWidth="1.5" /><text x="271" y="64" fontSize="11" fontWeight="600" fill="#111111">In transit</text><text x="271" y="80" fontSize="11" fill="#667085">gone, unsold</text><path d="M366 67 L380 67" stroke="#734DFF" strokeWidth="1.5" /><path d="M380 67 L374 63.5 L374 70.5 Z" fill="#734DFF" /><rect x="382" y="44" width="104" height="46" rx="7" fill="#FFFFFF" stroke="#DCD2FF" strokeWidth="1.5" /><text x="393" y="64" fontSize="11" fontWeight="600" fill="#111111">At the door</text><text x="393" y="80" fontSize="11" fill="#667085">two outcomes</text><path d="M488 56 L508 56" stroke="#7CD548" strokeWidth="2" /><path d="M508 56 L501 52 L501 60 Z" fill="#7CD548" /><rect x="512" y="40" width="112" height="30" rx="6" fill="#FFFFFF" stroke="#7CD548" strokeWidth="2" /><text x="523" y="59" fontSize="11" fontWeight="600" fill="#2E4A18">Delivered — sold</text><path d="M488 78 L508 78" stroke="#734DFF" strokeWidth="2" /><path d="M508 78 L501 74 L501 82 Z" fill="#734DFF" /><rect x="512" y="76" width="112" height="30" rx="6" fill="#3613B6" /><text x="523" y="95" fontSize="11" fontWeight="600" fill="#FFFFFF">Refused — loops</text><path d="M568 108 L568 124 L120 124 L120 142" stroke="#3613B6" strokeWidth="1.5" strokeDasharray="4 3" fill="none" /><path d="M120 142 L116 135 L124 135 Z" fill="#3613B6" /><text x="300" y="120" fontSize="11" fill="#3613B6">the unit comes back — days later, and not always sellable</text><rect x="68" y="146" width="104" height="46" rx="7" fill="#FFFFFF" stroke="#DCD2FF" strokeWidth="1.5" /><text x="79" y="166" fontSize="11" fontWeight="600" fill="#111111">Reverse leg</text><text x="79" y="182" fontSize="11" fill="#667085">unmeasured</text><path d="M174 169 L188 169" stroke="#734DFF" strokeWidth="1.5" /><path d="M188 169 L182 165.5 L182 172.5 Z" fill="#734DFF" /><rect x="190" y="146" width="104" height="46" rx="7" fill="#FFFFFF" stroke="#DCD2FF" strokeWidth="1.5" /><text x="201" y="166" fontSize="11" fontWeight="600" fill="#111111">Grading bench</text><text x="201" y="182" fontSize="11" fill="#667085">your backlog</text><path d="M296 169 L310 169" stroke="#734DFF" strokeWidth="1.5" /><path d="M310 169 L304 165.5 L304 172.5 Z" fill="#734DFF" /><rect x="312" y="146" width="150" height="46" rx="7" fill="#FFFFFF" stroke="#7CD548" strokeWidth="2" /><text x="323" y="166" fontSize="11" fontWeight="600" fill="#111111">Back to sellable</text><text x="323" y="182" fontSize="11" fill="#667085">a fraction, eventually</text><path d="M464 169 L478 169" stroke="#667085" strokeWidth="1.5" /><path d="M478 169 L472 165.5 L472 172.5 Z" fill="#667085" /><rect x="480" y="146" width="144" height="46" rx="7" fill="#FFFFFF" stroke="#C6CBD4" strokeWidth="1.5" /><text x="491" y="166" fontSize="11" fontWeight="600" fill="#667085">Or written off</text><text x="491" y="182" fontSize="11" fill="#667085">graded, same week</text><line x1="16" y1="212" x2="624" y2="212" stroke="#DCD2FF" strokeWidth="1" /><text x="16" y="234" fontSize="11" fontWeight="600" fill="#667085" letterSpacing="0.8">THE FLOAT — UNITS YOU OWN AND CANNOT SELL TODAY</text><rect x="16" y="246" width="146" height="60" rx="7" fill="#F1ECFF" stroke="#734DFF" strokeWidth="1.5" /><text x="28" y="268" fontSize="11" fontWeight="600" fill="#3613B6">AWAITING CONFIRM</text><text x="28" y="286" fontSize="11" fill="#111111">committed to orders</text><text x="28" y="300" fontSize="11" fill="#667085">that may never ship</text><rect x="170" y="246" width="146" height="60" rx="7" fill="#F1ECFF" stroke="#734DFF" strokeWidth="1.5" /><text x="182" y="268" fontSize="11" fontWeight="600" fill="#3613B6">OUTBOUND</text><text x="182" y="286" fontSize="11" fill="#111111">in transit and at</text><text x="182" y="300" fontSize="11" fill="#667085">NDR reattempt</text><rect x="324" y="246" width="146" height="60" rx="7" fill="#F1ECFF" stroke="#734DFF" strokeWidth="1.5" /><text x="336" y="268" fontSize="11" fontWeight="600" fill="#3613B6">INBOUND</text><text x="336" y="286" fontSize="11" fill="#111111">on the reverse leg,</text><text x="336" y="300" fontSize="11" fill="#667085">not yet received</text><rect x="478" y="246" width="146" height="60" rx="7" fill="#F1ECFF" stroke="#734DFF" strokeWidth="1.5" /><text x="490" y="268" fontSize="11" fontWeight="600" fill="#3613B6">UNGRADED</text><text x="490" y="286" fontSize="11" fill="#111111">at your dock,</text><text x="490" y="300" fontSize="11" fill="#667085">in no system</text><text x="16" y="330" fontSize="11" fill="#667085">A prepaid brand carries the second bucket. A COD brand carries all four, and only the first one appears in Shopify.</text></g></svg></div></div>
+      <div className="ck-summary"><div className="ck-summary-label">Summary</div><p>Standard inventory planning assumes a dispatched unit is a sold unit, which is false for Cash on Delivery. This sets out the four-bucket COD float, how Shopify's inventory states map onto it and where they fall short, how to measure the round trip from commitment to resellable, how to size a pipeline and a purchase order separately, why delivery rate has to be computed per SKU, the two procedural ways COD brands oversell, where to commit stock, what the post-peak returns wave does to a stock position, and the four numbers that make all of it work.</p></div>
+
+      <div className="ck-body">
+        <p className="ck-lede">Every inventory model in general circulation was written for a business where a dispatched unit is a sold unit. Cash on Delivery breaks that assumption in a specific way: a meaningful share of what leaves your warehouse comes back, weeks later, in a condition you will not know until someone opens the box. Plan stock as though dispatch were sale and you will be short of your best SKUs and long on the ones that keep returning — at the same time, out of the same purchase order.</p>
+
+        <p>This is not the same problem as <a href="/blog/cod-return-cost-reverse-logistics">what a COD return costs</a>. That one is about cash. This one is about units: how many you own, where they are, how many you can actually sell today, and how that changes what you buy next.</p>
+
+        <h2 id="float">The float: four buckets of stock you own and cannot sell</h2>
+
+        <p>In a prepaid business there is essentially one bucket of unsellable owned stock — units in transit to customers, already paid for, and gone for good. In a COD business there are four, and three of them are invisible in most systems.</p>
+
+        <p><strong>Awaiting confirmation.</strong> Orders placed but not yet verified. Shopify has already set those units aside; whether they ship depends on a customer answering a message. For a brand confirming a large share of orders manually, this bucket is bigger than it feels, and it moves with your confirmation desk's speed rather than your packing bench's.</p>
+
+        <p><strong>Outbound and unresolved.</strong> In transit, held at a hub, or sitting at a delivery branch between NDR reattempts. A parcel in its second reattempt is neither sold nor available, and it will stay in that state for days.</p>
+
+        <p><strong>Inbound on the reverse leg.</strong> Refused and travelling back. These units exist, you own them, and almost no brand carries a number for them, because the courier's return manifest and the inventory system have no relationship with each other.</p>
+
+        <p><strong>Received but ungraded.</strong> Parcels physically on your dock, in no system at all. Functionally the worst bucket: it looks accounted for because you can see it, and it is the one bucket entirely within your control.</p>
+
+        <p>The sum of those four is your COD float. It is the quantity of stock your balance sheet credits you with and your sales team cannot sell. If you have never calculated it, do that once for your top five SKUs before changing anything else — the number is usually larger than the team's intuition, and it reframes every stock-out argument you have been having.</p>
+
+        <h2 id="shopify">What Shopify's inventory numbers do and do not tell you</h2>
+
+        <p>Shopify models this better than most people realise, and worse than a COD brand needs. Its own documentation defines five states. <em>On hand</em> is "all inventory units that you have at a location," and is the total of the next three. <em>Available</em> is "inventory that you can sell." <em>Committed</em> is "the number of units that are set aside and can't be sold" — unfulfilled orders, essentially. <em>Unavailable</em> is "the number of units set aside by apps or held for other reasons," with damaged stock and safety stock given as examples. <em>Incoming</em> is stock on its way to a location, and is not sellable until received.</p>
+
+        <p>Map the float onto that and the gap is obvious. Bucket one — awaiting confirmation — sits in Committed, correctly. Bucket two leaves On hand at fulfilment and disappears from the model entirely, which is right for a prepaid order and wrong for a COD one, because some of those units are coming back. Buckets three and four are nowhere: the reverse leg is not Incoming, because Incoming describes supplier stock heading to a location, and an ungraded parcel on your dock is physically present but in no state at all until somebody counts it.</p>
+
+        <p>Two practical consequences. First, Unavailable is the right home for received-but-ungraded returns, and using it deliberately is the cheapest fix in this entire article: it puts the units on the books without letting the store sell them. Second, nothing in Shopify will tell you about the reverse leg, so that bucket has to come from your courier's RTO manifest, reconciled against receipts. There is no way around building that reconciliation if you want an honest stock position.</p>
+
+        <h2 id="cover">Days of cover has to span the round trip</h2>
+
+        <p>The standard reorder question is: how many days of demand does my stock cover, and does that exceed my supplier lead time? For COD, the second half of that comparison is incomplete, because your effective lead time on a returning unit is not your supplier's.</p>
+
+        <p>A refused unit's round trip has five intervals, and you can measure every one of them from data you already have: order to dispatch, dispatch to final failed attempt, the reverse leg, dock to graded, and graded to back in sellable stock. Add them and you have the time it takes a unit to become sellable again after you commit it to an order that fails. For brands shipping across India with a multi-attempt NDR process, that total commonly runs to several weeks — and because it is composed of five separate waits, nobody ever experiences it as one number.</p>
+
+        <p>Compare it against your supplier lead time and one of two things is true. If the round trip is shorter, returning stock is a genuine source of supply and you can plan against it. If it is longer — which it often is for brands importing or manufacturing on short cycles — then a unit sent out on a COD order that fails is effectively gone for the purposes of this season's planning, whatever the stock ledger says. Those are very different planning postures, and the choice between them is an arithmetic question, not a judgement call.</p>
+
+        <h2 id="reorder">Reordering when a share of every shipment comes back</h2>
+
+        <p>Here is the piece that gets inverted most often. Because some orders fail, you need <em>more</em> units in the pipeline to achieve the same number of delivered sales — but you need <em>fewer</em> net units purchased than the gross dispatch figure suggests, because a share of the failures come back saleable.</p>
+
+        <p>Work it in that order, and keep the two adjustments separate:</p>
+
+        <p><strong>Gross units to commit</strong> is your delivered-sales target divided by your delivery rate. If you want a hundred delivered and your delivery rate on that SKU is eight in ten, you must put a hundred and twenty-five units into the pipeline, not a hundred. This is the number your warehouse, your packaging consumption and your freight budget all run on.</p>
+
+        <p><strong>Net units to purchase</strong> is lower, because the failures partially return. Of the twenty-five that fail, some share comes back in Grade A condition and re-enters sellable stock within the round-trip window. Your purchase requirement is the gross figure minus the units you can rely on recovering <em>in time</em> — and that last clause is doing all the work. Stock that returns after the season is not supply, it is next season's markdown.</p>
+
+        <p>The single input that makes this real is your recovery rate: of units refused, the proportion that come back and pass QC as sellable. Most brands do not have it, because nobody records a grade. If you record nothing else from this article, record that — it is one field at the receiving bench, and it is the difference between planning and guessing.</p>
+
+        <h2 id="sku">RTO is a SKU property, not a store property</h2>
+
+        <p>A store-level delivery rate is an average over a product mix, and using it to plan individual SKUs guarantees you are wrong in both directions. The variation across a catalogue is routinely wider than the variation across couriers or across months.</p>
+
+        <p>Three mechanisms drive it. Products bought on impulse from paid social refuse more than products bought deliberately after a search. Products with expectation risk — fit, colour, shade, perceived size — refuse more than products that cannot surprise anyone, which is why <a href="/blog/apparel-sizing-cod-returns">apparel</a> behaves unlike a consumable. And order value matters: the larger the cash demand at the door, the more occasions there are for the customer not to have it.</p>
+
+        <p>So compute delivery rate per SKU, or at minimum per category and value band, and use that figure in the gross-units calculation above. Two consequences fall out immediately. A high-refusal SKU needs a larger pipeline for the same delivered sales, so its working capital requirement per unit sold is higher than the margin sheet implies — occasionally high enough to change whether you should stock it at all. And a high-refusal SKU's stock position is more volatile, because more of its units are in the float at any moment, which means it needs more buffer, not less, to hit the same service level.</p>
+
+        <p>If you can only afford to do one segment analysis, do it on the SKUs that make up the bulk of your dispatch volume. That is where the float concentrates.</p>
+
+        <h2 id="oversell">Two ways a COD brand oversells</h2>
+
+        <p>Overselling in a COD operation usually has nothing to do with a bad integration. It has two causes, both procedural.</p>
+
+        <p><strong>Restocking a cancelled order before the parcel is back.</strong> An order is cancelled or an RTO is raised, somebody restocks it in Shopify so the unit shows as sellable, and the physical unit is still two weeks and three courier handovers away. The store cheerfully sells it, and the customer who bought it waits while a parcel crosses the country. The rule is simple and worth enforcing absolutely: stock is restocked when a graded unit is physically on a shelf, never when an order changes status. Everything between those two moments belongs in Unavailable or outside the system.</p>
+
+        <p><strong>Treating ungraded returns as sellable.</strong> The mirror image. A batch of returns arrives, someone adds the count back to available to keep the books tidy, and nobody has opened a box. Some proportion of those units will fail QC. You have just created phantom availability in exactly the quantity of your damage rate, and it will surface as a cancellation on a customer order.</p>
+
+        <p>Both errors share a cause: the desire for the stock number to reflect what you own rather than what you can ship. Those are different questions, and the store needs the second one.</p>
+
+        <h2 id="commit">Decide deliberately where stock gets committed</h2>
+
+        <p>There is a real choice here, and most brands make it by default rather than by decision.</p>
+
+        <p><strong>Commit at order.</strong> Shopify's native behaviour. Simple, honest, and it over-reserves: unconfirmed COD orders — including the ones that will never be confirmed — hold units that could have been sold to someone who would have paid. On a fast-moving SKU during a campaign, that is lost revenue, not just untidy bookkeeping.</p>
+
+        <p><strong>Commit at confirmation.</strong> Only verified orders hold stock. Better utilisation, and it introduces a failure mode: an order confirmed against stock that has since sold out, which is a worse customer experience than a slow dispatch, because the customer has already said yes.</p>
+
+        <p>The resolution for most catalogues is to choose by velocity rather than picking one globally. For slow movers, commit at order; the opportunity cost of reserving is near zero and the certainty is worth having. For fast movers and campaign SKUs, commit at confirmation and make your confirmation window short, because the whole approach depends on orders not sitting unconfirmed for days. Either way, the lever that improves both options is the same one: confirm faster. A confirmation window measured in hours makes this choice almost irrelevant, which is the strongest inventory argument for automating verification.</p>
+
+        <h2 id="peak">Peaks, and the reverse wave that follows them</h2>
+
+        <p>Festive and campaign planning concentrates on the forward side: buy enough, staff the bench, book the freight. The inventory consequence of a COD peak is on the way back, and it arrives at the worst possible time.</p>
+
+        <p>The sequence is predictable. Orders peak. Dispatch peaks a day or two later. Failures peak a week or two after that, once transit and the attempt cycle have run. And the returns wave lands on your dock weeks after the campaign ended — into a warehouse that has stood down its seasonal staff, against a catalogue that has moved on, with your cash already committed to the next purchase order. The float is at its maximum exactly when your ability to process it is at its minimum, which is covered in more detail in the piece on <a href="/blog/seasonal-staffing-cod-operations">seasonal staffing</a>.</p>
+
+        <p>Two planning responses are worth the effort. Hold grading capacity past the campaign rather than releasing it with packing capacity, because every day a returns pile sits ungraded is a day of float you are financing. And when you are buying for the peak, buy against delivered-sales targets divided by your delivery rate, then deliberately decide how much of the recovery you are willing to count on — recovered stock that lands after the season is worth a fraction of what it cost you, and pretending otherwise is how brands end up with a January warehouse full of November inventory.</p>
+
+        <h2 id="dead">The aged tail nobody owns</h2>
+
+        <p>Recovered COD units become dead stock through a mechanism distinct from ordinary overbuying, and it is worth naming because the fix is different.</p>
+
+        <p>An ordinary dead SKU is one you bought too much of; the lesson is a buying lesson. An aged recovered unit is one you bought the right quantity of, sold successfully, and then got back — twice or three times, in the case of a SKU with a high refusal rate on a particular lane. Each loop ages it, scuffs the packaging a little more, and pushes it further from full price. Nothing in your buying process caused it and nothing in your buying process will fix it.</p>
+
+        <p>What fixes it is a disposition rule with a clock. Set, in advance, what happens to a recovered unit by grade and by age: back to main stock, repack, second-quality channel, or write-off. Then enforce the age limit, because a unit that has been round the loop twice and sat on the returns shelf for a month is not going to become more valuable. Writing it off this week costs you less than carrying it for a quarter, and it keeps your sellable count trustworthy — which is the thing everything else in this article depends on.</p>
+
+        <h2 id="measure">Four numbers worth keeping</h2>
+
+        <p>You do not need an inventory system to plan COD stock properly. You need four figures, maintained monthly.</p>
+
+        <p><strong>Delivery rate by SKU.</strong> Of units dispatched in a closed cohort, the share delivered and not returned. Use closed cohorts grouped by dispatch week, and read a week only once every order in it has reached a final state — an open week always flatters you, because returns resolve later than deliveries.</p>
+
+        <p><strong>Round-trip days.</strong> Median days from commitment to a failed order's unit being sellable again. The number that decides whether returning stock counts as supply.</p>
+
+        <p><strong>Recovery rate.</strong> Of refused units received, the share that pass QC as sellable. One field at the bench.</p>
+
+        <p><strong>Float, in units and at cost.</strong> The four buckets, counted. This is the one to show your finance team, because it is the number that explains why a profitable month produced no cash and no stock.</p>
+
+        <p>None of these require a new tool. All four require someone to own them, which is the harder part.</p>
+
+        <h2 id="where">Where COD King fits</h2>
+
+        <p>COD King works on the input side of this problem rather than the inventory side. Confirming orders automatically shortens the window in which units sit committed to unverified orders, which is the first bucket of the float. Applying COD rules by pincode, cart value and customer history — and collecting a partial advance where the risk justifies one — reduces how many units enter the loop in the first place, which is the only intervention that shrinks all four buckets at once.</p>
+
+        <p>It does not hold your stock ledger, grade your returns or place your purchase orders. The float calculation, the per-SKU delivery rates and the disposition rules are yours to build, and they are where the planning value is.</p>
+
+        <h2 id="short">The short version</h2>
+
+        <p>A COD brand owns four buckets of unsellable stock, not one: committed to unconfirmed orders, outbound and unresolved, on the reverse leg, and received but ungraded. Only the first appears in Shopify, whose Unavailable state is the right place to park ungraded returns so they stay on the books without being sold. Measure the round trip from commitment to resellable and compare it to your supplier lead time; that comparison decides whether returning stock is supply or next season's markdown. Size the pipeline as delivered-sales target divided by delivery rate, then subtract only the recovery you can rely on arriving in time — and use per-SKU delivery rates, because the spread across a catalogue is wider than the spread across couriers. Restock on a graded unit reaching a shelf, never on an order status change, and never add ungraded returns to available. Commit at order for slow movers and at confirmation for fast ones, while shortening the confirmation window until the choice stops mattering. Keep grading capacity past the campaign, because the returns wave lands when your capacity is lowest and your cash is already spent. And put a clock on disposition: a unit that has been round the loop twice does not get more valuable sitting on the returns shelf.</p>
+      </div>
+    </div>
+
+    <div className="ck-col-right"><div className="ck-sticky"><div className="ck-toc-label">On this page</div><div className="ck-toc"><a href="#float">The four-bucket float</a><a href="#shopify">What Shopify shows you</a><a href="#cover">Days of cover, round trip</a><a href="#reorder">Reordering against RTO</a><a href="#sku">RTO is a SKU property</a><a href="#oversell">Two ways you oversell</a><a href="#commit">Where to commit stock</a><a href="#peak">Peaks and the reverse wave</a><a href="#dead">The aged tail</a><a href="#measure">Four numbers to keep</a><a href="#where">Where COD King fits</a><a href="#short">The short version</a></div><div className="ck-cta"><input type="email" placeholder="Email address" /><a href="https://codking.tech" className="ck-btn-primary">Start for free</a><a href="https://codking.tech" className="ck-btn-secondary">Contact sales</a></div></div></div>
+  </div>
+
+  <div className="ck-footer">
+    <div className="ck-footer-inner">
+      <div className="ck-footer-brand">
+        <div className="ck-footer-logo">COD King</div>
+        <p className="ck-footer-tagline">Practical guides, strategies, and product insights for Shopify merchants managing Cash on Delivery.</p>
+      </div>
+
+      <div className="ck-footer-cols">
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">Blog</div>
+          <a href="/blog">All articles</a>
+          <a href="/blog/cod-inventory-planning">Inventory Planning for a COD Business</a>
+          <a href="/blog/post-dispatch-communication-cod">The Dispatch-to-Delivery Window</a>
+          <a href="/blog/partial-payment-vs-full-prepaid">Partial Payment or Full Prepaid</a>
+          <a href="/blog/digital-cod-collection">Collecting COD Digitally at the Doorstep</a>
+          <a href="/blog/cod-verification-message-deliverability">Why COD Verification Messages Don't Arrive</a>
+          <a href="/blog/rto-by-acquisition-channel">RTO by Acquisition Channel</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs Cashfree CODFIRM</a>
+          <a href="/blog/cod-remittance-reconciliation">COD Remittance Reconciliation</a>
+          <a href="/blog/shopify-automation-cod-operations">Automating COD Operations</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing for COD Operations</a>
+          <a href="/blog/courier-ndr-reason-codes">Courier NDR Reason Codes</a>
+          <a href="/blog/understanding-cod-verification">Understanding COD Verification</a>
+          <a href="/blog/reduce-rto-for-cod-orders">How to Reduce RTO for COD Orders</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging and COD Refusals</a>
+          <a href="/blog/cod-returns-qc-restocking">COD Returns QC and Restocking</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange or Refund on a COD Order</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat COD Buyers</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing and COD Returns</a>
+          <a href="/blog/cod-fraud-repeat-offenders">COD Fraud and Repeat Refusers</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/address-quality-cod-orders">Address Quality for COD Orders</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">COD Pincode Serviceability</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 and Tier-3 COD Operations</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed for COD Orders</a>
+          <a href="/blog/cod-return-cost-reverse-logistics">What a COD Return Costs</a>
+          <a href="/blog/festive-season-cod-operations">Running COD Through a Festive Peak</a>
+          <a href="/blog/rto-benchmarks-india">RTO Benchmarks for Indian D2C</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid Conversion</a>
+          <a href="/blog/prepaid-incentive-design">Designing a Prepaid Incentive</a>
+          <a href="/blog/partial-cod-payment-advance-amount">How Much COD Advance to Collect</a>
+          <a href="/blog/courier-weight-disputes">Courier Weight Disputes</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Best COD Verification Apps</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Native Checkout vs COD Form</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">How to Reduce COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization for Shopify Stores</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options for Indian E-commerce</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycles and Cash Flow</a>
+          <a href="/blog/cod-order-value-thresholds">COD Order Value Thresholds</a>
+        </div>
+
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">COD King</div>
+          <a href="https://apps.shopify.com/cash-on-delivery-cod-order-confirmation" target="_blank" rel="noreferrer">Shopify App Store</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-footer-bottom">© 2026 COD King</div>
+  </div>
+</div>
