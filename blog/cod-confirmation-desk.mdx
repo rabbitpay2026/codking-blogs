@@ -1,0 +1,284 @@
+---
+title: "Running a COD Confirmation Desk: Who to Call, What to Say, What to Record"
+sidebarTitle: "COD Confirmation Desk"
+description: "Automation confirms the easy orders. The desk exists for the rest. How to triage the queue, script the call so it repairs orders instead of inviting cancellations, and record outcomes in a form you can act on."
+mode: "custom"
+public: true
+isPublic: true
+hideFooterPagination: true
+tag: "COD & RTO"
+---
+
+<div className="ck-shell">
+  <a href="/blog" className="ck-back">← All articles</a>
+
+  <div className="ck-head">
+    <div className="ck-eyebrow">COD & RTO · December 2026</div>
+    <h1 className="ck-title">Running a COD Confirmation Desk: Who to Call, What to Say, What to Record</h1>
+    <div className="ck-readtime">12 minutes read</div>
+  </div>
+
+  <div className="ck-layout">
+    <div className="ck-col-left">
+      <div className="ck-sticky">
+        <div className="ck-author-mount" data-category="COD & RTO" data-slug="cod-confirmation-desk" />
+
+        <div className="ck-navlabel" style={{marginTop:'32px',paddingTop:'24px',borderTop:'1px solid var(--ck-border)'}}>COD & RTO</div>
+
+        <div className="ck-nav">
+          <a href="/blog/cod-confirmation-desk" className="is-current">COD Confirmation Desk</a>
+          <a href="/blog/cod-inventory-planning">Inventory Planning</a>
+          <a href="/blog/post-dispatch-communication-cod">Post-Dispatch Comms</a>
+          <a href="/blog/rto-by-acquisition-channel">RTO by Channel</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing</a>
+          <a href="/blog/courier-ndr-reason-codes">NDR Reason Codes</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat</a>
+          <a href="/blog/address-quality-cod-orders">Address Quality</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Payments & Pricing</div>
+
+        <div className="ck-nav">
+          <a href="/blog/digital-cod-collection">Digital COD Collection</a>
+          <a href="/blog/cod-order-value-thresholds">COD Value Thresholds</a>
+          <a href="/blog/cod-remittance-reconciliation">Remittance Reconciliation</a>
+          <a href="/blog/prepaid-incentive-design">Prepaid Incentive Design</a>
+          <a href="/blog/courier-weight-disputes">Weight Disputes</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid</a>
+          <a href="/blog/partial-cod-payment-advance-amount">COD Advance Amount</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Tooling & Checkout</div>
+
+        <div className="ck-nav">
+          <a href="/blog/verify-all-vs-risk-based-cod-verification">Verify All vs Risk-Based</a>
+          <a href="/blog/partial-payment-vs-full-prepaid">Partial vs Full Prepaid</a>
+          <a href="/blog/cod-verification-message-deliverability">Verification Deliverability</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs CODFIRM</a>
+          <a href="/blog/shopify-automation-cod-operations">COD Automation Rules</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Choosing a COD App</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Checkout vs COD Form</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-col-main">
+      <div className="ck-cover ck-cover--codrto" style={{background:'#F1ECFF','--ck-cover-fg':'#2A1E5C','--ck-cover-accent':'#734DFF',aspectRatio:'2 / 1'}}><div className="ck-cover-art"><svg viewBox="0 0 640 340" style={{width:'100%',height:'auto',display:'block'}} xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A COD order passing through automated confirmation, then into a human desk queue only when automation does not resolve it, and out of the desk into one of five recorded outcomes with a defined next action for each"><g fontFamily="system-ui, sans-serif"><text x="16" y="22" fontSize="12" fontWeight="600" fill="#734DFF" letterSpacing="1.2">THE DESK IS THE SECOND FILTER, NEVER THE FIRST</text><line x1="16" y1="32" x2="624" y2="32" stroke="#DCD2FF" strokeWidth="1" /><rect x="16" y="46" width="120" height="44" rx="7" fill="#FFFFFF" stroke="#734DFF" strokeWidth="2" /><text x="28" y="66" fontSize="11" fontWeight="600" fill="#111111">COD order in</text><text x="28" y="82" fontSize="11" fill="#667085">clock starts</text><path d="M138 68 L154 68" stroke="#734DFF" strokeWidth="1.5" /><path d="M154 68 L148 64.5 L148 71.5 Z" fill="#734DFF" /><rect x="156" y="46" width="136" height="44" rx="7" fill="#FFFFFF" stroke="#DCD2FF" strokeWidth="1.5" /><text x="168" y="66" fontSize="11" fontWeight="600" fill="#111111">Automated confirm</text><text x="168" y="82" fontSize="11" fill="#667085">message, one reply</text><path d="M294 58 L316 58" stroke="#7CD548" strokeWidth="2" /><path d="M316 58 L309 54 L309 62 Z" fill="#7CD548" /><rect x="320" y="42" width="140" height="30" rx="6" fill="#FFFFFF" stroke="#7CD548" strokeWidth="2" /><text x="332" y="61" fontSize="11" fontWeight="600" fill="#2E4A18">Resolved — dispatch</text><path d="M294 80 L316 80" stroke="#3613B6" strokeWidth="2" /><path d="M316 80 L309 76 L309 84 Z" fill="#3613B6" /><rect x="320" y="78" width="140" height="30" rx="6" fill="#3613B6" /><text x="332" y="97" fontSize="11" fontWeight="600" fill="#FFFFFF">Unresolved or risky</text><path d="M390 110 L390 128 L120 128 L120 148" stroke="#3613B6" strokeWidth="1.5" strokeDasharray="4 3" fill="none" /><path d="M120 148 L116 141 L124 141 Z" fill="#3613B6" /><text x="196" y="124" fontSize="11" fill="#3613B6">only these reach a human — priced by value and risk, not by arrival order</text><rect x="58" y="152" width="124" height="44" rx="7" fill="#F1ECFF" stroke="#734DFF" strokeWidth="2" /><text x="70" y="172" fontSize="11" fontWeight="600" fill="#3613B6">Desk queue</text><text x="70" y="188" fontSize="11" fill="#667085">ranked, not FIFO</text><path d="M184 174 L200 174" stroke="#734DFF" strokeWidth="1.5" /><path d="M200 174 L194 170.5 L194 177.5 Z" fill="#734DFF" /><rect x="202" y="152" width="124" height="44" rx="7" fill="#FFFFFF" stroke="#DCD2FF" strokeWidth="1.5" /><text x="214" y="172" fontSize="11" fontWeight="600" fill="#111111">The call</text><text x="214" y="188" fontSize="11" fill="#667085">repair, not permission</text><path d="M328 174 L344 174" stroke="#734DFF" strokeWidth="1.5" /><path d="M344 174 L338 170.5 L338 177.5 Z" fill="#734DFF" /><rect x="346" y="152" width="124" height="44" rx="7" fill="#FFFFFF" stroke="#DCD2FF" strokeWidth="1.5" /><text x="358" y="172" fontSize="11" fontWeight="600" fill="#111111">One outcome code</text><text x="358" y="188" fontSize="11" fill="#667085">never free text</text><path d="M472 174 L488 174" stroke="#734DFF" strokeWidth="1.5" /><path d="M488 174 L482 170.5 L482 177.5 Z" fill="#734DFF" /><rect x="490" y="152" width="134" height="44" rx="7" fill="#FFFFFF" stroke="#7CD548" strokeWidth="2" /><text x="502" y="172" fontSize="11" fontWeight="600" fill="#111111">Next action fires</text><text x="502" y="188" fontSize="11" fill="#667085">tag, hold or release</text><line x1="16" y1="214" x2="624" y2="214" stroke="#DCD2FF" strokeWidth="1" /><text x="16" y="236" fontSize="11" fontWeight="600" fill="#667085" letterSpacing="0.8">FIVE OUTCOMES — EACH ONE OWES THE WAREHOUSE AN ANSWER TODAY</text><rect x="16" y="248" width="116" height="58" rx="7" fill="#FFFFFF" stroke="#7CD548" strokeWidth="2" /><text x="27" y="270" fontSize="11" fontWeight="600" fill="#2E4A18">CONFIRMED</text><text x="27" y="288" fontSize="11" fill="#111111">release to pack</text><rect x="140" y="248" width="116" height="58" rx="7" fill="#FFFFFF" stroke="#734DFF" strokeWidth="1.5" /><text x="151" y="270" fontSize="11" fontWeight="600" fill="#3613B6">REPAIRED</text><text x="151" y="288" fontSize="11" fill="#111111">address or item</text><text x="151" y="302" fontSize="11" fill="#667085">edited, then released</text><rect x="264" y="248" width="116" height="58" rx="7" fill="#FFFFFF" stroke="#734DFF" strokeWidth="1.5" /><text x="275" y="270" fontSize="11" fontWeight="600" fill="#3613B6">ADVANCE SENT</text><text x="275" y="288" fontSize="11" fill="#111111">hold with a</text><text x="275" y="302" fontSize="11" fill="#667085">stated expiry</text><rect x="388" y="248" width="116" height="58" rx="7" fill="#FFFFFF" stroke="#C6CBD4" strokeWidth="1.5" /><text x="399" y="270" fontSize="11" fontWeight="600" fill="#667085">NO CONTACT</text><text x="399" y="288" fontSize="11" fill="#111111">attempt counter,</text><text x="399" y="302" fontSize="11" fill="#667085">not a verdict</text><rect x="512" y="248" width="112" height="58" rx="7" fill="#3613B6" /><text x="523" y="270" fontSize="11" fontWeight="600" fill="#FFFFFF">CANCELLED</text><text x="523" y="288" fontSize="11" fill="#FFFFFF">with a reason</text><text x="523" y="302" fontSize="11" fill="#D9CEFF">from a fixed list</text><text x="16" y="330" fontSize="11" fill="#667085">An order with no outcome code by end of day is the desk's real failure — it is neither confirmed nor cancelled, and it ages.</text></g></svg></div></div>
+      <div className="ck-summary"><div className="ck-summary-label">Summary</div><p>Most COD brands end up with a confirmation desk by accident and run it as a call list. This treats it as a queue with a cost: what the desk is for once automation has taken the easy orders, how to rank the queue by value at risk rather than arrival time, a call structure that repairs orders instead of asking permission, a five-code outcome taxonomy and why free text destroys the data, the permissions an agent must have to be useful, how to size the desk against your dispatch cut-off, the three failure patterns audits always find, and the four numbers that tell you whether the desk earns its salary bill.</p></div>
+
+      <div className="ck-body">
+        <p className="ck-lede">Nobody plans a confirmation desk. It starts as one person checking the risky orders during a festive week, becomes two people in a corner of the office, and within a year a measurable share of your dispatch depends on whether they got through on the phone. It is usually the least documented part of a COD operation and one of the few that touches every order before it ships.</p>
+
+        <p>The desk is not a call centre and should not be run like one. A call centre is measured on calls handled. A confirmation desk should be measured on orders released to the warehouse before the cut-off, with the amount collectable at the door matching what the customer agreed to.</p>
+
+        <h2 id="purpose">What the desk is actually for</h2>
+
+        <p>If automation already sends a confirmation message and most customers reply to it, the desk is handling the residue — and the residue is not a random sample. It is three distinct populations that happen to share a queue.</p>
+
+        <p><strong>Orders where the message did not land.</strong> A wrong digit, a number that does not take WhatsApp, a filtered SMS, a buyer who never opens notifications. There is nothing wrong with the order and nothing wrong with the intent. The channel failed, and a call is the fallback channel. The causes are worth fixing upstream rather than absorbing forever; that is the subject of <a href="/blog/cod-verification-message-deliverability">why verification messages don't arrive</a>.</p>
+
+        <p><strong>Orders where something in the order itself is wrong.</strong> An address missing a landmark or a house number, a pincode that does not match the city, a quantity that looks like a double submission, a phone number with nine digits. These need a human because they need a decision and an edit, not a yes or no.</p>
+
+        <p><strong>Orders that scored as risky.</strong> High value, a lane you know is weak, a buyer with a history of refusals. Here the call is doing underwriting: deciding whether this parcel ships as plain COD, ships with an advance, or does not ship at all.</p>
+
+        <p>Those three want different conversations, and the single biggest improvement available to most desks is simply to stop treating them as one list. An agent calling a deliverability failure should be brisk and reassuring. An agent calling a suspected duplicate should be curious. An agent calling a high-value order on a bad lane should be prepared to negotiate an advance. One script for all three guarantees the wrong tone twice.</p>
+
+        <h2 id="queue">Rank the queue by value at risk, not by arrival time</h2>
+
+        <p>Almost every desk works the queue oldest first, because that is what a list looks like by default. Oldest first is the wrong order for two reasons: it spends your first and freshest hour on whatever happened to come in overnight, and it guarantees that when the queue exceeds capacity, the orders that go uncalled are chosen by accident.</p>
+
+        <p>The queue should be ranked by what you lose if the order is not resolved today. That is a product of three things you already have: the order value, the probability the order fails if it ships unconfirmed, and how close the order is to the dispatch cut-off. The third is the one people forget — an order that will miss today's pickup either way can wait an hour; an order that still has a chance of going out cannot.</p>
+
+        <p>A workable ranking without any new infrastructure: group the queue into three tiers, and work them in order. Tier one is high value on a weak lane, plus anything flagged as a duplicate or an address failure. Tier two is everything else above your COD gate. Tier three is low-value orders where a call costs more than the exposure, which should be resolved by a second automated attempt rather than by a person. If your desk is never reaching tier three, that is not a failure; it is the tiering working.</p>
+
+        <p>The scoring inputs are the same ones discussed in <a href="/blog/cod-risk-scoring">COD risk scoring</a>, and the question of which orders deserve any verification at all is treated separately in <a href="/blog/verify-all-vs-risk-based-cod-verification">verify every order or only the risky ones</a>. The desk inherits whatever that policy decides; it should not be re-deciding it on the phone.</p>
+
+        <h2 id="script">The call: repair the order, do not ask for permission</h2>
+
+        <p>Here is the mistake that costs the most money, and it is almost always in the first sentence. An agent opens with a version of "are you still interested in this order?" and has just reopened a decision the customer had already made. Confirmation calls that ask for permission get a cancellation rate that has nothing to do with intent and everything to do with the question.</p>
+
+        <p>Open by stating the order as a fact and asking only for what you actually need. A structure that works, in five beats:</p>
+
+        <p><strong>Identify and anchor.</strong> Brand name, the order number, and what was ordered. "This is <em>brand</em> calling about your order for <em>item</em>, placed yesterday." The customer now knows this is not a sales call and that the order exists. Do not ask whether they placed it.</p>
+
+        <p><strong>State the delivery, not the question.</strong> "It's going out today to <em>area</em> and should reach you in two or three days." This is the single highest-value sentence in the call, because it sets the expectation that prevents a refusal a week later, which is the whole argument of <a href="/blog/post-dispatch-communication-cod">the dispatch-to-delivery window</a>.</p>
+
+        <p><strong>Verify the address by reading it back, not by asking for it.</strong> Read what you have and let them correct it. "I have flat 302, Sunrise Apartments, near the water tank — is that right?" Asking an open "what's your address?" invites a shorter answer than the one on file and loses detail you already had.</p>
+
+        <p><strong>State the amount payable and when.</strong> Give the exact figure the rider will ask for, in rupees, and say it will be collected at delivery. If an advance has been taken, say the balance explicitly. Customers refusing parcels because the amount surprised them is one of the easiest categories of loss to eliminate and one of the most commonly skipped lines in a script.</p>
+
+        <p><strong>Close with the availability question, not the interest question.</strong> "Will someone be at that address during the day?" This is the only question in the call worth asking open, because the answer changes what you do: an alternate address, an alternate number, or a note for the rider. It also surfaces genuine reconsideration without having invited it.</p>
+
+        <p>Two script notes that matter more than the wording. Keep it in the language the customer is likely to use and let agents switch freely — a scripted sentence delivered in the wrong language reads as a cold call. And cap the call: ninety seconds is enough for all five beats, and a desk that averages four minutes is having conversations that belong in support, not in confirmation.</p>
+
+        <h2 id="codes">Five outcome codes, and no free text</h2>
+
+        <p>The quickest way to find out whether a desk is managed is to look at how its outcomes are recorded. If the answer is a notes column with phrases like "customer said will take" and "call again tmrw", the desk is generating no data at all, and every question you will later want to ask of it — which lanes fail at confirmation, whether the duplicate rule works, whether agent training landed — is unanswerable.</p>
+
+        <p>Five codes cover the entire space. Every call ends in exactly one.</p>
+
+        <p><strong>Confirmed.</strong> Spoke to the buyer, order stands as placed. Releases to packing immediately.</p>
+
+        <p><strong>Repaired.</strong> Spoke to the buyer and something changed: address edited, quantity corrected, phone number updated. Releases to packing <em>after</em> the edit is saved, and the edit is the point — this code is how you learn that a tenth of your orders arrive with unusable addresses, which is a checkout problem, not a desk problem. The upstream fix is in <a href="/blog/address-quality-cod-orders">address quality for COD orders</a>.</p>
+
+        <p><strong>Advance requested.</strong> Buyer agreed to pay a part upfront. The order holds, a link goes out, and the hold carries a stated expiry — not an open-ended wait. What to ask for is a separate calculation, covered in <a href="/blog/partial-cod-payment-advance-amount">how much COD advance to collect</a>.</p>
+
+        <p><strong>No contact.</strong> Attempted, did not reach. This is a counter, not a verdict, and the distinction is the single most useful rule in the taxonomy: an order with two no-contacts is in a completely different state from an order with one, and if the code does not carry the attempt number the desk cannot tell them apart.</p>
+
+        <p><strong>Cancelled.</strong> With a reason drawn from a fixed short list: changed mind, ordered by mistake, duplicate, price objection, wants prepaid instead, cannot be delivered to that area. Six reasons, chosen from a dropdown. The reason distribution is the most commercially useful thing your desk produces and it is worthless the moment it becomes free text.</p>
+
+        <p>One operational rule holds the whole thing together: every order in the queue must carry a code by end of day. Not a final state — an order can legitimately sit on "no contact, attempt 2" — but a code. An order with no code is invisible to both the desk and the warehouse, and those are the orders that age quietly into the pile nobody owns.</p>
+
+        <h2 id="permissions">What an agent has to be allowed to do</h2>
+
+        <p>A desk whose agents can only record what the customer said is a transcription service. The repair codes above are only reachable if the agent can act during the call, which means four permissions, each with a boundary.</p>
+
+        <p><strong>Edit the shipping address and phone number.</strong> Non-negotiable. The most valuable thing a confirmation call produces is a corrected address, and an agent who has to raise a ticket to change one will stop bothering by the second week.</p>
+
+        <p><strong>Reduce quantity or remove a line.</strong> Within a value limit. Customers routinely order two of something by accident, and a desk that cannot fix it ships a parcel that will be partly refused at the door.</p>
+
+        <p><strong>Send an advance payment link.</strong> With the amount determined by rule rather than by the agent, so the same order gets the same ask regardless of who calls.</p>
+
+        <p><strong>Cancel.</strong> With a reason code, and with a value ceiling above which a supervisor signs off. A desk that cannot cancel will mark unwanted orders as confirmed to clear the queue, which is strictly worse than cancelling them.</p>
+
+        <p>What agents should <em>not</em> be able to do: change price, apply a discount, or promise a delivery date more specific than the courier's standard window for that lane. Discount authority turns every confirmation call into a negotiation, and a specific date promised on the phone becomes a refusal when it slips.</p>
+
+        <h2 id="timing">Call timing is a dispatch problem, not a courtesy problem</h2>
+
+        <p>Two clocks constrain the desk and they are rarely drawn together.</p>
+
+        <p>The first is the dispatch cut-off. Every courier pickup has a time by which a parcel must be packed and manifested. Work backwards from it: packing takes its own window, so the desk's effective deadline is earlier than the warehouse's, and every order resolved after it ships a day later. Dispatch delay is itself a cause of refusal, for the reasons set out in <a href="/blog/dispatch-speed-cod-orders">dispatch speed for COD orders</a>, so a desk that resolves orders accurately but late is converting one failure mode into another.</p>
+
+        <p>The second is the customer's day. People do not answer unknown numbers during working hours at the same rate they do in the evening, and a desk whose shift ends at six is systematically failing to reach exactly the salaried buyers who are most likely to pay for a parcel. If your no-contact rate is high and flat, the first thing to test is not the script but the hour.</p>
+
+        <p>Those two clocks pull in opposite directions — the best hours to reach people are after the best hours to dispatch. The resolution is sequencing, not compromise: use the morning on the orders that can still make today's pickup, and the evening on the ones that cannot, where the extra hours cost nothing. A second attempt on the same day is worth more than a first attempt the next day, and should be spaced by hours rather than minutes; three calls in ten minutes reads as harassment and gets the number blocked.</p>
+
+        <p>Two more rules worth fixing in writing. Always leave the channel open — follow a failed call with a message the customer can reply to at their convenience, because a reply to a message is cheaper than a successful call. And stop after three attempts across two days; past that, the attempt is not finding anyone and the order should move to whatever your unconfirmed-order policy is rather than staying in the queue forever.</p>
+
+        <h2 id="capacity">Sizing the desk</h2>
+
+        <p>The arithmetic is simple and almost never done, with the result that desks are sized by how many people are available rather than by how many orders need resolving.</p>
+
+        <p>Start from your own numbers: orders per day, the share that automation does not resolve, the number of attempts each unresolved order will take on average, how many attempts an agent completes per hour once wrap-up and edits are counted, and the number of productive hours in the working window before the dispatch cut-off. Attempts needed per day divided by attempts per agent-hour gives agent-hours needed; divide that by the productive window and you have heads.</p>
+
+        <p>Run that calculation with your own figures rather than borrowed ones, and run it twice — once for an ordinary Tuesday and once for your campaign peak. The second number is usually several times the first, which is the real argument for having a trained overflow pool rather than hiring to the peak, and the staffing mechanics of that are in <a href="/blog/seasonal-staffing-cod-operations">seasonal staffing for COD operations</a>.</p>
+
+        <p>Three things change the answer more than headcount does. Raising the share automation resolves shrinks the input to the whole calculation. Cutting attempts per order — by fixing phone number capture at checkout — shrinks it again. And reducing wrap-up time per call, usually by letting the agent edit the order in the same window they are looking at it in, raises attempts per hour without anyone working faster.</p>
+
+        <h2 id="quality">The three patterns an audit always finds</h2>
+
+        <p>Listen to twenty recorded calls a week, chosen at random rather than by outcome. Three patterns show up in nearly every desk that has not been audited.</p>
+
+        <p><strong>Agents asking for permission.</strong> Even with a script on the wall, agents drift back to "should I confirm your order?" because it feels polite. It reads to the customer as an invitation to reconsider. This single habit is usually the largest controllable difference between two agents' cancellation rates.</p>
+
+        <p><strong>The amount going unsaid.</strong> Agents skip the payable figure because it feels like the awkward part of the call. It is the part that prevents a refusal at the door, and it is the easiest line to check compliance on.</p>
+
+        <p><strong>Codes used as queue management.</strong> "Confirmed" applied to orders where nobody was reached, or "no contact" applied to a conversation the agent did not want to have. Both show up as a divergence between the desk's confirmed rate and the delivered rate of the orders it confirmed — which is exactly why that comparison is the metric worth watching.</p>
+
+        <h2 id="measure">Four numbers that say whether the desk pays for itself</h2>
+
+        <p><strong>Contact rate.</strong> Orders reached as a share of orders attempted. A property of your data and your calling hours, not of your agents' persuasiveness.</p>
+
+        <p><strong>Confirm rate on contacted orders.</strong> Of the buyers actually reached, the share whose order proceeds. This is the number the script moves, and it is the one to compare across agents.</p>
+
+        <p><strong>Delivered rate of desk-confirmed orders versus automation-confirmed orders.</strong> The honest test of whether the calls add anything. Desk-confirmed orders start from a riskier pool, so they will usually deliver slightly worse — what you are looking for is the gap narrowing over time, and for it not to be wide enough to suggest confirmations are being recorded without conversations.</p>
+
+        <p><strong>Cost per order released, against contribution saved.</strong> Fully loaded desk cost divided by orders the desk released, set against the return cost avoided on the orders it caught. Compute both from the same month. If the desk is calling tier-three orders, this ratio is where that shows up.</p>
+
+        <p>Read all four by cohort rather than as running totals, for the same reason RTO has to be read by cohort: confirmations resolve in hours and deliveries resolve in weeks, so a live month always flatters the desk.</p>
+
+        <h2 id="shrink">The goal is a smaller desk, not a better one</h2>
+
+        <p>Every improvement above makes the desk more effective. The strategic move is to need less of it. Each order that reaches a human is an order your checkout, your messaging or your rules failed to resolve, and the cheapest confirmation is the one that never becomes a call.</p>
+
+        <p>In practice that means three upstream programmes, in rough order of return. Fix phone number capture and address structure at checkout so fewer orders arrive broken. Raise automated reply rates by fixing the channel, the template and the timing rather than adding attempts. And push more of the decision into rules — value bands, lane history, buyer history — so that fewer orders need a judgement call at all. The desk then handles what is genuinely ambiguous, which is what humans are for.</p>
+
+        <h2 id="where">Where COD King fits</h2>
+
+        <p>COD King covers the automated half of this: the confirmation message, the reply handling, the rules that decide which orders get confirmed, blocked or asked for an advance, and the tagging that tells the warehouse which orders are cleared to pack. That is the layer that decides how large the human queue is in the first place.</p>
+
+        <p>It does not run your desk. The tiering, the script, the outcome taxonomy, the agent permissions and the weekly call audit are yours, and they are where the remaining orders are won or lost.</p>
+
+        <h2 id="short">The short version</h2>
+
+        <p>The desk exists for three different populations — undelivered messages, broken orders, and risky orders — and each deserves a different conversation. Rank the queue by value at risk and distance from the dispatch cut-off, never by arrival time. Open the call by stating the order rather than asking whether the customer still wants it, read the address back instead of asking for it, say the exact amount payable, and close on availability. Record exactly one of five outcome codes per call, with cancellation reasons from a fixed list and no free text, and require a code on every queued order by end of day. Give agents the authority to edit addresses, reduce quantities, send advance links and cancel within limits, and withhold discount authority entirely. Size the desk from attempts and agent-hours rather than from who is available, sequence morning calls for today's pickup and evening calls for tomorrow's, and stop after three attempts. Audit twenty calls a week for the permission question, the unsaid amount and codes used to clear the queue. Then spend the real effort upstream, because the measure of a well-run confirmation desk is that it keeps getting smaller.</p>
+      </div>
+    </div>
+
+    <div className="ck-col-right"><div className="ck-sticky"><div className="ck-toc-label">On this page</div><div className="ck-toc"><a href="#purpose">What the desk is for</a><a href="#queue">Ranking the queue</a><a href="#script">The call structure</a><a href="#codes">Five outcome codes</a><a href="#permissions">Agent permissions</a><a href="#timing">Call timing</a><a href="#capacity">Sizing the desk</a><a href="#quality">What audits find</a><a href="#measure">Four numbers</a><a href="#shrink">Aim for a smaller desk</a><a href="#where">Where COD King fits</a><a href="#short">The short version</a></div><div className="ck-cta"><input type="email" placeholder="Email address" /><a href="https://codking.tech" className="ck-btn-primary">Start for free</a><a href="https://codking.tech" className="ck-btn-secondary">Contact sales</a></div></div></div>
+  </div>
+
+  <div className="ck-footer">
+    <div className="ck-footer-inner">
+      <div className="ck-footer-brand">
+        <div className="ck-footer-logo">COD King</div>
+        <p className="ck-footer-tagline">Practical guides, strategies, and product insights for Shopify merchants managing Cash on Delivery.</p>
+      </div>
+
+      <div className="ck-footer-cols">
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">Blog</div>
+          <a href="/blog">All articles</a>
+          <a href="/blog/cod-confirmation-desk">Running a COD Confirmation Desk</a>
+          <a href="/blog/verify-all-vs-risk-based-cod-verification">Verify Every COD Order, or Only the Risky Ones?</a>
+          <a href="/blog/cod-inventory-planning">Inventory Planning for a COD Business</a>
+          <a href="/blog/post-dispatch-communication-cod">The Dispatch-to-Delivery Window</a>
+          <a href="/blog/partial-payment-vs-full-prepaid">Partial Payment or Full Prepaid</a>
+          <a href="/blog/digital-cod-collection">Collecting COD Digitally at the Doorstep</a>
+          <a href="/blog/cod-verification-message-deliverability">Why COD Verification Messages Don't Arrive</a>
+          <a href="/blog/rto-by-acquisition-channel">RTO by Acquisition Channel</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs Cashfree CODFIRM</a>
+          <a href="/blog/cod-remittance-reconciliation">COD Remittance Reconciliation</a>
+          <a href="/blog/shopify-automation-cod-operations">Automating COD Operations</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing for COD Operations</a>
+          <a href="/blog/courier-ndr-reason-codes">Courier NDR Reason Codes</a>
+          <a href="/blog/understanding-cod-verification">Understanding COD Verification</a>
+          <a href="/blog/reduce-rto-for-cod-orders">How to Reduce RTO for COD Orders</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging and COD Refusals</a>
+          <a href="/blog/cod-returns-qc-restocking">COD Returns QC and Restocking</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange or Refund on a COD Order</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat COD Buyers</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing and COD Returns</a>
+          <a href="/blog/cod-fraud-repeat-offenders">COD Fraud and Repeat Refusers</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/address-quality-cod-orders">Address Quality for COD Orders</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">COD Pincode Serviceability</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 and Tier-3 COD Operations</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed for COD Orders</a>
+          <a href="/blog/cod-return-cost-reverse-logistics">What a COD Return Costs</a>
+          <a href="/blog/festive-season-cod-operations">Running COD Through a Festive Peak</a>
+          <a href="/blog/rto-benchmarks-india">RTO Benchmarks for Indian D2C</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid Conversion</a>
+          <a href="/blog/prepaid-incentive-design">Designing a Prepaid Incentive</a>
+          <a href="/blog/partial-cod-payment-advance-amount">How Much COD Advance to Collect</a>
+          <a href="/blog/courier-weight-disputes">Courier Weight Disputes</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Best COD Verification Apps</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Native Checkout vs COD Form</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">How to Reduce COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization for Shopify Stores</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options for Indian E-commerce</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycles and Cash Flow</a>
+          <a href="/blog/cod-order-value-thresholds">COD Order Value Thresholds</a>
+        </div>
+
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">COD King</div>
+          <a href="https://apps.shopify.com/cash-on-delivery-cod-order-confirmation" target="_blank" rel="noreferrer">Shopify App Store</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-footer-bottom">© 2026 COD King</div>
+  </div>
+</div>
