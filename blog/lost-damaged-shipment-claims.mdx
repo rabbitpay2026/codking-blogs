@@ -1,0 +1,261 @@
+---
+title: "Lost and Damaged COD Shipments: Running a Claims Process That Recovers Money"
+sidebarTitle: "Lost & Damaged Claims"
+description: "Courier claim windows are measured in hours, not weeks, and most of them close before a COD seller even notices the parcel is gone. How to detect a claimable event early, assemble the evidence pack in advance, and decide which shipments are worth insuring."
+mode: "custom"
+public: true
+isPublic: true
+hideFooterPagination: true
+tag: "Payments"
+---
+
+<div className="ck-shell">
+  <a href="/blog" className="ck-back">← All articles</a>
+
+  <div className="ck-head">
+    <div className="ck-eyebrow">Payments · December 2026</div>
+    <h1 className="ck-title">Lost and Damaged COD Shipments: Running a Claims Process That Recovers Money</h1>
+    <div className="ck-readtime">11 minutes read</div>
+  </div>
+
+  <div className="ck-layout">
+    <div className="ck-col-left">
+      <div className="ck-sticky">
+        <div className="ck-author-mount" data-category="Payments" data-slug="lost-damaged-shipment-claims" />
+
+        <div className="ck-navlabel" style={{marginTop:'32px',paddingTop:'24px',borderTop:'1px solid var(--ck-border)'}}>COD & RTO</div>
+
+        <div className="ck-nav">
+          <a href="/blog/oda-pincodes-cod-orders">ODA Pincodes</a>
+          <a href="/blog/cod-confirmation-desk">COD Confirmation Desk</a>
+          <a href="/blog/cod-inventory-planning">Inventory Planning</a>
+          <a href="/blog/post-dispatch-communication-cod">Post-Dispatch Comms</a>
+          <a href="/blog/rto-by-acquisition-channel">RTO by Channel</a>
+          <a href="/blog/courier-ndr-reason-codes">NDR Reason Codes</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging & Damage</a>
+          <a href="/blog/cod-returns-qc-restocking">Returns QC & Restocking</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">Pincode Serviceability</a>
+          <a href="/blog/cod-return-cost-reverse-logistics">Cost of a COD Return</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Payments & Pricing</div>
+
+        <div className="ck-nav">
+          <a href="/blog/lost-damaged-shipment-claims" className="is-current">Lost & Damaged Claims</a>
+          <a href="/blog/digital-cod-collection">Digital COD Collection</a>
+          <a href="/blog/cod-order-value-thresholds">COD Value Thresholds</a>
+          <a href="/blog/cod-remittance-reconciliation">Remittance Reconciliation</a>
+          <a href="/blog/prepaid-incentive-design">Prepaid Incentive Design</a>
+          <a href="/blog/courier-weight-disputes">Weight Disputes</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid</a>
+          <a href="/blog/partial-cod-payment-advance-amount">COD Advance Amount</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycle</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Tooling & Checkout</div>
+
+        <div className="ck-nav">
+          <a href="/blog/verify-all-vs-risk-based-cod-verification">Verify All vs Risk-Based</a>
+          <a href="/blog/partial-payment-vs-full-prepaid">Partial vs Full Prepaid</a>
+          <a href="/blog/cod-verification-message-deliverability">Verification Deliverability</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs CODFIRM</a>
+          <a href="/blog/shopify-automation-cod-operations">COD Automation Rules</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Choosing a COD App</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Checkout vs COD Form</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-col-main">
+      <div className="ck-cover ck-cover--payments" style={{background:'#EDE9FF','--ck-cover-fg':'#241C57','--ck-cover-accent':'#5B3FD6',aspectRatio:'2 / 1'}}><div className="ck-cover-art"><svg viewBox="0 0 640 300" style={{width:'100%'}} xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Claim lifecycle showing the gap between the loss event and the seller noticing"><defs><marker id="ckClaimArrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#5B3FD6" /></marker></defs><text x="16" y="22" fontSize="11" fontWeight="700" fill="#241C57" letterSpacing="1.3">THE CLOCK STARTS AT THE EVENT, NOT AT THE DISCOVERY</text><rect x="16" y="36" width="126" height="48" rx="7" fill="#5B3FD6" /><text x="30" y="56" fontSize="12" fontWeight="700" fill="#FFFFFF">Loss or damage</text><text x="30" y="73" fontSize="11" fill="#E4DCFF">Day 0</text><line x1="146" y1="60" x2="176" y2="60" stroke="#5B3FD6" strokeWidth="1.5" markerEnd="url(#ckClaimArrow)" /><rect x="184" y="36" width="126" height="48" rx="7" fill="#FFFFFF" stroke="#D9CEFF" strokeWidth="1.5" /><text x="198" y="56" fontSize="12" fontWeight="700" fill="#241C57">Scans go quiet</text><text x="198" y="73" fontSize="11" fill="#667085">No status change</text><line x1="314" y1="60" x2="344" y2="60" stroke="#5B3FD6" strokeWidth="1.5" markerEnd="url(#ckClaimArrow)" /><rect x="352" y="36" width="126" height="48" rx="7" fill="#FFFFFF" stroke="#D9CEFF" strokeWidth="1.5" /><text x="366" y="56" fontSize="12" fontWeight="700" fill="#241C57">You notice</text><text x="366" y="73" fontSize="11" fill="#667085">Often far too late</text><line x1="482" y1="60" x2="512" y2="60" stroke="#5B3FD6" strokeWidth="1.5" markerEnd="url(#ckClaimArrow)" /><rect x="498" y="36" width="126" height="48" rx="7" fill="#FFFFFF" stroke="#667085" strokeWidth="1.5" strokeDasharray="4 3" /><text x="512" y="56" fontSize="12" fontWeight="700" fill="#241C57">Window shut</text><text x="512" y="73" fontSize="11" fill="#667085">Claim refused</text><line x1="16" y1="104" x2="624" y2="104" stroke="#D9CEFF" strokeWidth="1" /><text x="16" y="128" fontSize="11" fontWeight="700" fill="#241C57" letterSpacing="1.1">WHAT A WORKING PROCESS REPLACES IT WITH</text><rect x="16" y="140" width="182" height="54" rx="7" fill="#FFFFFF" stroke="#7CD548" strokeWidth="2" /><text x="30" y="161" fontSize="12" fontWeight="700" fill="#2E4A18">1 · Detect by exception</text><text x="30" y="179" fontSize="11" fill="#667085">Stale-scan report, daily</text><line x1="202" y1="167" x2="226" y2="167" stroke="#5B3FD6" strokeWidth="1.5" markerEnd="url(#ckClaimArrow)" /><rect x="234" y="140" width="182" height="54" rx="7" fill="#FFFFFF" stroke="#D9CEFF" strokeWidth="1.5" /><text x="248" y="161" fontSize="12" fontWeight="700" fill="#241C57">2 · Evidence pack</text><text x="248" y="179" fontSize="11" fill="#667085">Assembled before filing</text><line x1="420" y1="167" x2="444" y2="167" stroke="#5B3FD6" strokeWidth="1.5" markerEnd="url(#ckClaimArrow)" /><rect x="452" y="140" width="172" height="54" rx="7" fill="#FFFFFF" stroke="#D9CEFF" strokeWidth="1.5" /><text x="466" y="161" fontSize="12" fontWeight="700" fill="#241C57">3 · File and track</text><text x="466" y="179" fontSize="11" fill="#667085">One register, one owner</text><rect x="16" y="208" width="608" height="36" rx="7" fill="#FFFFFF" stroke="#5B3FD6" strokeWidth="1.5" /><text x="30" y="231" fontSize="11" fontWeight="600" fill="#241C57">COD parcels appear in two registers at once — unremitted cash and unresolved shipment. Reconcile them together or each hides the other.</text><text x="16" y="270" fontSize="11" fontWeight="700" fill="#241C57" letterSpacing="1.1">THE THREE SHAPES</text><rect x="16" y="278" width="196" height="14" rx="3" fill="#5B3FD6" /><text x="222" y="289" fontSize="11" fill="#667085">Lost outbound · Damaged and refused · Lost on the return leg</text></svg></div></div>
+
+      <div className="ck-summary"><div className="ck-summary-label">Summary</div><p>A COD parcel that disappears costs you the stock, the freight and the sale at once, and the only route to getting any of it back is a claim filed inside a window that is usually measured in days or hours from the event — not from the day you noticed. This is how to detect the event early from your own scan data, what belongs in the evidence pack, how liability and insurance differ, and how to decide which shipments to cover.</p></div>
+
+      <div className="ck-body">
+        <p className="ck-lede">Every operator has an RTO process. Very few have a claims process. The parcels that never come back and never get delivered sit in a quiet queue that nobody owns, accumulating until someone does a stock count and discovers a hole. By then the claim windows have closed and the money is gone — not because the courier refused, but because nobody asked in time.</p>
+
+        <p>This is a smaller line item than RTO, but it is the one where recovery is highest and effort is lowest. The claim either gets filed correctly inside the window or it does not. There is no partial credit, no negotiation, no second attempt. Which makes it exactly the kind of problem a process solves and diligence does not.</p>
+
+        <h2 id="liability-vs-insurance">Liability and insurance are two different things</h2>
+
+        <p>The first thing to get straight, because almost every frustrated claim conversation starts here. A courier's baseline liability under its conditions of carriage is not the value of your goods, and it is not meant to be. It is a contractual limit, usually small, sometimes expressed as a multiple of freight. Insurance — whether bought from the aggregator, bundled into a shipping plan, or arranged separately — is what covers the declared value of what was inside the box.</p>
+
+        <p>Compare two published positions to see the gap. DTDC's conditions of carriage refer loss and damage claims to its own risk coverage or general liability clause rather than stating a value on that page, and are explicit about delay: liability for a delayed shipment "shall be to the extent of basic freight charges only." Shiprocket, on the other hand, describes its Secure product as compensating the seller for "the declared worth of the contents of your shipment" where a secured shipment is lost or destroyed in transit, forward or RTO.</p>
+
+        <p>The practical reading: if you have not opted into a cover product and declared a value, assume that a lost ₹3,000 parcel gets you something closer to the freight than to ₹3,000. Operators who believe otherwise usually discover it on their first large claim.</p>
+
+        <p>Two consequences follow. First, go and read your own agreement — the actual signed one, not the marketing page — and write down the liability limit, the cover options and the windows. Second, treat the cover decision as a pricing question rather than a yes-or-no, which is the section further down.</p>
+
+        <h2 id="three-shapes">The three shapes, and why COD makes each worse</h2>
+
+        <p>Claims are not one event. They are three, with different detection signals and different evidence.</p>
+
+        <p><strong>Lost on the forward leg.</strong> The parcel is picked up, scans for a while, then stops. No delivery, no RTO, no NDR. It is in a hub somewhere, or it is not. On a prepaid order you have lost the stock and the freight and you owe the customer a refund or a replacement. On a COD order you have lost the stock and the freight and the sale — there was never any money, so there is nothing to refund and nothing to recover except through the claim. The COD version is strictly worse and it is the only one where the claim is the entire remedy.</p>
+
+        <p><strong>Damaged, and refused at the door.</strong> The parcel arrives visibly crushed, the customer declines it, and it comes back as an RTO with a refusal reason. This one is deceptive because it looks like an ordinary return. It lands in your RTO pile, gets opened at QC, and the damage is recorded as unsellable stock rather than as a claimable transit event. The money leaks at the point where your returns process and your claims process fail to talk to each other.</p>
+
+        <p><strong>Lost on the return leg.</strong> The most-missed of the three. An RTO is initiated, the status says in transit to origin, and the parcel never arrives at your warehouse. Nobody is waiting for it — the customer is gone, the order is written off, and the only person who would notice is whoever reconciles RTO manifests against physical receipts. If you do not run that reconciliation, these parcels are invisible by construction, and they are covered by the same cover products as the forward leg.</p>
+
+        <p>The second and third shapes are where most unclaimed money sits, precisely because they are already filed mentally under "returns".</p>
+
+        <h2 id="the-clock">The clock is the whole game</h2>
+
+        <p>Read the windows before anything else, because they decide whether the rest of this is worth building.</p>
+
+        <p>They are short, and they are measured from the event. DTDC's conditions of carriage state that no claim will be entertained "unless a written claim is lodged within three (3) days from the date of delivery." Shiprocket's insurance terms and conditions require immediate notice and say mandatory documents must be submitted "within 48 hrs from the Lost/Damage date," with failure to do so leading to rejection of the claim.</p>
+
+        <p>Three days. Forty-eight hours. Now consider the typical sequence in a store with no process: the parcel stops scanning on a Tuesday, nobody looks at it, the customer complains the following week, support asks the courier, the courier takes a few days to respond, and the claim is filed a fortnight after the event. That claim was dead before anyone typed it.</p>
+
+        <p>This is why detection, not filing, is the thing to build. Filing is twenty minutes of admin. Detection is the part that has to happen automatically, every day, without anyone deciding to look.</p>
+
+        <h2 id="detection">Detecting a claimable event from your own data</h2>
+
+        <p>You do not need courier cooperation to spot these. The signal is already in your tracking data, and it is an absence rather than a presence — which is why dashboards built around statuses never surface it. Statuses show you what happened. You are looking for what stopped happening.</p>
+
+        <p>Build one report, run daily, listing every shipment where the last scan is older than a threshold and the status is not terminal. Three thresholds, set from your own median transit times rather than copied:</p>
+
+        <p><strong>Forward, no scan for longer than your lane median plus a margin.</strong> Not a flat number across the country — an eight-day silence is routine on an extended-area lane and alarming on a metro one. If you have already built the per-lane median for <a href="/blog/oda-pincodes-cod-orders">ODA classification</a>, reuse it here.</p>
+
+        <p><strong>RTO initiated, no receipt at your warehouse.</strong> Requires that you actually scan RTO parcels in on arrival. If inbound returns are counted rather than scanned, this report cannot exist, and building it is the single highest-value change in the whole process.</p>
+
+        <p><strong>Delivered, but marked damaged or refused at QC.</strong> Flows from your returns QC bench, not from tracking. The QC station needs one extra field — a transit-damage flag — and a rule that says a flagged unit raises a claim the same day rather than at month end.</p>
+
+        <p>The output is a short list, usually a handful of shipments a day even at reasonable volume. Someone works it every morning. That is the entire operational ask, and it is small enough that it survives a festive peak, which is exactly when these events cluster and when nobody has spare attention.</p>
+
+        <h2 id="evidence">Assemble the evidence pack before you need it</h2>
+
+        <p>Claims are refused on documentation far more often than on merit. The useful discipline is to know what the pack contains before the event, so that filing is retrieval rather than scrambling.</p>
+
+        <p>Shiprocket's published insurance terms give a concrete sense of what that list looks like in practice. Its claim sections name, among other items, the PAN and bank account details of the registered entity, product details such as brand and model number, manifest or digital stamp proof from the platform, product images for damaged or destroyed shipments, the shipping label and invoice copy, a purchase or GST sale invoice, the airway bill number, a Letter of Subrogation for claims above one lakh rupees, and whatever else an appointed third-party surveyor asks for. The same document notes that self-survey applies up to a claim amount of twenty thousand rupees with a surveyor appointed above that, and that a police FIR is required for individual lost-shipment claims above fifty thousand rupees.</p>
+
+        <p>Your own aggregator's list will differ in detail and the figures above are specific to that one product on the date checked — but the shape generalises, and three items in it are worth building habits around now.</p>
+
+        <p><strong>Photograph the packed parcel.</strong> One image per shipment above whatever value you decide, taken at the packing bench with the label visible, stored against the order. This is the single cheapest insurance policy in the building. It answers the damage-in-transit-versus-packed-badly question before it is asked, and it takes a second per parcel.</p>
+
+        <p><strong>Keep the purchase invoice reachable by SKU.</strong> Claims ask for cost substantiation. A folder of supplier invoices nobody can search by SKU turns a twenty-minute filing into a half-day dig, which in a 48-hour window is the difference between filing and not.</p>
+
+        <p><strong>Capture the customer's statement while they are still responding.</strong> For a damage refusal, a short written confirmation from the buyer — a WhatsApp reply describing the condition of the box, ideally with a photo — is worth more than anything you can produce after the parcel is back in your warehouse. Ask for it during the NDR conversation, not afterwards.</p>
+
+        <p>An FIR requirement above a value threshold, where one applies, is worth noting in advance too. It is a slow process; knowing that it is needed on day one rather than day six is the difference between a claim that clears and one that times out while you are at the police station.</p>
+
+        <h2 id="insure">Deciding what to insure</h2>
+
+        <p>Cover is a priced product and the decision is arithmetic, not instinct. Shiprocket's insurance page, for example, describes selective cover for individual or bulk shipments "above Rs. 2500 and below Rs. 25 Lakhs" and blanket cover across that same bracket, with reimbursement "up to the total value of the package" and premium "calculated based on the package value". It also notes that only shipments with valid pick-up and in-transit scans are eligible.</p>
+
+        <p>Work it as a per-band calculation, the same way you would a <a href="/blog/cod-order-value-thresholds">COD threshold</a>. For each order-value band: the premium per shipment, the observed rate of loss and transit damage in that band from your own history, and the amount you would actually recover. Cover is worth buying where expected recovery exceeds premium. At the bottom of most catalogues it is not — a small-value parcel is cheaper to replace than to insure, and the claim admin costs more than the goods. At the top it almost always is.</p>
+
+        <p>Two details that change the answer. Blanket cover applied store-wide charges you premium on the bands where it loses money, so selective is usually better once you know your bands. And the eligibility condition above matters more than it looks: a parcel with no pick-up scan is a parcel the cover may not pay on, which makes a clean manifest handover a claims control and not just a warehouse nicety.</p>
+
+        <h2 id="running-it">Running it as a register, not as a reflex</h2>
+
+        <p>Claims need the same treatment as <a href="/blog/cod-remittance-reconciliation">remittance reconciliation</a>: a register, an owner, and a weekly pass. One row per claimable event, opened the day it is detected.</p>
+
+        <p>The columns that earn their place: AWB, order, event date, shape (lost forward, damage refusal, lost RTO), declared value, cover status, filing deadline, filed date, documents submitted, current state, amount claimed, amount received, and the gap. The filing deadline column is the one that does the work — it is the only field that converts a courier's terms into something a person can act on at nine in the morning.</p>
+
+        <p>Three things to review weekly rather than monthly. Open claims past the courier's own response time, which need escalation while the file is still warm. Rejected claims with a stated reason, because a documentation rejection is sometimes refilable and a merit rejection is not. And the gap between amount claimed and amount received, which over a quarter tells you what your cover is really worth — a number worth having before the next rate negotiation.</p>
+
+        <p>One habit worth keeping: close the loop back into operations. Claims cluster. If the same lane, the same courier, the same hub or the same packaging configuration keeps appearing in the register, the register has just told you something your delivery reports cannot, and the fix is upstream in <a href="/blog/courier-allocation-cod-orders">allocation</a> or at the packing bench rather than in the claims queue.</p>
+
+        <h2 id="cod-specific">The COD-specific trap</h2>
+
+        <p>Here is the one that is unique to running COD, and it costs real money.</p>
+
+        <p>A delivered COD parcel whose cash has not been remitted and a lost COD parcel look identical in your accounts for several weeks. Both are a shipment with no money against it. One is a remittance shortfall to be disputed against the courier's payout cycle; the other is a loss to be claimed against cover. They go to different teams, use different evidence, and have different and much shorter deadlines on the claims side.</p>
+
+        <p>Stores that reconcile only on the money side classify every one of these as pending remittance, chase it through the remittance cycle, and discover six weeks later that a subset were never delivered at all — by which point the claim window has long gone. Stores that reconcile only on the shipment side do the reverse and raise claims on parcels that were delivered and paid for, which damages credibility with the courier for the claims that are real.</p>
+
+        <p>The fix is to reconcile both registers against each other on the same cadence, keyed on AWB. Any shipment that appears as unpaid in one and unresolved in the other gets triaged within a day, into either the remittance queue or the claims queue, by someone who can tell the difference. That triage decision is the highest-leverage minute in this entire process, because it is the only point where a claim can still be filed in time.</p>
+
+        <p>COD King's part in this is narrow and worth stating plainly: it governs which orders become COD shipments in the first place and what amount the courier is told to collect, which is what keeps the money-side and shipment-side registers comparable. The claims process itself is yours to run — it depends on your courier contracts, your scan data and your warehouse receipts, and no app can see any of those for you.</p>
+
+        <h2 id="sources-list">Sources</h2>
+
+        <p>Pages checked on 15 December 2026. Courier terms, cover products, limits and claim windows change, and differ by contract — verify every figure here against your own agreement and your aggregator's current terms before relying on it.</p>
+
+        <p><a href="https://dtdc.in/conditions-of-carriage.asp" target="_blank" rel="noreferrer">DTDC — Conditions of Carriage</a> (three-day written claim requirement; delay liability limited to basic freight)<br /><a href="https://sr-cdn-1.shiprocket.in/docs/sr/Insurance-Terms-and-Conditions.pdf" target="_blank" rel="noreferrer">Shiprocket — Insurance Terms and Conditions</a> (48-hour document submission, required documents, surveyor and FIR thresholds)<br /><a href="https://support.shiprocket.in/support/solutions/articles/43000640265-what-is-shiprocket-secure-how-do-i-activate-it-for-my-account-" target="_blank" rel="noreferrer">Shiprocket Support — What is Shiprocket Secure?</a> (declared-value compensation on forward and RTO legs)<br /><a href="https://www.shiprocket.in/insurance/" target="_blank" rel="noreferrer">Shiprocket — Shipping Insurance</a> (selective and blanket cover brackets, scan eligibility condition)</p>
+      </div>
+    </div>
+
+    <div className="ck-col-right"><div className="ck-sticky"><div className="ck-toc-label">On this page</div><div className="ck-toc"><a href="#liability-vs-insurance">Liability vs insurance</a><a href="#three-shapes">The three shapes</a><a href="#the-clock">The clock</a><a href="#detection">Detecting the event</a><a href="#evidence">The evidence pack</a><a href="#insure">What to insure</a><a href="#running-it">Running the register</a><a href="#cod-specific">The COD-specific trap</a></div><div className="ck-cta"><input type="email" placeholder="Email address" /><a href="https://codking.tech" className="ck-btn-primary">Start for free</a><a href="https://codking.tech" className="ck-btn-secondary">Contact sales</a></div></div></div>
+  </div>
+
+  <div className="ck-footer">
+    <div className="ck-footer-inner">
+      <div className="ck-footer-brand">
+        <div className="ck-footer-logo">COD King</div>
+        <p className="ck-footer-tagline">Practical guides, strategies, and product insights for Shopify merchants managing Cash on Delivery.</p>
+      </div>
+
+      <div className="ck-footer-cols">
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">Blog</div>
+          <a href="/blog">All articles</a>
+          <a href="/blog/lost-damaged-shipment-claims">Lost and Damaged COD Shipments</a>
+          <a href="/blog/oda-pincodes-cod-orders">ODA Pincodes and COD Orders</a>
+          <a href="/blog/cod-confirmation-desk">Running a COD Confirmation Desk</a>
+          <a href="/blog/verify-all-vs-risk-based-cod-verification">Verify Every COD Order, or Only the Risky Ones?</a>
+          <a href="/blog/cod-inventory-planning">Inventory Planning for a COD Business</a>
+          <a href="/blog/post-dispatch-communication-cod">The Dispatch-to-Delivery Window</a>
+          <a href="/blog/partial-payment-vs-full-prepaid">Partial Payment or Full Prepaid</a>
+          <a href="/blog/digital-cod-collection">Collecting COD Digitally at the Doorstep</a>
+          <a href="/blog/cod-verification-message-deliverability">Why COD Verification Messages Don't Arrive</a>
+          <a href="/blog/rto-by-acquisition-channel">RTO by Acquisition Channel</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs Cashfree CODFIRM</a>
+          <a href="/blog/cod-remittance-reconciliation">COD Remittance Reconciliation</a>
+          <a href="/blog/shopify-automation-cod-operations">Automating COD Operations</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing for COD Operations</a>
+          <a href="/blog/courier-ndr-reason-codes">Courier NDR Reason Codes</a>
+          <a href="/blog/understanding-cod-verification">Understanding COD Verification</a>
+          <a href="/blog/reduce-rto-for-cod-orders">How to Reduce RTO for COD Orders</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging and COD Refusals</a>
+          <a href="/blog/cod-returns-qc-restocking">COD Returns QC and Restocking</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange or Refund on a COD Order</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat COD Buyers</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing and COD Returns</a>
+          <a href="/blog/cod-fraud-repeat-offenders">COD Fraud and Repeat Refusers</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/address-quality-cod-orders">Address Quality for COD Orders</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">COD Pincode Serviceability</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 and Tier-3 COD Operations</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed for COD Orders</a>
+          <a href="/blog/cod-return-cost-reverse-logistics">What a COD Return Costs</a>
+          <a href="/blog/festive-season-cod-operations">Running COD Through a Festive Peak</a>
+          <a href="/blog/rto-benchmarks-india">RTO Benchmarks for Indian D2C</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid Conversion</a>
+          <a href="/blog/prepaid-incentive-design">Designing a Prepaid Incentive</a>
+          <a href="/blog/partial-cod-payment-advance-amount">How Much COD Advance to Collect</a>
+          <a href="/blog/courier-weight-disputes">Courier Weight Disputes</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Best COD Verification Apps</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Native Checkout vs COD Form</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">How to Reduce COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization for Shopify Stores</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options for Indian E-commerce</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycles and Cash Flow</a>
+          <a href="/blog/cod-order-value-thresholds">COD Order Value Thresholds</a>
+        </div>
+
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">COD King</div>
+          <a href="https://apps.shopify.com/cash-on-delivery-cod-order-confirmation" target="_blank" rel="noreferrer">Shopify App Store</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-footer-bottom">© 2026 COD King</div>
+  </div>
+</div>
