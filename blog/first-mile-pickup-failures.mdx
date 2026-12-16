@@ -1,0 +1,268 @@
+---
+title: "Pickup Failures and Manifest Discipline: The First Mile Nobody Audits"
+sidebarTitle: "First-Mile Pickups"
+description: "A parcel that is packed, labelled and sitting on your floor is not in the network. Pickup exceptions, missed cut-offs and manifests that never got handed over cost COD sellers days of transit time and, occasionally, the right to claim at all. How to measure the first mile and run it as a closed loop."
+mode: "custom"
+public: true
+isPublic: true
+hideFooterPagination: true
+tag: "COD & RTO"
+---
+
+<div className="ck-shell">
+  <a href="/blog" className="ck-back">← All articles</a>
+
+  <div className="ck-head">
+    <div className="ck-eyebrow">COD & RTO · December 2026</div>
+    <h1 className="ck-title">Pickup Failures and Manifest Discipline: The First Mile Nobody Audits</h1>
+    <div className="ck-readtime">11 minutes read</div>
+  </div>
+
+  <div className="ck-layout">
+    <div className="ck-col-left">
+      <div className="ck-sticky">
+        <div className="ck-author-mount" data-category="COD & RTO" data-slug="first-mile-pickup-failures" />
+
+        <div className="ck-navlabel" style={{marginTop:'32px',paddingTop:'24px',borderTop:'1px solid var(--ck-border)'}}>COD & RTO</div>
+
+        <div className="ck-nav">
+          <a href="/blog/first-mile-pickup-failures" className="is-current">First-Mile Pickups</a>
+          <a href="/blog/oda-pincodes-cod-orders">ODA Pincodes</a>
+          <a href="/blog/cod-confirmation-desk">COD Confirmation Desk</a>
+          <a href="/blog/cod-inventory-planning">Inventory Planning</a>
+          <a href="/blog/post-dispatch-communication-cod">Post-Dispatch Comms</a>
+          <a href="/blog/rto-by-acquisition-channel">RTO by Channel</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing</a>
+          <a href="/blog/courier-ndr-reason-codes">NDR Reason Codes</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange vs Refund</a>
+          <a href="/blog/cod-returns-qc-restocking">Returns QC & Restocking</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging & Damage</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 & Tier-3 COD</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing & Returns</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">Pincode Serviceability</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Payments & Pricing</div>
+
+        <div className="ck-nav">
+          <a href="/blog/lost-damaged-shipment-claims">Lost & Damaged Claims</a>
+          <a href="/blog/digital-cod-collection">Digital COD Collection</a>
+          <a href="/blog/cod-remittance-reconciliation">Remittance Reconciliation</a>
+          <a href="/blog/prepaid-incentive-design">Prepaid Incentive Design</a>
+          <a href="/blog/courier-weight-disputes">Weight Disputes</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid</a>
+          <a href="/blog/partial-cod-payment-advance-amount">COD Advance Amount</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options</a>
+          <a href="/blog/cod-order-value-thresholds">COD Value Thresholds</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Tooling & Checkout</div>
+
+        <div className="ck-nav">
+          <a href="/blog/verify-all-vs-risk-based-cod-verification">Verify All vs Risk-Based</a>
+          <a href="/blog/partial-payment-vs-full-prepaid">Partial vs Full Prepaid</a>
+          <a href="/blog/cod-verification-message-deliverability">Verification Deliverability</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs CODFIRM</a>
+          <a href="/blog/shopify-automation-cod-operations">COD Automation Rules</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Choosing a COD App</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Checkout vs COD Form</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-col-main">
+      <div className="ck-cover ck-cover--rto" style={{background:'#F1ECFF','--ck-cover-fg':'#2A1E5C','--ck-cover-accent':'#734DFF',aspectRatio:'2 / 1'}}><div className="ck-cover-art"><svg viewBox="0 0 640 300" style={{width:'100%'}} xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The first mile broken into four states, showing where a packed parcel can stall before it enters the network"><defs><marker id="ckPickArrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#734DFF" /></marker></defs><text x="16" y="22" fontSize="11" fontWeight="700" fill="#2A1E5C" letterSpacing="1.3">WHERE YOUR TRACKING SAYS "SHIPPED"</text><rect x="16" y="36" width="140" height="50" rx="7" fill="#734DFF" /><text x="30" y="57" fontSize="12" fontWeight="700" fill="#FFFFFF">Packed & labelled</text><text x="30" y="74" fontSize="11" fill="#E4DCFF">Still on your floor</text><line x1="160" y1="61" x2="188" y2="61" stroke="#734DFF" strokeWidth="1.5" markerEnd="url(#ckPickArrow)" /><rect x="196" y="36" width="140" height="50" rx="7" fill="#FFFFFF" stroke="#D9CEFF" strokeWidth="1.5" /><text x="210" y="57" fontSize="12" fontWeight="700" fill="#2A1E5C">Manifested</text><text x="210" y="74" fontSize="11" fill="#667085">AWB exists, nothing more</text><line x1="340" y1="61" x2="368" y2="61" stroke="#734DFF" strokeWidth="1.5" markerEnd="url(#ckPickArrow)" /><rect x="376" y="36" width="130" height="50" rx="7" fill="#FFFFFF" stroke="#D9CEFF" strokeWidth="1.5" /><text x="390" y="57" fontSize="12" fontWeight="700" fill="#2A1E5C">Pickup scheduled</text><text x="390" y="74" fontSize="11" fill="#667085">A promise, not a scan</text><line x1="510" y1="61" x2="538" y2="61" stroke="#734DFF" strokeWidth="1.5" markerEnd="url(#ckPickArrow)" /><rect x="546" y="36" width="78" height="50" rx="7" fill="#FFFFFF" stroke="#7CD548" strokeWidth="2" /><text x="560" y="57" fontSize="12" fontWeight="700" fill="#2E4A18">Picked</text><text x="560" y="74" fontSize="11" fill="#667085">In network</text><text x="196" y="104" fontSize="11" fontWeight="600" fill="#734DFF">← only the last box is real transit; the first three are your inventory, your risk, your clock →</text><line x1="16" y1="118" x2="624" y2="118" stroke="#D9CEFF" strokeWidth="1" /><text x="16" y="142" fontSize="11" fontWeight="700" fill="#2A1E5C" letterSpacing="1.1">FOUR WAYS THE HANDOVER FAILS</text><rect x="16" y="154" width="148" height="56" rx="7" fill="#FFFFFF" stroke="#D9CEFF" strokeWidth="1.5" /><text x="28" y="174" fontSize="11" fontWeight="700" fill="#2A1E5C">Cut-off missed</text><text x="28" y="191" fontSize="11" fill="#667085">Packed after the van</text><text x="28" y="205" fontSize="11" fill="#667085">has already gone</text><rect x="172" y="154" width="148" height="56" rx="7" fill="#FFFFFF" stroke="#D9CEFF" strokeWidth="1.5" /><text x="184" y="174" fontSize="11" fontWeight="700" fill="#2A1E5C">Rider no-show</text><text x="184" y="191" fontSize="11" fill="#667085">Slot passes, nothing</text><text x="184" y="205" fontSize="11" fill="#667085">is scanned</text><rect x="328" y="154" width="148" height="56" rx="7" fill="#FFFFFF" stroke="#D9CEFF" strokeWidth="1.5" /><text x="340" y="174" fontSize="11" fontWeight="700" fill="#2A1E5C">Not ready</text><text x="340" y="191" fontSize="11" fill="#667085">Rider arrives before</text><text x="340" y="205" fontSize="11" fill="#667085">the parcels do</text><rect x="484" y="154" width="140" height="56" rx="7" fill="#FFFFFF" stroke="#D9CEFF" strokeWidth="1.5" /><text x="496" y="174" fontSize="11" fontWeight="700" fill="#2A1E5C">Short handover</text><text x="496" y="191" fontSize="11" fill="#667085">Manifest says 40,</text><text x="496" y="205" fontSize="11" fill="#667085">van leaves with 37</text><rect x="16" y="224" width="608" height="44" rx="7" fill="#FFFFFF" stroke="#734DFF" strokeWidth="1.5" /><text x="30" y="243" fontSize="11" fontWeight="600" fill="#2A1E5C">The daily control: every manifested AWB with no pickup scan by the next morning is on one list, with one owner.</text><text x="30" y="259" fontSize="11" fill="#667085">Short list, five minutes, every day — including the days when nobody has five minutes.</text><text x="16" y="288" fontSize="11" fontWeight="700" fill="#2A1E5C" letterSpacing="1.1">MEASURE: MANIFEST → PICKUP SCAN, IN HOURS, BY LOCATION AND COURIER</text></svg></div></div>
+
+      <div className="ck-summary"><div className="ck-summary-label">Summary</div><p>Between "packed" and "in transit" sits a gap that almost no store measures: the handover to the courier. Parcels stall there for days, your tracking page says shipped, the buyer waits, and on a COD order a stalled parcel is also unremitted stock with a confirmation that is going stale. This covers the four ways the handover fails, the one report that catches all four, the metric worth putting on a wall, and why a missing pickup scan can quietly disqualify a claim.</p></div>
+
+      <div className="ck-body">
+        <p className="ck-lede">Ask an operator how fast they dispatch and you will get a number. Ask what share of yesterday's manifested parcels actually got a pickup scan and you will usually get a pause. The first mile is the one leg of the journey where the parcel is entirely in your building, entirely your responsibility, and almost entirely unmeasured.</p>
+
+        <p>It is also the cheapest leg to fix. There is no courier negotiation involved, no new vendor, no code. It is a report, a cut-off, and someone who looks at a list in the morning. The reason it stays broken in most stores is not difficulty — it is that a parcel sitting in the dispatch corner looks, on every screen anyone checks, exactly like a parcel that is on its way.</p>
+
+        <h2 id="four-states">Four states, and only one of them is transit</h2>
+
+        <p>The words in a shipping panel make the first mile sound like one step. It is four, and the difference between them is money.</p>
+
+        <p><strong>Packed and labelled.</strong> The unit is out of inventory, the label is on, the order is often already marked fulfilled in Shopify and the customer has had a shipping notification. Nothing has happened yet. If this parcel disappears, you are not dealing with a courier at all — it never reached one.</p>
+
+        <p><strong>Manifested.</strong> An AWB has been generated and the shipment appears in the courier's system. This is the state most people mistake for shipped. It means a number exists. It does not mean the parcel has been seen by anyone outside your building.</p>
+
+        <p><strong>Pickup scheduled.</strong> A request has been raised against a pickup location for a date and slot. Delhivery's own documentation for raising a pickup request is blunt about what this does and does not guarantee: it says shipments must be ready at the time of the request, or the pickup attempt may fail, and it lists the request lifecycle as scheduled, out for pickup, picked, or cancelled. Scheduled is the first of four, not the last.</p>
+
+        <p><strong>Picked.</strong> A pickup scan exists against the AWB. This is the first moment the parcel is genuinely in the network and the first moment the courier's clock starts instead of yours.</p>
+
+        <p>Everything before that last state is your inventory sitting in a room, aging, with a buyer who has been told it is on the way. Most stores have no alert that fires when a parcel sits in state two or three overnight, which is precisely the gap this article is about.</p>
+
+        <h2 id="failure-shapes">The four ways a handover fails</h2>
+
+        <p>Shiprocket's guidance defines a pickup exception as the status marked when a carrier attempts a collection and cannot complete it, and lists both sides of the fault line — the rider not arriving or not having vehicle capacity, and on the seller's side the items not being ready, the shipment being processed late, or the pickup time being changed. Its remedies split the same way: a courier-side failure gets rescheduled, a seller-side failure must be rebooked for the same day by the seller, and its article notes at most two pickup attempts can be made on the same day. That split is the right frame to run your own diagnosis against, because the fix differs completely.</p>
+
+        <p><strong>Cut-off missed.</strong> The least dramatic and the most common. Packing finished at four, the courier's collection for that location left at one. Nobody records a failure — there was no attempt to fail. The parcel simply waits for tomorrow, and your dispatch report, which measures when you packed, shows a good day. This is the failure mode that <a href="/blog/dispatch-speed-cod-orders">dispatch speed measured against the cut-off</a> rather than against the calendar day is designed to surface.</p>
+
+        <p><strong>Rider no-show.</strong> The slot passes and no scan appears. Sometimes the rider did not come; sometimes the rider came, the parcels were not downstairs, and it was logged as a seller-side failure. Which of those happened matters for the escalation you raise, and you cannot tell them apart from your panel — only from whoever was at the gate.</p>
+
+        <p><strong>Not ready.</strong> The rider arrives inside the slot and the parcels are mid-pack. Common in stores that schedule pickups for the morning and run confirmation calls in the morning too, so the queue that decides which orders ship is still open when the van arrives. Taking confirmation off the critical path for same-day dispatch fixes more pickup exceptions than any conversation with the courier will.</p>
+
+        <p><strong>Short handover.</strong> The quietest and the most expensive. The manifest lists forty parcels, the van leaves with thirty-seven, and nobody counts. The three that stayed behind have AWBs, appear in the courier's system, and will show no movement until someone notices — which, without a report, is when the buyer complains. These are also the parcels most likely to end up genuinely lost, because they sit unlabelled in staff memory rather than in any system.</p>
+
+        <h2 id="cut-offs">Cut-offs are the real deadline, and they are not uniform</h2>
+
+        <p>The deadline that governs your day is not midnight and it is not the courier's stated transit promise. It is the collection time for your pickup location, which differs by courier and often by location within the same courier. Shiprocket publishes a per-courier pickup cut-off list, and the useful thing about that page is less the times themselves — the page carries a last-updated stamp from years ago, so treat it as illustrative rather than current — than the fact that such a list exists at all and that the times on it are not the same across carriers.</p>
+
+        <p>So get your own. For each pickup location and each courier you use, write down the actual collection time, confirmed with your account manager and then verified against your own scan timestamps for a fortnight. Account managers quote the official slot. Scan data tells you when the van really comes, which in many franchise-served areas is earlier and more variable than the official answer.</p>
+
+        <p>Then work backwards. If collection is at one, packing has to close at twelve-thirty, which means the confirmation queue has to close at eleven, which means the previous evening's orders need to be worked before the morning's orders arrive. A cut-off is not a target you aim at; it is the fixed end of a chain you schedule backwards from. Operators who set it up the other way round — orders in, process, hand over whenever ready — lose a day on a predictable fraction of parcels forever.</p>
+
+        <p>One consequence worth naming: a courier whose collection is an hour later than a rival's can beat it on effective transit time even with slower line haul, because it catches a day's packing that the other misses. That belongs in your <a href="/blog/courier-allocation-cod-orders">allocation</a> thinking alongside delivery rates.</p>
+
+        <h2 id="the-report">The one report that catches all four</h2>
+
+        <p>Everything above is caught by a single exception list, and building it is a morning's work.</p>
+
+        <p>List every AWB that has been manifested and has no pickup scan, with the hours elapsed since manifesting, grouped by pickup location and courier. Run it once a day, early, before the next collection. That is the whole thing.</p>
+
+        <p>Three details make it work rather than decorate a dashboard. It has to be an exception list, not a count — a number on a dashboard gets glanced at, a list of six AWBs gets worked. It has to be sorted by age rather than by order date, so the oldest stall is the first thing seen. And it needs one named owner who clears it daily, because a list owned by "operations" is owned by nobody at exactly the moments it matters most, which are the <a href="/blog/festive-season-cod-operations">festive weeks</a> when volume is highest and attention is thinnest.</p>
+
+        <p>The clearing actions are short. A parcel stalled because of a missed cut-off goes into today's manifest and the cause gets logged. A rider no-show gets a ticket raised against the pickup ID — Shiprocket's support documentation describes exactly this flow, checking the shipment under pickups and manifests and creating a ticket against the pickup ID with an escalation reason and remarks — and Delhivery's documentation similarly routes a failed pickup through a support ticket that escalates to operations. A short handover gets a physical search of the dispatch area the same morning, while it is still findable.</p>
+
+        <p>Drop-off is the underused escape hatch. Where a parcel is already a day late and the next collection is a day away, walking it to the courier's facility closes the gap, and Shiprocket's pickup-exception guidance lists drop-off at the nearest facility as a remedy alongside rescheduling. It is worth knowing in advance which of your couriers accept counter drop-off at which address, instead of finding out on the day you need it.</p>
+
+        <h2 id="metric">The metric worth putting on a wall</h2>
+
+        <p>Dispatch speed measured from order to packed flatters you. The first-mile metric that does not is <strong>manifest-to-pickup-scan time, in hours, by location and courier</strong>.</p>
+
+        <p>Two cuts of it are enough. The median tells you whether your cut-off discipline holds on an ordinary day. The share of parcels above twenty-four hours — pick your own threshold, but something close to one collection cycle — tells you how often the handover fails at all, which is the number that actually moves when you fix something.</p>
+
+        <p>Break it by pickup location before you break it by anything else. A single warehouse with a bad number is a process problem you can watch happen. Two locations with different numbers and the same courier is usually a staffing or layout problem at one of them, not a courier problem, and the courier conversation you were about to have would have gone nowhere.</p>
+
+        <p>Then break it by courier, and by day of week. Monday and the day after a holiday behave differently from a Wednesday almost everywhere, and a pattern that shows up reliably on those days is a scheduling fix rather than an escalation.</p>
+
+        <h2 id="cod-cost">What a stalled parcel costs on a COD order specifically</h2>
+
+        <p>On a prepaid order, a parcel that sits for two days costs you a slower delivery and a worse review. On COD it costs more, in three ways that compound.</p>
+
+        <p>First, the confirmation goes stale. A buyer who confirmed on Monday for a parcel that leaves on Thursday has had three days to change their mind, find it cheaper elsewhere, or simply forget. Everything known about <a href="/blog/post-dispatch-communication-cod">the dispatch-to-delivery window</a> says the gap between the buyer's commitment and the knock at the door is where COD intent decays, and a first-mile stall widens exactly that gap — before the courier has done anything at all.</p>
+
+        <p>Second, the cash cycle starts later. A COD parcel earns nothing until it is delivered and the money is remitted, so every day in the dispatch corner is a day added to the front of a remittance cycle that is already long. For a store funding stock out of COD receipts, first-mile delay is working-capital delay with no compensating benefit.</p>
+
+        <p>Third, and most overlooked: a parcel with no pickup scan may not be insurable. Cover products can condition eligibility on valid pick-up and in-transit scans — Shiprocket's insurance page states that only shipments with valid pick-up and in-transit scans are eligible for its cover. Read that together with the short-handover failure above and the implication is sharp: the parcels most likely to go missing in your own building are also the ones your cover is least likely to pay on. A clean, counted, scanned handover is not warehouse hygiene. It is the precondition for <a href="/blog/lost-damaged-shipment-claims">a claim you can actually file</a>.</p>
+
+        <h2 id="handover">Making the handover auditable</h2>
+
+        <p>The fix for the short handover is a count, and the fix for arguments about the count is a record. Neither needs software.</p>
+
+        <p>Stage the manifest physically. One trolley, bin or floor square per manifest, nothing else in it, parcels in it only when they are label-on and sealed. A parcel that is not in the square is not going today, and that is a decision made at the bench rather than discovered at the gate.</p>
+
+        <p>Count twice and have the rider sign. A printed manifest with a parcel count, signed with a time, is the single piece of paper that settles every later dispute about whether something was handed over. It takes a minute and it is the only evidence you will ever have for the parcels where the courier's system shows no scan and your own staff are sure it went.</p>
+
+        <p>Photograph the loaded handover on high-volume days. Not every day, and not for ceremony — on the days when manifests run large, one photograph of the staged square and one of the van with the signed manifest resolves the "we picked up thirty-seven" conversation in seconds.</p>
+
+        <p>Reconcile the same evening, not the next week. Manifest count against pickup-scanned count, per manifest. Any gap is worked while the parcels are still where you left them and while the people who were at the gate are still in the building. A gap found a week later is an inventory write-off; a gap found at six in the evening is usually three parcels behind a pallet.</p>
+
+        <h2 id="where-this-sits">Where this sits in the rest of the operation</h2>
+
+        <p>First-mile failures masquerade as other problems, which is why they survive so long. They show up as courier underperformance in your transit reports, because the courier's clock only starts at the pickup scan and your parcel spent two days before that in your own building. They show up as rising "customer not reachable" <a href="/blog/courier-ndr-reason-codes">NDR codes</a>, because a buyer who expected delivery Tuesday has stopped listening for the knock by Friday. They show up as a vague sense that transit times got worse this quarter.</p>
+
+        <p>So before you move volume away from a courier on transit-time grounds, split the measurement at the pickup scan. Manifest-to-pickup is yours. Pickup-to-delivery is theirs. Stores that have never made that split have been grading couriers partly on their own packing bench — and the fix was free.</p>
+
+        <p>COD King's role here is upstream and narrow: it decides which orders become COD shipments and what the courier is told to collect, and it is where the confirmation step sits. The reason that matters to the first mile is timing — if confirmation runs inside the same hour as packing, it will keep pushing parcels past the cut-off, and moving it earlier is usually the cheapest first-mile improvement available. The handover itself, the manifest, the count and the signature are yours; no app can see your dispatch floor.</p>
+
+        <h2 id="sources-list">Sources</h2>
+
+        <p>Pages checked on 16 December 2026. Courier panels, pickup flows, cut-off times and cover terms change and differ by contract and location — confirm every operational detail against your own courier agreement and panel before building a process on it.</p>
+
+        <p><a href="https://help.delhivery.com/docs/pickup-request" target="_blank" rel="noreferrer">Delhivery Help — Pickup Request</a> (pickup request lifecycle, readiness requirement, failed-pickup escalation via support ticket)<br /><a href="https://www.shiprocket.in/blog/how-to-deal-with-a-pickup-exception/" target="_blank" rel="noreferrer">Shiprocket — Ways to Deal With a Pickup Exception For D2C Sellers</a> (definition of a pickup exception, courier-side and seller-side causes, rescheduling and drop-off remedies, same-day attempt limit)<br /><a href="https://support.shiprocket.in/support/solutions/articles/43000662725-how-do-i-handle-pickup-delays-in-my-shiprocket-account-" target="_blank" rel="noreferrer">Shiprocket Support — How do I handle pickup delays?</a> (escalation flow via pickups and manifests, ticket against the pickup ID)<br /><a href="https://www.shiprocket.in/knowledgebase/pickup-cut-off-time-courier-partners" target="_blank" rel="noreferrer">Shiprocket Knowledgebase — Pickup cut-off timings of courier partners</a> (cut-offs differ by courier; page carries an old last-updated stamp)<br /><a href="https://www.shiprocket.in/insurance/" target="_blank" rel="noreferrer">Shiprocket — Shipping Insurance</a> (valid pick-up and in-transit scan eligibility condition)</p>
+      </div>
+    </div>
+
+    <div className="ck-col-right"><div className="ck-sticky"><div className="ck-toc-label">On this page</div><div className="ck-toc"><a href="#four-states">Four states</a><a href="#failure-shapes">How handovers fail</a><a href="#cut-offs">Cut-offs</a><a href="#the-report">The one report</a><a href="#metric">The metric</a><a href="#cod-cost">The COD-specific cost</a><a href="#handover">Auditable handover</a><a href="#where-this-sits">Where this sits</a></div><div className="ck-cta"><input type="email" placeholder="Email address" /><a href="https://codking.tech" className="ck-btn-primary">Start for free</a><a href="https://codking.tech" className="ck-btn-secondary">Contact sales</a></div></div></div>
+  </div>
+
+  <div className="ck-footer">
+    <div className="ck-footer-inner">
+      <div className="ck-footer-brand">
+        <div className="ck-footer-logo">COD King</div>
+        <p className="ck-footer-tagline">Practical guides, strategies, and product insights for Shopify merchants managing Cash on Delivery.</p>
+      </div>
+
+      <div className="ck-footer-cols">
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">Blog</div>
+          <a href="/blog">All articles</a>
+          <a href="/blog/first-mile-pickup-failures">Pickup Failures and Manifest Discipline</a>
+          <a href="/blog/lost-damaged-shipment-claims">Lost and Damaged COD Shipments</a>
+          <a href="/blog/oda-pincodes-cod-orders">ODA Pincodes and COD Orders</a>
+          <a href="/blog/cod-confirmation-desk">Running a COD Confirmation Desk</a>
+          <a href="/blog/verify-all-vs-risk-based-cod-verification">Verify Every COD Order, or Only the Risky Ones?</a>
+          <a href="/blog/cod-inventory-planning">Inventory Planning for a COD Business</a>
+          <a href="/blog/post-dispatch-communication-cod">The Dispatch-to-Delivery Window</a>
+          <a href="/blog/partial-payment-vs-full-prepaid">Partial Payment or Full Prepaid</a>
+          <a href="/blog/digital-cod-collection">Collecting COD Digitally at the Doorstep</a>
+          <a href="/blog/cod-verification-message-deliverability">Why COD Verification Messages Don't Arrive</a>
+          <a href="/blog/rto-by-acquisition-channel">RTO by Acquisition Channel</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs Cashfree CODFIRM</a>
+          <a href="/blog/cod-remittance-reconciliation">COD Remittance Reconciliation</a>
+          <a href="/blog/shopify-automation-cod-operations">Automating COD Operations</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing for COD Operations</a>
+          <a href="/blog/courier-ndr-reason-codes">Courier NDR Reason Codes</a>
+          <a href="/blog/understanding-cod-verification">Understanding COD Verification</a>
+          <a href="/blog/reduce-rto-for-cod-orders">How to Reduce RTO for COD Orders</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging and COD Refusals</a>
+          <a href="/blog/cod-returns-qc-restocking">COD Returns QC and Restocking</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange or Refund on a COD Order</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat COD Buyers</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing and COD Returns</a>
+          <a href="/blog/cod-fraud-repeat-offenders">COD Fraud and Repeat Refusers</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/address-quality-cod-orders">Address Quality for COD Orders</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">COD Pincode Serviceability</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 and Tier-3 COD Operations</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed for COD Orders</a>
+          <a href="/blog/cod-return-cost-reverse-logistics">What a COD Return Costs</a>
+          <a href="/blog/festive-season-cod-operations">Running COD Through a Festive Peak</a>
+          <a href="/blog/rto-benchmarks-india">RTO Benchmarks for Indian D2C</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid Conversion</a>
+          <a href="/blog/prepaid-incentive-design">Designing a Prepaid Incentive</a>
+          <a href="/blog/partial-cod-payment-advance-amount">How Much COD Advance to Collect</a>
+          <a href="/blog/courier-weight-disputes">Courier Weight Disputes</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Best COD Verification Apps</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Native Checkout vs COD Form</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">How to Reduce COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization for Shopify Stores</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options for Indian E-commerce</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycles and Cash Flow</a>
+          <a href="/blog/cod-order-value-thresholds">COD Order Value Thresholds</a>
+        </div>
+
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">COD King</div>
+          <a href="https://apps.shopify.com/cash-on-delivery-cod-order-confirmation" target="_blank" rel="noreferrer">Shopify App Store</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-footer-bottom">© 2026 COD King</div>
+  </div>
+</div>
