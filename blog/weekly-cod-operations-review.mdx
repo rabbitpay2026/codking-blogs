@@ -1,0 +1,271 @@
+---
+title: "The Weekly COD Review: One Page That Changes a Decision"
+sidebarTitle: "Weekly COD Review"
+description: "The six numbers that belong on a weekly COD operations scorecard, the cohort mistake that invalidates most of them, and how to run the thirty minutes in which the page becomes a decision."
+mode: "custom"
+public: true
+isPublic: true
+hideFooterPagination: true
+tag: "COD & RTO"
+---
+
+<div className="ck-shell">
+  <a href="/blog" className="ck-back">← All articles</a>
+
+  <div className="ck-head">
+    <div className="ck-eyebrow">COD & RTO · December 2026</div>
+    <h1 className="ck-title">The Weekly COD Review: One Page That Changes a Decision</h1>
+    <div className="ck-readtime">10 minutes read</div>
+  </div>
+
+  <div className="ck-layout">
+    <div className="ck-col-left">
+      <div className="ck-sticky">
+        <div className="ck-author-mount" data-category="COD & RTO" data-slug="weekly-cod-operations-review" />
+
+        <div className="ck-navlabel" style={{marginTop:'32px',paddingTop:'24px',borderTop:'1px solid var(--ck-border)'}}>COD & RTO</div>
+
+        <div className="ck-nav">
+          <a href="/blog/weekly-cod-operations-review" className="is-current">Weekly COD Review</a>
+          <a href="/blog/cod-phone-number-quality">Phone Number Quality</a>
+          <a href="/blog/first-mile-pickup-failures">First-Mile Pickups</a>
+          <a href="/blog/oda-pincodes-cod-orders">ODA Pincodes</a>
+          <a href="/blog/cod-confirmation-desk">COD Confirmation Desk</a>
+          <a href="/blog/cod-inventory-planning">Inventory Planning</a>
+          <a href="/blog/post-dispatch-communication-cod">Post-Dispatch Comms</a>
+          <a href="/blog/rto-by-acquisition-channel">RTO by Channel</a>
+          <a href="/blog/cod-rto">All COD and RTO guides →</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Payments & Pricing</div>
+
+        <div className="ck-nav">
+          <a href="/blog/lost-damaged-shipment-claims">Lost & Damaged Claims</a>
+          <a href="/blog/digital-cod-collection">Digital COD Collection</a>
+          <a href="/blog/cod-remittance-reconciliation">Remittance Reconciliation</a>
+          <a href="/blog/prepaid-incentive-design">Prepaid Incentive Design</a>
+          <a href="/blog/courier-weight-disputes">Weight Disputes</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid</a>
+          <a href="/blog/partial-cod-payment-advance-amount">COD Advance Amount</a>
+          <a href="/blog/cod-order-value-thresholds">COD Value Thresholds</a>
+          <a href="/blog/payments">All payments guides →</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Tooling & Checkout</div>
+
+        <div className="ck-nav">
+          <a href="/blog/verify-all-vs-risk-based-cod-verification">Verify All vs Risk-Based</a>
+          <a href="/blog/partial-payment-vs-full-prepaid">Partial vs Full Prepaid</a>
+          <a href="/blog/cod-verification-message-deliverability">Verification Deliverability</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs CODFIRM</a>
+          <a href="/blog/shopify-automation-cod-operations">COD Automation Rules</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Choosing a COD App</a>
+          <a href="/blog/tooling">All tooling guides →</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-col-main">
+      <div className="ck-cover ck-cover--codrto" style={{background:'#F1ECFF','--ck-cover-fg':'#2A1E5C','--ck-cover-accent':'#734DFF',aspectRatio:'2 / 1'}}><div className="ck-cover-art"><svg viewBox="0 0 680 340" style={{width:'100%'}} xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A week of COD orders moving through five stages from order to settled outcome, with the metric that can be read at each stage and the point at which the cohort is final"><defs><marker id="wkArrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="#734DFF" /></marker></defs><text x="24" y="34" fontFamily="system-ui, -apple-system, sans-serif" fontSize="13" fontWeight="700" fill="#667085" letterSpacing="1.4">MEASURE THE COHORT, NOT THE CALENDAR</text><g fontFamily="system-ui, -apple-system, sans-serif"><rect x="24" y="66" width="104" height="60" rx="8" fill="#FFFFFF" stroke="#734DFF" strokeWidth="1.5" /><text x="76" y="92" textAnchor="middle" fontSize="14" fontWeight="700" fill="#111111">Ordered</text><text x="76" y="110" textAnchor="middle" fontSize="11" fill="#667085">day 0</text><rect x="156" y="66" width="104" height="60" rx="8" fill="#FFFFFF" stroke="#734DFF" strokeWidth="1.5" /><text x="208" y="92" textAnchor="middle" fontSize="14" fontWeight="700" fill="#111111">Dispatched</text><text x="208" y="110" textAnchor="middle" fontSize="11" fill="#667085">day 0-2</text><rect x="288" y="66" width="104" height="60" rx="8" fill="#FFFFFF" stroke="#734DFF" strokeWidth="1.5" /><text x="340" y="92" textAnchor="middle" fontSize="14" fontWeight="700" fill="#111111">Attempted</text><text x="340" y="110" textAnchor="middle" fontSize="11" fill="#667085">day 2-7</text><rect x="420" y="66" width="104" height="60" rx="8" fill="#FFFFFF" stroke="#734DFF" strokeWidth="1.5" /><text x="472" y="92" textAnchor="middle" fontSize="14" fontWeight="700" fill="#111111">NDR cycle</text><text x="472" y="110" textAnchor="middle" fontSize="11" fill="#667085">day 5-14</text><rect x="552" y="66" width="104" height="60" rx="8" fill="#3613B6" stroke="#3613B6" strokeWidth="1.5" /><text x="604" y="92" textAnchor="middle" fontSize="14" fontWeight="700" fill="#FFFFFF">Settled</text><text x="604" y="110" textAnchor="middle" fontSize="11" fill="#D9CCFF">delivered or RTO</text><line x1="130" y1="96" x2="152" y2="96" stroke="#734DFF" strokeWidth="1.5" markerEnd="url(#wkArrow)" /><line x1="262" y1="96" x2="284" y2="96" stroke="#734DFF" strokeWidth="1.5" markerEnd="url(#wkArrow)" /><line x1="394" y1="96" x2="416" y2="96" stroke="#734DFF" strokeWidth="1.5" markerEnd="url(#wkArrow)" /><line x1="526" y1="96" x2="548" y2="96" stroke="#734DFF" strokeWidth="1.5" markerEnd="url(#wkArrow)" /><line x1="76" y1="128" x2="76" y2="164" stroke="#667085" strokeWidth="1" strokeDasharray="3 3" /><line x1="208" y1="128" x2="208" y2="164" stroke="#667085" strokeWidth="1" strokeDasharray="3 3" /><line x1="340" y1="128" x2="340" y2="164" stroke="#667085" strokeWidth="1" strokeDasharray="3 3" /><line x1="472" y1="128" x2="472" y2="164" stroke="#667085" strokeWidth="1" strokeDasharray="3 3" /><line x1="604" y1="128" x2="604" y2="164" stroke="#667085" strokeWidth="1" strokeDasharray="3 3" /><text x="76" y="182" textAnchor="middle" fontSize="11" fill="#667085">verification</text><text x="76" y="197" textAnchor="middle" fontSize="11" fill="#667085">completion</text><text x="208" y="182" textAnchor="middle" fontSize="11" fill="#667085">dispatch SLA</text><text x="208" y="197" textAnchor="middle" fontSize="11" fill="#667085">from confirmed</text><text x="340" y="182" textAnchor="middle" fontSize="11" fill="#667085">first-attempt</text><text x="340" y="197" textAnchor="middle" fontSize="11" fill="#667085">delivery rate</text><text x="472" y="182" textAnchor="middle" fontSize="11" fill="#667085">NDR resolution</text><text x="472" y="197" textAnchor="middle" fontSize="11" fill="#667085">and time to call</text><text x="604" y="182" textAnchor="middle" fontSize="11" fill="#667085">cohort RTO,</text><text x="604" y="197" textAnchor="middle" fontSize="11" fill="#667085">final</text><rect x="24" y="218" width="500" height="22" rx="4" fill="#EDE9FF" /><rect x="524" y="218" width="132" height="22" rx="4" fill="#7CD548" /><text x="34" y="233" fontSize="11" fontWeight="700" fill="#3613B6">COHORT STILL MOVING - REPORT AS PROVISIONAL</text><text x="590" y="233" textAnchor="middle" fontSize="11" fontWeight="700" fill="#1F3D0A">MATURE</text><text x="24" y="276" fontSize="14" fontWeight="700" fill="#111111">Returns arriving this week belong to an earlier week of orders.</text><text x="24" y="298" fontSize="14" fill="#667085">Group by the week the order was placed, then wait for it to finish.</text></g></svg></div></div>
+      <div className="ck-summary"><div className="ck-summary-label">Summary</div><p>A COD scorecard is only useful if it is built on cohorts rather than calendar weeks, holds six owned metrics rather than twenty unowned ones, and ends in a decision. This is the page, the cuts, the thresholds and the meeting.</p></div>
+
+      <div className="ck-body">
+        <p className="ck-lede">Most COD operations are measured the way the weather is measured: somebody looks out of the window on Friday, reports that it was a bad week, and everyone agrees to try harder. The numbers exist — Shopify has them, the courier panel has them, the remittance sheet has them — but they are never assembled into one page that a person can look at and decide something from. This is how to build that page, what belongs on it, what does not, and how to run the thirty minutes in which it gets used.</p>
+
+        <h2 id="cadence">Why weekly, and not daily or monthly</h2>
+
+        <p>A COD order is not finished when it is placed. It is dispatched, attempted, possibly re-attempted, and only then delivered or returned. The outcome you care about most — whether the parcel came back — arrives one to three weeks after the order it belongs to. That lag is the single fact that should decide your review cadence.</p>
+
+        <p>Daily review is almost all noise. Day-to-day variation in a COD operation comes from pickup schedules, weekend effects, a single courier hub having a bad day, and a campaign that happened to run. Nothing you can act on. Teams that review daily end up reacting to things that would have corrected themselves, and the reaction usually costs more than the variance did.</p>
+
+        <p>Monthly review is too late in the other direction. A courier lane that started failing in the first week of the month has had four weeks to accumulate returns before anybody looked. A creative that is pulling in low-intent COD traffic has spent a month's budget. By the time a monthly report lands, the decisions it would have informed are already sunk cost.</p>
+
+        <p>Weekly sits in the right place: long enough that the noise averages out, short enough that a bad pattern costs you one week rather than four. The catch is that weekly review of a lagging metric requires discipline about <em>which</em> week you are reviewing, which is where most scorecards quietly break.</p>
+
+        <h2 id="cohort">The mistake that invalidates most COD dashboards</h2>
+
+        <p>Here is the version almost everybody builds first: this week's RTOs, divided by this week's orders.</p>
+
+        <p>That number is not an RTO rate. It is a ratio of two unrelated populations. The returns arriving this week belong to orders placed two or three weeks ago. The orders placed this week have not had a chance to come back yet. When order volume is flat the ratio looks roughly plausible, which is why the error survives. The moment volume moves — a sale, a festive week, a paused campaign — the number lies, and it lies in the most dangerous direction.</p>
+
+        <p>Run a big campaign and the denominator inflates immediately while the numerator still reflects your quiet period. RTO appears to fall. The team concludes the campaign is bringing good customers. Three weeks later the returns from that campaign land, volume has normalised, and the same ratio spikes — now blamed on whatever happened to change that week.</p>
+
+        <p>The fix is to measure by cohort. Group orders by the week they were <em>placed</em>, and follow that group forward until it is finished. Week 48's RTO rate is the returns from week 48's orders, divided by week 48's orders, reported when week 48 has matured. Everything else on the scorecard can be current-week. This one cannot.</p>
+
+        <p>"Matured" is specific to your operation, not a universal number. Look at your own order history and find the point at which a cohort stops moving: the day after which almost no further orders change status from in-transit to delivered or returned. For most Indian D2C operations shipping through aggregators this is somewhere in the two-to-three week range, longer if you ship to remote pincodes or run long NDR cycles. Measure it once from your own data, write it down, and use it as the age at which a cohort is declared final.</p>
+
+        <p>Until then, report the cohort as provisional, with its age attached. A line reading "week 50: 18 percent RTO so far, 9 days old" is honest and useful. A line reading "week 50: 18 percent RTO" is a claim you cannot support.</p>
+
+        <h2 id="numbers">The six numbers that belong on the page</h2>
+
+        <p>Six is not a magic count — it is the number of metrics a group of people can actually hold in their heads during a short meeting. Each one below is chosen because a bad reading points at a specific owner and a specific action.</p>
+
+        <p><strong>1. Verification completion rate.</strong> Of the COD orders that entered verification, what share reached a confirmed state — by any channel, within your window. Denominator is orders that entered verification, not all orders, otherwise changes to your verification rules move the metric without anything real changing. A falling rate usually means message deliverability, not customer apathy, and it belongs to whoever owns the verification flow.</p>
+
+        <p><strong>2. Dispatch SLA.</strong> The share of confirmed orders handed to the courier within your target window, measured from confirmation rather than from order placement. Order-to-dispatch mixes two different problems — your verification speed and your warehouse speed — and when they are mixed neither team can be held to it. Split them and both become actionable.</p>
+
+        <p><strong>3. First-attempt delivery rate.</strong> Of shipments that reached the delivery stage, the share delivered on the first attempt. This is the cleanest single measure of whether your address and phone data are good and whether your customers are expecting the parcel. It also moves faster than RTO, which makes it the best early warning you have: it degrades roughly two weeks before the RTO rate does.</p>
+
+        <p><strong>4. NDR resolution rate.</strong> Of shipments that went into NDR, the share that ended up delivered rather than returned. This is your NDR desk's score and nobody else's. Report it with the median time from NDR raised to first contact attempt alongside it, because the two together tell you whether a poor result is effort or speed.</p>
+
+        <p><strong>5. Cohort RTO rate.</strong> As defined above, by order week, with cohort age attached. The headline number, and the slowest to respond to anything you do.</p>
+
+        <p><strong>6. Prepaid share.</strong> The percentage of orders that were paid up front. Not an operations metric at all — it is the structural one. Every other number on the page is you managing COD risk; this one is you reducing how much of it you have. It belongs on the scorecard because it is the only line that makes the others matter less.</p>
+
+        <p>Two optional additions, if your business has the problem: average advance collected on partial-payment orders, and remittance received against remittance expected. Add them only if somebody will act on them.</p>
+
+        <h2 id="cuts">The cuts that make the numbers useful</h2>
+
+        <p>An aggregate rate tells you how you did. It never tells you what to do, because an aggregate is an average of things that behave differently. The decisions live in the cuts, and four of them earn their place on a weekly page.</p>
+
+        <p><strong>By acquisition channel or campaign.</strong> Different traffic sources produce different buyers. An impulse-heavy source and a search-intent source will not return at the same rate, and the difference is often large enough to change what you bid. This cut is the one that pays for the whole exercise, because it connects an operations number to a marketing decision.</p>
+
+        <p><strong>By destination — state, or courier lane.</strong> Geography drives delivery success more than anything inside your warehouse. Cut by state at minimum. If you ship through more than one courier, cut by courier within state, because national courier performance figures hide the fact that each is strong in different regions.</p>
+
+        <p><strong>By product or category.</strong> Fit-dependent products return differently from everything else. So do fragile items and anything with a strong impulse character. If one SKU family is dragging your blended rate, you want to see it as a line rather than discover it later.</p>
+
+        <p><strong>By customer history.</strong> First-time buyers against repeat buyers. These two populations behave so differently that reporting them together obscures both. It also gives you the evidence for releasing repeat buyers from friction they do not need.</p>
+
+        <p>One caution on all four: at weekly volumes, a thin slice is not a signal. A lane with a handful of orders will swing wildly for reasons that are pure chance. Set a minimum volume below which a slice is shown but not acted on, decide it in advance, and hold to it when a tiny slice looks alarming.</p>
+
+        <h2 id="exclude">What does not belong on the page</h2>
+
+        <p>Scorecards fail from addition, not omission. Every metric that cannot change a decision crowds out one that can.</p>
+
+        <p>Leave off total order count as a performance line — it belongs in the business review, not the operations one. Leave off any courier's own on-time percentage as reported by the courier, because it is scored against their commitments, not yours. Leave off delivery NPS and similar survey-derived numbers at weekly cadence; the sample is too thin and the response is too lagged to mean anything week to week.</p>
+
+        <p>Most importantly, leave off any metric nobody owns. A number with no name attached to it will be read out, nodded at, and never acted on, and after four weeks of that the whole page loses its authority.</p>
+
+        <h2 id="meeting">Running the thirty minutes</h2>
+
+        <p>The page is not the point. The decision is the point, and the meeting is where a page becomes a decision.</p>
+
+        <p>Keep it to half an hour, same slot every week, with the people who own the six numbers: whoever runs verification, whoever runs the warehouse, whoever runs the NDR desk, and whoever spends the marketing budget. That last one is the attendee most often missing and the one who changes the most.</p>
+
+        <p>A shape that works: five minutes on the matured cohort and what it says, ten minutes on whichever two metrics moved outside their normal range, ten minutes on the cuts that explain the movement, five minutes on decisions. Write the decisions down with a name and a date. Open the next week's meeting by reading them back.</p>
+
+        <p>Resist the urge to explain every movement. Metrics move. Most of the movement is noise, and a meeting that demands a story for each wiggle trains everyone to invent stories. Agree in advance what counts as a real move — a band around each metric, derived from how much it has varied over the past couple of months — and discuss only the ones that leave their band.</p>
+
+        <h2 id="thresholds">Setting thresholds from your own data</h2>
+
+        <p>Published industry figures are useful for context and useless as targets. They are averages across categories, price points, geographies and verification practices that have nothing to do with yours, and a target borrowed from one will be either trivially easy or permanently out of reach.</p>
+
+        <p>Build the bands from your own history instead. Take the last eight to twelve weeks of each metric, look at the range it moved in during a period you would describe as normal, and use that range as the band. Anything inside it is weather. Anything outside it is a question. Re-derive the bands every quarter, and after any change large enough to reset the baseline — a new courier, a new verification flow, a new category.</p>
+
+        <p>The one genuinely useful external comparison is your own festive period against your own festive period last year, because that holds category and customer mix roughly constant while isolating the seasonal effect.</p>
+
+        <h2 id="data">Where the data comes from, and what breaks</h2>
+
+        <p>The scorecard is three sources joined together, and every failure of a COD dashboard is a failure of one of the joins.</p>
+
+        <p>Orders and their attributes come from Shopify: order date, value, payment method, customer, line items, and whatever tags your verification and risk tooling writes back. Shipment outcomes come from the courier or aggregator panel: dispatch scans, attempt records, NDR reasons, delivery and return events. Money comes from the remittance statements, which arrive on their own schedule and almost never align to your order weeks.</p>
+
+        <p>Three joins break in practice. The order-to-shipment join fails when an order ships in more than one parcel or when an AWB gets reissued. The order-to-customer join fails when the same person is stored under several phone number formats — which quietly inflates your first-time-buyer count and deflates everything you report about repeat buyers. The shipment-to-remittance join fails when the courier remits in batches that cross your week boundaries.</p>
+
+        <p>Fix the first two before you build anything, because they corrupt the metrics themselves. The third one only affects the optional money lines, and can be handled by reporting remittance on its own cycle rather than forcing it into the weekly page.</p>
+
+        <p>One more practical note: pull the courier data as a status snapshot each week and keep the snapshots. Courier panels overwrite status rather than keeping history, so a shipment that was in NDR last Tuesday and was returned by Friday will show only as returned. Without your own weekly snapshots you cannot reconstruct what your NDR desk was actually working with, and you cannot score it fairly.</p>
+
+        <h2 id="start">The first four weeks</h2>
+
+        <p>Do not build the full thing. Four weeks of a thin version beats a quarter spent on a perfect one that nobody reads.</p>
+
+        <p>Week one: pull orders and shipment outcomes into one sheet, keyed by order, with order week attached. Compute two numbers only — first-attempt delivery rate and cohort RTO by order week, as far back as you have data. Find the age at which your cohorts stop changing, and write it down.</p>
+
+        <p>Week two: add verification completion and dispatch SLA, and start the thirty-minute meeting even though the page is half-built. The meeting habit is harder to establish than the data pipeline, so start it early.</p>
+
+        <p>Week three: add the channel cut and the state cut. Expect the first genuinely uncomfortable finding to appear here — it usually involves a campaign or a lane that everybody liked.</p>
+
+        <p>Week four: add NDR resolution and prepaid share, derive the bands from your history, and write down what counts as a real move. From then on the work is maintenance and the meeting is the product.</p>
+
+        <h2 id="close">What this is really for</h2>
+
+        <p>A COD operation has perhaps a dozen levers — verification policy, risk rules, courier allocation, dispatch speed, NDR effort, prepaid incentives, serviceability limits. Pulling any of them costs money or conversion. The weekly review exists so that you pull the one that is currently loose, instead of pulling all of them a little and learning nothing from any of them.</p>
+
+        <p>That is also the test of whether your page is working. Not whether the numbers are impressive, and not whether they improve every week. Whether, at the end of thirty minutes, somebody changed something specific and somebody else knows how they will tell whether it worked.</p>
+
+        <p>COD King writes verification and risk outcomes back onto the Shopify order as tags and order attributes, which is what makes the order-level joins above possible without a separate pipeline — the verification and risk columns in your sheet come from the order export. The shipment outcomes and the remittance side still come from your courier panel and statements, and the cohort logic is yours to build.</p>
+      </div>
+    </div>
+
+    <div className="ck-col-right"><div className="ck-sticky"><div className="ck-toc-label">On this page</div><div className="ck-toc"><a href="#cadence">Why weekly</a><a href="#cohort">The cohort mistake</a><a href="#numbers">The six numbers</a><a href="#cuts">The cuts that matter</a><a href="#exclude">What to leave off</a><a href="#meeting">Running the meeting</a><a href="#thresholds">Setting thresholds</a><a href="#data">Where the data comes from</a><a href="#start">The first four weeks</a><a href="#close">What it is for</a></div><div className="ck-cta"><input type="email" placeholder="Email address" /><a href="https://codking.tech" className="ck-btn-primary">Start for free</a><a href="https://codking.tech" className="ck-btn-secondary">Contact sales</a></div></div></div>
+  </div>
+
+  <div className="ck-footer">
+    <div className="ck-footer-inner">
+      <div className="ck-footer-brand">
+        <div className="ck-footer-logo">COD King</div>
+        <p className="ck-footer-tagline">Practical guides, strategies, and product insights for Shopify merchants managing Cash on Delivery.</p>
+      </div>
+
+      <div className="ck-footer-cols">
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">Blog</div>
+          <a href="/blog">All articles</a>
+          <a href="/blog/weekly-cod-operations-review">The Weekly COD Review</a>
+          <a href="/blog/cod-phone-number-quality">Phone Number Quality for COD Orders</a>
+          <a href="/blog/first-mile-pickup-failures">Pickup Failures and Manifest Discipline</a>
+          <a href="/blog/lost-damaged-shipment-claims">Lost and Damaged COD Shipments</a>
+          <a href="/blog/oda-pincodes-cod-orders">ODA Pincodes and COD Orders</a>
+          <a href="/blog/cod-confirmation-desk">Running a COD Confirmation Desk</a>
+          <a href="/blog/verify-all-vs-risk-based-cod-verification">Verify Every COD Order, or Only the Risky Ones?</a>
+          <a href="/blog/cod-inventory-planning">Inventory Planning for a COD Business</a>
+          <a href="/blog/post-dispatch-communication-cod">The Dispatch-to-Delivery Window</a>
+          <a href="/blog/partial-payment-vs-full-prepaid">Partial Payment or Full Prepaid</a>
+          <a href="/blog/digital-cod-collection">Collecting COD Digitally at the Doorstep</a>
+          <a href="/blog/cod-verification-message-deliverability">Why COD Verification Messages Don't Arrive</a>
+          <a href="/blog/rto-by-acquisition-channel">RTO by Acquisition Channel</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs Cashfree CODFIRM</a>
+          <a href="/blog/cod-remittance-reconciliation">COD Remittance Reconciliation</a>
+          <a href="/blog/shopify-automation-cod-operations">Automating COD Operations</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing for COD Operations</a>
+          <a href="/blog/courier-ndr-reason-codes">Courier NDR Reason Codes</a>
+          <a href="/blog/understanding-cod-verification">Understanding COD Verification</a>
+          <a href="/blog/reduce-rto-for-cod-orders">How to Reduce RTO for COD Orders</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging and COD Refusals</a>
+          <a href="/blog/cod-returns-qc-restocking">COD Returns QC and Restocking</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange or Refund on a COD Order</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat COD Buyers</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing and COD Returns</a>
+          <a href="/blog/cod-fraud-repeat-offenders">COD Fraud and Repeat Refusers</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/address-quality-cod-orders">Address Quality for COD Orders</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">COD Pincode Serviceability</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 and Tier-3 COD Operations</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed for COD Orders</a>
+          <a href="/blog/cod-return-cost-reverse-logistics">What a COD Return Costs</a>
+          <a href="/blog/festive-season-cod-operations">Running COD Through a Festive Peak</a>
+          <a href="/blog/rto-benchmarks-india">RTO Benchmarks for Indian D2C</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid Conversion</a>
+          <a href="/blog/prepaid-incentive-design">Designing a Prepaid Incentive</a>
+          <a href="/blog/partial-cod-payment-advance-amount">How Much COD Advance to Collect</a>
+          <a href="/blog/courier-weight-disputes">Courier Weight Disputes</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Best COD Verification Apps</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Native Checkout vs COD Form</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">How to Reduce COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization for Shopify Stores</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options for Indian E-commerce</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycles and Cash Flow</a>
+          <a href="/blog/cod-order-value-thresholds">COD Order Value Thresholds</a>
+        </div>
+
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">COD King</div>
+          <a href="https://apps.shopify.com/cash-on-delivery-cod-order-confirmation" target="_blank" rel="noreferrer">Shopify App Store</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-footer-bottom">© 2026 COD King</div>
+  </div>
+</div>
