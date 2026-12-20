@@ -1,0 +1,276 @@
+---
+title: "What a COD Order Actually Earns You"
+sidebarTitle: "COD Unit Economics"
+description: "Most COD stores track margin on delivered orders and RTO as a separate loss line. Modelling the order as four possible outcomes instead gives you one number per attempted order — and it changes what you are willing to pay for prepaid conversion, verification and better couriers."
+mode: "custom"
+public: true
+isPublic: true
+hideFooterPagination: true
+tag: "Payments"
+---
+
+<div className="ck-shell">
+  <a href="/blog" className="ck-back">← All articles</a>
+
+  <div className="ck-head">
+    <div className="ck-eyebrow">Payments · December 2026</div>
+    <h1 className="ck-title">What a COD Order Actually Earns You</h1>
+    <div className="ck-readtime">11 minutes read</div>
+  </div>
+
+  <div className="ck-layout">
+    <div className="ck-col-left">
+      <div className="ck-sticky">
+        <div className="ck-author-mount" data-category="Payments" data-slug="cod-unit-economics" />
+
+        <div className="ck-navlabel" style={{marginTop:'32px',paddingTop:'24px',borderTop:'1px solid var(--ck-border)'}}>COD & RTO</div>
+
+        <div className="ck-nav">
+          <a href="/blog/weekly-cod-operations-review">Weekly COD Review</a>
+          <a href="/blog/cod-phone-number-quality">Phone Number Quality</a>
+          <a href="/blog/first-mile-pickup-failures">First-Mile Pickups</a>
+          <a href="/blog/oda-pincodes-cod-orders">ODA Pincodes</a>
+          <a href="/blog/cod-confirmation-desk">COD Confirmation Desk</a>
+          <a href="/blog/cod-inventory-planning">Inventory Planning</a>
+          <a href="/blog/post-dispatch-communication-cod">Post-Dispatch Comms</a>
+          <a href="/blog/rto-by-acquisition-channel">RTO by Channel</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing</a>
+          <a href="/blog/courier-ndr-reason-codes">NDR Reason Codes</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange vs Refund</a>
+          <a href="/blog/cod-returns-qc-restocking">Returns QC & Restocking</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging & Damage</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 & Tier-3 COD</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing & Returns</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/address-quality-cod-orders">Address Quality</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">Pincode Serviceability</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Payments & Pricing</div>
+
+        <div className="ck-nav">
+          <a href="/blog/cod-unit-economics" className="is-current">COD Unit Economics</a>
+          <a href="/blog/lost-damaged-shipment-claims">Lost & Damaged Claims</a>
+          <a href="/blog/digital-cod-collection">Digital COD Collection</a>
+          <a href="/blog/cod-remittance-reconciliation">Remittance Reconciliation</a>
+          <a href="/blog/prepaid-incentive-design">Prepaid Incentive Design</a>
+          <a href="/blog/courier-weight-disputes">Weight Disputes</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid</a>
+          <a href="/blog/partial-cod-payment-advance-amount">COD Advance Amount</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options</a>
+          <a href="/blog/cod-order-value-thresholds">COD Value Thresholds</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Tooling & Checkout</div>
+
+        <div className="ck-nav">
+          <a href="/blog/cod-king-vs-codify">COD King vs Codify</a>
+          <a href="/blog/verify-all-vs-risk-based-cod-verification">Verify All vs Risk-Based</a>
+          <a href="/blog/partial-payment-vs-full-prepaid">Partial vs Full Prepaid</a>
+          <a href="/blog/cod-verification-message-deliverability">Verification Deliverability</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs CODFIRM</a>
+          <a href="/blog/shopify-automation-cod-operations">COD Automation Rules</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Choosing a COD App</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Checkout vs COD Form</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-col-main">
+      <div className="ck-cover ck-cover--payments" style={{background:'#EDE9FF','--ck-cover-fg':'#241C57','--ck-cover-accent':'#5B3FD6',aspectRatio:'2 / 1'}}><div className="ck-cover-art"><svg viewBox="0 0 680 340" style={{width:'100%'}} xmlns="http://www.w3.org/2000/svg" role="img" aria-label="One attempted COD order branching into four outcomes — kept, returned after delivery, RTO, and lost or damaged — each carrying a different set of costs, combining into one expected contribution per attempted order"><defs><marker id="ueArrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="#5B3FD6" /></marker></defs><text x="24" y="32" fontFamily="system-ui, -apple-system, sans-serif" fontSize="13" fontWeight="700" fill="#667085" letterSpacing="1.4">ONE ATTEMPTED ORDER, FOUR ENDINGS</text><g fontFamily="system-ui, -apple-system, sans-serif"><rect x="24" y="118" width="132" height="64" rx="8" fill="#3613B6" stroke="#3613B6" strokeWidth="1.5" /><text x="90" y="144" textAnchor="middle" fontSize="14" fontWeight="700" fill="#FFFFFF">COD order</text><text x="90" y="163" textAnchor="middle" fontSize="11" fill="#D9CCFF">placed &amp; shipped</text><line x1="158" y1="150" x2="206" y2="60" stroke="#5B3FD6" strokeWidth="1.5" markerEnd="url(#ueArrow)" /><line x1="158" y1="150" x2="206" y2="122" stroke="#5B3FD6" strokeWidth="1.5" markerEnd="url(#ueArrow)" /><line x1="158" y1="150" x2="206" y2="196" stroke="#5B3FD6" strokeWidth="1.5" markerEnd="url(#ueArrow)" /><line x1="158" y1="150" x2="206" y2="262" stroke="#5B3FD6" strokeWidth="1.5" markerEnd="url(#ueArrow)" /><rect x="212" y="32" width="178" height="56" rx="8" fill="#FFFFFF" stroke="#7CD548" strokeWidth="2" /><text x="226" y="56" fontSize="13" fontWeight="700" fill="#111111">Delivered &amp; kept</text><text x="226" y="74" fontSize="11" fill="#667085">+ price − goods − freight − fees</text><rect x="212" y="96" width="178" height="56" rx="8" fill="#FFFFFF" stroke="#5B3FD6" strokeWidth="1.5" /><text x="226" y="120" fontSize="13" fontWeight="700" fill="#111111">Returned after delivery</text><text x="226" y="138" fontSize="11" fill="#667085">− both legs − QC − value loss</text><rect x="212" y="168" width="178" height="56" rx="8" fill="#FFFFFF" stroke="#5B3FD6" strokeWidth="1.5" /><text x="226" y="192" fontSize="13" fontWeight="700" fill="#111111">RTO</text><text x="226" y="210" fontSize="11" fill="#667085">− both legs − handling, no sale</text><rect x="212" y="236" width="178" height="56" rx="8" fill="#FFFFFF" stroke="#5B3FD6" strokeWidth="1.5" /><text x="226" y="260" fontSize="13" fontWeight="700" fill="#111111">Lost or damaged</text><text x="226" y="278" fontSize="11" fill="#667085">− goods + whatever the claim pays</text><line x1="396" y1="60" x2="446" y2="140" stroke="#5B3FD6" strokeWidth="1.5" /><line x1="396" y1="124" x2="446" y2="148" stroke="#5B3FD6" strokeWidth="1.5" /><line x1="396" y1="196" x2="446" y2="156" stroke="#5B3FD6" strokeWidth="1.5" /><line x1="396" y1="264" x2="446" y2="164" stroke="#5B3FD6" strokeWidth="1.5" markerEnd="url(#ueArrow)" /><rect x="452" y="110" width="204" height="84" rx="10" fill="#FFFFFF" stroke="#3613B6" strokeWidth="2" /><text x="554" y="140" textAnchor="middle" fontSize="13" fontWeight="700" fill="#111111">Weight each by its rate</text><text x="554" y="162" textAnchor="middle" fontSize="12" fill="#667085">then subtract verification</text><text x="554" y="180" textAnchor="middle" fontSize="12" fill="#667085">and comms cost</text><line x1="452" y1="232" x2="656" y2="232" stroke="#7CD548" strokeWidth="3" /><text x="452" y="262" fontSize="13" fontWeight="700" fill="#111111">= contribution per</text><text x="452" y="282" fontSize="13" fontWeight="700" fill="#111111">attempted order</text><text x="452" y="304" fontSize="11" fill="#667085">the only number worth pricing against</text></g></svg></div></div>
+      <div className="ck-summary"><div className="ck-summary-label">Summary</div><p>A COD order has four possible endings, and only one of them is the one most stores model. Weighting all four gives a contribution figure per <em>attempted</em> order, which is the number that tells you how large a prepaid discount you can afford, what verification is worth, and which segments are quietly unprofitable.</p></div>
+
+      <div className="ck-body">
+        <p className="ck-lede">Ask most COD operators what an order earns and you get gross margin on the delivered ones, with RTO sitting somewhere else as a cost line to be reduced. Both numbers are correct and the pair of them is misleading, because no decision you make is about a delivered order. You decide whether to accept an order, whether to verify it, which courier to give it to, and how much to pay a customer to go prepaid — all before you know which ending it gets. The number those decisions need is the average across every ending, weighted by how often each one happens.</p>
+
+        <h2 id="four">The four endings</h2>
+
+        <p>Every COD order you ship finishes in one of four states, and each carries a different cost structure.</p>
+
+        <p><strong>Delivered and kept.</strong> The order you modelled. Revenue arrives, eventually, in a remittance cycle. Cost of goods, forward freight, packaging and the aggregator's COD handling charge come out of it.</p>
+
+        <p><strong>Delivered, then returned.</strong> The worst of the four, and the one most often filed under "returns" rather than under COD. You pay forward freight, the customer pays nothing in the end, you pay return freight, you pay to inspect and restock, and the unit comes back worth less than it left — opened, sometimes worn, sometimes unsellable. You also lose the packaging.</p>
+
+        <p><strong>RTO.</strong> Refused at the door, or undeliverable after the attempts run out. Both freight legs, the handling, and a unit that comes back usually sellable but tied up for a week or two. No revenue at any point.</p>
+
+        <p><strong>Lost or damaged in transit.</strong> Rare, and expensive when it happens, because you lose the goods outright and recover only what the courier's declared-value policy pays — which is a fraction of retail and arrives on the claims team's timetable, not yours.</p>
+
+        <p>Group these correctly and a lot of confusion clears. An RTO and a post-delivery return look similar on a P&L and are not the same event: the return costs more, is caused by different things, and is fixed by different work.</p>
+
+        <h2 id="formula">The formula</h2>
+
+        <p>Write it once and reuse it. For every hundred orders you accept:</p>
+
+        <p><strong>Contribution per attempted order</strong> = (rate of delivered-and-kept × margin when kept) − (rate of post-delivery return × cost of a return) − (RTO rate × cost of an RTO) − (loss rate × net cost of a loss) − verification and communication cost per attempted order.</p>
+
+        <p>The last term matters more than it looks. Verification messages, confirmation calls, NDR calls and WhatsApp follow-ups are spent on every order you accept, including the ones that end badly. They belong outside the brackets, charged to the whole cohort, not to the orders that happened to succeed.</p>
+
+        <p>Three sub-figures people usually get wrong:</p>
+
+        <p><strong>Margin when kept</strong> should be after the COD handling fee your aggregator charges on collected amounts, not before. That fee is real and it only exists on COD orders.</p>
+
+        <p><strong>Cost of an RTO</strong> is not just two freight legs. Add the handling or restock charge, and add a write-down on the unit — not the full cost of goods, since it returns to stock, but a realistic allowance for damage in transit, box wear and the units that come back in no fit state to resell. Apparel and anything in retail packaging take a bigger write-down than a sealed, boxed accessory.</p>
+
+        <p><strong>Cost of a loss</strong> is the cost of goods plus forward freight, minus whatever the claim actually pays out — the amount recovered, not the amount claimable.</p>
+
+        <h2 id="worked">A worked example</h2>
+
+        <p>Every number below is invented to make the arithmetic visible. Replace all of them with yours; the shape of the calculation is the only part you should borrow.</p>
+
+        <p>Suppose a store sells at ₹1,200 average order value, with ₹450 cost of goods, ₹25 packaging, ₹70 forward freight, ₹70 return freight, and a ₹25 COD handling charge on collected orders. Verification and post-dispatch messaging cost about ₹4 per order accepted. Of every 100 orders, suppose 72 are delivered and kept, 5 are returned after delivery, 22 come back as RTO, and 1 is lost.</p>
+
+        <p>Margin on a kept order: ₹1,200 − ₹450 − ₹25 − ₹70 − ₹25 = <strong>₹630</strong>. This is the number the store quotes when asked what it makes per order.</p>
+
+        <p>Cost of an RTO: ₹70 forward + ₹70 return + ₹15 handling and restock + a ₹23 write-down on the unit ≈ <strong>₹178</strong>.</p>
+
+        <p>Cost of a post-delivery return: ₹70 forward + ₹70 return + ₹25 packaging + ₹25 COD fee already paid + ₹15 QC + ₹45 value loss on an opened unit ≈ <strong>₹250</strong>.</p>
+
+        <p>Net cost of a loss, after a partial claim: around <strong>₹300</strong>.</p>
+
+        <p>Now weight them:</p>
+
+        <p>(0.72 × 630) − (0.22 × 178) − (0.05 × 250) − (0.01 × 300) − 4 = 453.6 − 39.2 − 12.5 − 3.0 − 4.0 = <strong>₹395 per attempted order</strong>.</p>
+
+        <p>The headline number was ₹630. The real one is ₹395 — a little under two-thirds of it. Everything the store spends to acquire an order has to clear ₹395, not ₹630, and every operational improvement it is considering should be valued against that figure.</p>
+
+        <h2 id="decisions">What the number changes</h2>
+
+        <p>Four decisions move immediately once you have it.</p>
+
+        <p><strong>How much a prepaid discount is worth.</strong> Run the same calculation for a prepaid order: no COD handling fee, a gateway charge instead, RTO close to zero, returns at whatever your prepaid return rate is. In the example above a prepaid order lands near ₹590 per attempted order. The gap — roughly ₹195 — is the ceiling on what converting a COD order to prepaid is worth. A ₹100 discount that genuinely moves a buyer from COD to prepaid is strongly accretive. The catch is cannibalisation: the discount also goes to buyers who would have paid online anyway, and each of those is pure margin given away. The gap tells you the ceiling; your prepaid share tells you how much of the spend lands on the wrong people.</p>
+
+        <p><strong>What verification is allowed to cost.</strong> If a verification step removes orders that would have become RTOs, each removed order saves you its RTO cost — but it also costs you the contribution of any good order it kills through false positives or added friction. Verification pays when the cancelled-order population is genuinely worse than average. That is also the argument for risk-based rather than blanket verification: the spend and the friction concentrate where the expected loss is.</p>
+
+        <p><strong>Which courier is actually cheaper.</strong> Courier A at ₹58 a shipment with a materially worse delivery rate in your main lanes can be more expensive than Courier B at ₹72. Run both through the same formula using each one's own outcome rates on your own orders. Freight rate cards are the most misleading document in COD logistics, because they price the leg and not the ending.</p>
+
+        <p><strong>Whether a segment should be on COD at all.</strong> Once the formula is in a spreadsheet, segment it. If a product category, a pincode cluster or an ad channel produces a negative contribution per attempted order, you have three options — restrict COD there, demand a partial advance, or stop buying that traffic — and you can now rank them.</p>
+
+        <h2 id="cash">The part the formula does not show</h2>
+
+        <p>Contribution is not cash. A COD order ties up the cost of goods from the day you ship until the day the aggregator remits, and an RTO ties it up for longer with nothing at the end. Two businesses with identical contribution per order can have very different working-capital needs depending on remittance cadence and RTO rate.</p>
+
+        <p>Add a second line to the model: the average number of days between shipping and money in your account, including the drag from orders that come back. A growing COD business with a long remittance cycle can be profitable on paper and unable to pay for next month's stock, and that failure mode has nothing to do with margin.</p>
+
+        <h2 id="segment">Segmenting without fooling yourself</h2>
+
+        <p>The whole value of the model is in slicing it, and the slicing is where people generate confident nonsense. Two rules keep it honest.</p>
+
+        <p><strong>Mind the sample size.</strong> A pincode with 40 orders and a high RTO rate is not an established fact. Roll small slices up to a level with enough volume to mean something — a state, a product category, an ad set rather than a single creative — and only act on a thin slice when the pattern repeats across several periods.</p>
+
+        <p><strong>Mind the time lag.</strong> An order shipped last week has not finished. If you compute outcome rates on orders placed in the last 30 days, the RTO rate will look better than it is, because returns are still in transit. Compute on a cohort old enough to have settled: pick a month that closed at least three or four weeks ago and let that be the basis. Then recompute monthly, as a cohort, rather than watching a rolling number that never stops moving.</p>
+
+        <p>The slices worth building first are the ones you can act on: payment mode, product category, state or zone, acquisition channel, and first-time versus repeat buyer. In most stores the spread between the best and worst of those is wide enough that the first run of the model produces at least one decision nobody argues with.</p>
+
+        <h2 id="data">Getting the data</h2>
+
+        <p>Three sources, joined on the order ID.</p>
+
+        <p>From Shopify, export orders for a settled month with order value, discount, payment mode, products, destination pincode or state, and whatever channel attribution you keep. From your courier aggregator, export shipments with their final status and both freight charges, including the return leg and any handling or COD fee charged. From your own records, add the cost of goods per SKU and your per-order verification and messaging spend.</p>
+
+        <p>Map every courier status into exactly one of the four endings. This is the only step that needs judgement, and it is worth doing carefully: statuses like "delivered" followed later by a return, or a shipment marked RTO-initiated that was eventually delivered, will land in the wrong bucket if you map on the first status rather than the last. Then the spreadsheet is just a pivot table.</p>
+
+        <p>Do not wait for a perfect join. A month of orders with 85% matched is enough to produce a defensible number, and running it at all is the hard part. The second month takes an hour.</p>
+
+        <h2 id="cadence">Making it a habit</h2>
+
+        <p>Recompute monthly on the newest settled cohort, and keep the history in one sheet so you can see the trend rather than the level. Contribution per attempted order responds to almost everything you do — a courier change, a new ad channel, a packaging change, a prepaid campaign — which makes it a better health metric than RTO rate on its own.</p>
+
+        <p>Put it next to two others in the same review: RTO rate, so you can see which side of the equation moved, and days-to-cash, so growth never outruns the bank balance. Three numbers, one page, once a month.</p>
+
+        <p>COD King sits on the acceptance side of this model rather than the accounting side: verification, risk rules, COD restrictions by pincode or order value, and prepaid conversion offers all change the outcome rates that feed the formula. The formula itself you build once in a spreadsheet from your Shopify and courier exports — and it is worth building before you tune anything, because without it you cannot tell whether a change helped.</p>
+      </div>
+    </div>
+
+    <div className="ck-col-right"><div className="ck-sticky"><div className="ck-toc-label">On this page</div><div className="ck-toc"><a href="#four">The four endings</a><a href="#formula">The formula</a><a href="#worked">A worked example</a><a href="#decisions">What the number changes</a><a href="#cash">Contribution isn't cash</a><a href="#segment">Segmenting honestly</a><a href="#data">Getting the data</a><a href="#cadence">Making it a habit</a></div><div className="ck-cta"><input type="email" placeholder="Email address" /><a href="https://codking.tech" className="ck-btn-primary">Start for free</a><a href="https://codking.tech" className="ck-btn-secondary">Contact sales</a></div></div></div>
+  </div>
+
+  <div className="ck-footer">
+    <div className="ck-footer-inner">
+      <div className="ck-footer-brand">
+        <div className="ck-footer-logo">COD King</div>
+        <p className="ck-footer-tagline">Practical guides, strategies, and product insights for Shopify merchants managing Cash on Delivery.</p>
+      </div>
+
+      <div className="ck-footer-cols">
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">Blog</div>
+          <a href="/blog">All articles</a>
+          <a href="/blog/cod-unit-economics">What a COD Order Actually Earns You</a>
+          <a href="/blog/cod-king-vs-codify">COD King vs Codify COD & OTP</a>
+          <a href="/blog/weekly-cod-operations-review">The Weekly COD Review</a>
+          <a href="/blog/cod-phone-number-quality">Phone Number Quality for COD Orders</a>
+          <a href="/blog/first-mile-pickup-failures">Pickup Failures and Manifest Discipline</a>
+          <a href="/blog/lost-damaged-shipment-claims">Lost and Damaged COD Shipments</a>
+          <a href="/blog/oda-pincodes-cod-orders">ODA Pincodes and COD Orders</a>
+          <a href="/blog/cod-confirmation-desk">Running a COD Confirmation Desk</a>
+          <a href="/blog/verify-all-vs-risk-based-cod-verification">Verify Every COD Order, or Only the Risky Ones?</a>
+          <a href="/blog/cod-inventory-planning">Inventory Planning for a COD Business</a>
+          <a href="/blog/post-dispatch-communication-cod">The Dispatch-to-Delivery Window</a>
+          <a href="/blog/partial-payment-vs-full-prepaid">Partial Payment or Full Prepaid</a>
+          <a href="/blog/digital-cod-collection">Collecting COD Digitally at the Doorstep</a>
+          <a href="/blog/cod-verification-message-deliverability">Why COD Verification Messages Don't Arrive</a>
+          <a href="/blog/rto-by-acquisition-channel">RTO by Acquisition Channel</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs Cashfree CODFIRM</a>
+          <a href="/blog/cod-remittance-reconciliation">COD Remittance Reconciliation</a>
+          <a href="/blog/shopify-automation-cod-operations">Automating COD Operations</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing for COD Operations</a>
+          <a href="/blog/courier-ndr-reason-codes">Courier NDR Reason Codes</a>
+          <a href="/blog/understanding-cod-verification">Understanding COD Verification</a>
+          <a href="/blog/reduce-rto-for-cod-orders">How to Reduce RTO for COD Orders</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging and COD Refusals</a>
+          <a href="/blog/cod-returns-qc-restocking">COD Returns QC and Restocking</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange or Refund on a COD Order</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat COD Buyers</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing and COD Returns</a>
+          <a href="/blog/cod-fraud-repeat-offenders">COD Fraud and Repeat Refusers</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/address-quality-cod-orders">Address Quality for COD Orders</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">COD Pincode Serviceability</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 and Tier-3 COD Operations</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed for COD Orders</a>
+          <a href="/blog/cod-return-cost-reverse-logistics">What a COD Return Costs</a>
+          <a href="/blog/festive-season-cod-operations">Running COD Through a Festive Peak</a>
+          <a href="/blog/rto-benchmarks-india">RTO Benchmarks for Indian D2C</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid Conversion</a>
+          <a href="/blog/prepaid-incentive-design">Designing a Prepaid Incentive</a>
+          <a href="/blog/partial-cod-payment-advance-amount">How Much COD Advance to Collect</a>
+          <a href="/blog/courier-weight-disputes">Courier Weight Disputes</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Best COD Verification Apps</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Native Checkout vs COD Form</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">How to Reduce COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization for Shopify Stores</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options for Indian E-commerce</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycles and Cash Flow</a>
+          <a href="/blog/cod-order-value-thresholds">COD Order Value Thresholds</a>
+        </div>
+
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">COD King</div>
+          <a href="https://apps.shopify.com/cash-on-delivery-cod-order-confirmation" target="_blank" rel="noreferrer">Shopify App Store</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-footer-bottom">© 2026 COD King</div>
+  </div>
+</div>
