@@ -1,0 +1,248 @@
+---
+title: "The Delivery Promise and the Refused Parcel"
+sidebarTitle: "Delivery Promise & RTO"
+description: "A COD buyer agrees to pay on a date they have in their head. When the parcel arrives late enough that the date has lost its meaning, the refusal is not really a refusal — it is a promise you broke four days earlier. How to set a delivery promise you can keep, measure whether you kept it, and handle the orders where you could not."
+mode: "custom"
+public: true
+isPublic: true
+hideFooterPagination: true
+tag: "COD & RTO"
+---
+
+<div className="ck-shell">
+  <a href="/blog" className="ck-back">← All articles</a>
+
+  <div className="ck-head">
+    <div className="ck-eyebrow">COD & RTO · December 2026</div>
+    <h1 className="ck-title">The Delivery Promise and the Refused Parcel</h1>
+    <div className="ck-readtime">11 minutes read</div>
+  </div>
+
+  <div className="ck-layout">
+    <div className="ck-col-left">
+      <div className="ck-sticky">
+        <div className="ck-author-mount" data-category="COD & RTO" data-slug="delivery-promise-cod-rto" />
+
+        <div className="ck-navlabel" style={{marginTop:'32px',paddingTop:'24px',borderTop:'1px solid var(--ck-border)'}}>COD & RTO</div>
+
+        <div className="ck-nav">
+          <a href="/blog/delivery-promise-cod-rto" className="is-current">Delivery Promise & RTO</a>
+          <a href="/blog/cod-unit-economics">COD Unit Economics</a>
+          <a href="/blog/weekly-cod-operations-review">Weekly COD Review</a>
+          <a href="/blog/cod-phone-number-quality">Phone Number Quality</a>
+          <a href="/blog/first-mile-pickup-failures">First-Mile Pickups</a>
+          <a href="/blog/oda-pincodes-cod-orders">ODA Pincodes</a>
+          <a href="/blog/cod-confirmation-desk">COD Confirmation Desk</a>
+          <a href="/blog/cod-inventory-planning">Inventory Planning</a>
+          <a href="/blog/post-dispatch-communication-cod">Post-Dispatch Comms</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Payments & Pricing</div>
+
+        <div className="ck-nav">
+          <a href="/blog/lost-damaged-shipment-claims">Lost & Damaged Claims</a>
+          <a href="/blog/digital-cod-collection">Digital COD Collection</a>
+          <a href="/blog/cod-remittance-reconciliation">Remittance Reconciliation</a>
+          <a href="/blog/prepaid-incentive-design">Prepaid Incentive Design</a>
+          <a href="/blog/courier-weight-disputes">Weight Disputes</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid</a>
+          <a href="/blog/partial-cod-payment-advance-amount">COD Advance Amount</a>
+          <a href="/blog/cod-order-value-thresholds">COD Value Thresholds</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Tooling & Checkout</div>
+
+        <div className="ck-nav">
+          <a href="/blog/cod-king-vs-codify">COD King vs Codify</a>
+          <a href="/blog/verify-all-vs-risk-based-cod-verification">Verify All vs Risk-Based</a>
+          <a href="/blog/partial-payment-vs-full-prepaid">Partial vs Full Prepaid</a>
+          <a href="/blog/cod-verification-message-deliverability">Verification Deliverability</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs CODFIRM</a>
+          <a href="/blog/shopify-automation-cod-operations">COD Automation Rules</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Choosing a COD App</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-col-main">
+      <div className="ck-cover ck-cover--rto" style={{background:'#F1ECFF','--ck-cover-fg':'#2A1E5C','--ck-cover-accent':'#734DFF',aspectRatio:'2 / 1'}}><div className="ck-cover-art"><svg viewBox="0 0 680 340" style={{width:'100%'}} xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two timelines for the same COD order. The promised sequence runs order, same-day pickup, three days transit and delivery on day four. The actual sequence loses a day to a missed pickup cut-off and two days in transit, arriving on day seven, after the buyer's expected date has passed, which turns into a refusal at the door."><g fontFamily="system-ui, -apple-system, sans-serif"><text x="24" y="30" fontSize="13" fontWeight="700" fill="#667085" letterSpacing="1.4">THE SAME ORDER, TWO SEQUENCES</text><text x="24" y="70" fontSize="13" fontWeight="700" fill="#7CD548">PROMISED</text><line x1="24" y1="104" x2="500" y2="104" stroke="#7CD548" strokeWidth="3" /><circle cx="24" cy="104" r="7" fill="#7CD548" /><circle cx="143" cy="104" r="7" fill="#7CD548" /><circle cx="381" cy="104" r="7" fill="#7CD548" /><circle cx="500" cy="104" r="9" fill="#FFFFFF" stroke="#7CD548" strokeWidth="3" /><text x="24" y="130" fontSize="11" fill="#667085">Order placed</text><text x="113" y="130" fontSize="11" fill="#667085">Picked up</text><text x="351" y="130" fontSize="11" fill="#667085">In city</text><text x="470" y="130" fontSize="11" fontWeight="700" fill="#111111">Day 4</text><text x="542" y="110" fontSize="12" fontWeight="700" fill="#2A1E5C">Buyer expects</text><text x="542" y="128" fontSize="12" fontWeight="700" fill="#2A1E5C">it on day 4</text><text x="24" y="196" fontSize="13" fontWeight="700" fill="#734DFF">ACTUAL</text><line x1="24" y1="230" x2="620" y2="230" stroke="#734DFF" strokeWidth="3" /><circle cx="24" cy="230" r="7" fill="#734DFF" /><circle cx="202" cy="230" r="7" fill="#734DFF" /><circle cx="440" cy="230" r="7" fill="#734DFF" /><circle cx="620" cy="230" r="9" fill="#FFFFFF" stroke="#734DFF" strokeWidth="3" /><text x="24" y="256" fontSize="11" fill="#667085">Order placed</text><text x="150" y="256" fontSize="11" fill="#667085">Cut-off missed</text><text x="410" y="256" fontSize="11" fill="#667085">In city</text><text x="586" y="256" fontSize="11" fontWeight="700" fill="#111111">Day 7</text><rect x="143" y="206" width="59" height="48" fill="#734DFF" opacity="0.16" /><rect x="381" y="206" width="59" height="48" fill="#734DFF" opacity="0.16" /><text x="150" y="196" fontSize="11" fill="#667085">+1 day</text><text x="388" y="196" fontSize="11" fill="#667085">+2 days</text><line x1="500" y1="140" x2="500" y2="286" stroke="#2A1E5C" strokeWidth="1.5" strokeDasharray="5 5" /><rect x="430" y="294" width="250" height="38" rx="8" fill="#FFFFFF" stroke="#734DFF" strokeWidth="2" /><text x="444" y="318" fontSize="12" fontWeight="700" fill="#111111">Arrives after the date he was given</text></g></svg></div></div>
+      <div className="ck-summary"><div className="ck-summary-label">Summary</div><p>On a prepaid order a late parcel produces a complaint. On a COD order it produces a refusal, because the buyer still holds the money and the reason to spend it has expired. Treat the delivery date as an operational commitment with a cut-off, a lane-level transit assumption and a measured hit rate — and treat a broken promise as something to repair before the rider knocks, not after.</p></div>
+
+      <div className="ck-body">
+        <p className="ck-lede">Every COD store has a cluster of RTOs it files under "customer changed mind". Sort those orders by the gap between the date the buyer was led to expect and the date the courier actually attempted, and a decent share of them stop looking like fickle customers. A prepaid buyer who waits three extra days sends an angry message and keeps the parcel, because the money has already left. A COD buyer who waits three extra days has nothing invested, has often bought the thing elsewhere, and gets to end the transaction by saying one word at the door. The delivery promise is the cheapest lever in COD operations and the one most stores never set deliberately.</p>
+
+        <h2 id="why">Why lateness is a different event on COD</h2>
+
+        <p>Three things make the same delay more expensive when the order is cash on delivery.</p>
+
+        <p><strong>The exit is free and it is at the end.</strong> Cancelling a prepaid order means contacting support and waiting for a refund. Refusing a COD parcel means not answering the door. The cost of abandoning the purchase is near zero and it stays available right up to the final attempt, so anything that erodes the buyer's desire over time gets converted straight into RTO.</p>
+
+        <p><strong>Urgency is often the reason COD was chosen.</strong> A large share of COD demand in India is not about distrust of online payment at all — it is about buying something for a specific occasion, a gift, a function, a replacement for something that broke. That purchase has a date attached. Miss the date and the product has no value to that buyer, whatever its quality.</p>
+
+        <p><strong>The delay is invisible to you until it is irreversible.</strong> A late prepaid parcel generates a support ticket you can answer. A late COD parcel generates silence, then an NDR code, then a return. By the time the problem is visible in your dashboard the decision has already been taken in the buyer's head.</p>
+
+        <p>This is also why lateness interacts badly with every other risk factor. A first-time buyer on a late parcel in a lane with poor delivery performance is not three small risks; it is the same risk arriving three times.</p>
+
+        <h2 id="surfaces">Where the promise actually gets made</h2>
+
+        <p>Most stores believe they have not made a promise, because they never configured one. They have. The buyer assembles an expected date out of whatever the store showed them, and some of those surfaces are set by default.</p>
+
+        <p>Shopify itself can display delivery dates at checkout, in the order confirmation email, and on the thank-you and order status pages, either as predicted dates based on your own fulfilment history or as ranges calculated from the fulfilment time and transit times you configure, according to <a href="https://help.shopify.com/en/manual/fulfillment/setup/delivery-expectations/overview" target="_blank" rel="noreferrer">Shopify's documentation on fulfillment time and delivery dates</a>. If you have not set a fulfilment time, a shipping rate with no date attached can still show a stock description about shipping on the next business day — a promise you did not write and may not keep.</p>
+
+        <p>Beyond that, the promise leaks in from everywhere: a delivery line in the product description written two years ago, a "2–4 day delivery" badge in the theme, the shipping policy page, an ad creative, the WhatsApp reply a support agent sent, and the confirmation message sent by your COD verification flow. On a custom COD form the form itself is a surface, and whatever it says overrides everything the buyer read earlier because it is the last thing they saw.</p>
+
+        <p>Before you try to improve the promise, inventory it. List every place a date or duration appears, write down what each one currently claims, and find the contradictions. In most stores at least two of these surfaces disagree, and the buyer remembers the most optimistic one.</p>
+
+        <h2 id="building">Building a promise you can keep</h2>
+
+        <p>A delivery promise has exactly three components, and most stores get the first one wrong by being honest about the second two.</p>
+
+        <p><strong>Order-to-handover time.</strong> How long from the order landing to the parcel physically leaving with the courier — not to the label being generated. For a COD store this includes the verification step, and it is where the quiet days go: an order that waits for an OTP reply overnight has already spent a day of the promise before anyone picked an item off a shelf.</p>
+
+        <p><strong>Transit time by lane.</strong> Not the courier's marketing number. Your own measured first-attempt time for that courier, from that pickup location, to that zone. The spread between zones is wide enough that a single national figure is useless for both ends of it: it over-promises to the far lanes and under-promises to the near ones, losing orders at one end and trust at the other.</p>
+
+        <p><strong>A buffer, placed deliberately.</strong> Pick the figure you quote off the distribution, not the average. If you promise the average, you miss roughly half the time by definition. Promising around the point where most orders have landed — the bulk of the distribution rather than its midpoint — costs you a day of apparent speed and buys you a promise that is usually true.</p>
+
+        <p>Quote a range rather than a single date unless you have genuine confidence. "Arrives 24–27 December" is a promise you can keep; "Arrives 24 December" is a coin flip you have agreed to lose publicly. And give the range in dates rather than in days: "3–5 business days" requires the buyer to do arithmetic involving your holidays, and they will do it wrong in the direction that favours them.</p>
+
+        <h2 id="cutoff">The cut-off is the whole game</h2>
+
+        <p>Nothing improves a delivery promise as cheaply as a published cut-off that is actually enforced, because the single largest controllable component of a late COD delivery is usually the day lost before the parcel ever enters the network.</p>
+
+        <p>Decide the hour by which an order must be verified and packed to make today's pickup, work backwards from the courier's actual pickup window rather than the one on the contract, and then say it on the site: orders confirmed before this hour ship the same day. Three things follow.</p>
+
+        <p>The buyer gets a date they can check, which is the difference between a promise and a hope. Your warehouse gets a deadline, which is the difference between a queue and a shift. And your verification desk gets a priority order: an unverified order placed at 10am is worth chasing hard before the cut-off and much less hard after it, because after the cut-off it has already lost its day.</p>
+
+        <p>The cut-off also makes the weekend and holiday behaviour explicit, which is where promises usually break without anyone noticing. An order placed on Friday evening in a store that does not dispatch on Sunday has lost two days that the "3–5 days" badge never mentioned. Either exclude non-working days from the promise and say so, or widen the range on those days.</p>
+
+        <h2 id="measuring">Measuring promise accuracy</h2>
+
+        <p>The metric is simple and almost nobody tracks it: for each delivered or attempted order, the difference in days between the date you promised and the date of the first delivery attempt.</p>
+
+        <p>Build it once from two exports joined on order ID — the promised date or range from your own records, and the first-attempt date from the courier. Then look at three cuts of it.</p>
+
+        <p><strong>The hit rate.</strong> What share of orders got a first attempt on or before the promised date. This is the headline, and it is the number to put in the weekly review next to RTO rate, because it moves before RTO does.</p>
+
+        <p><strong>The shape of the misses.</strong> Average lateness hides the problem. A store that is one day late on most orders has a buffer problem, fixed by widening the range. A store that is on time on most orders and six days late on a tail has a lane or exception problem, fixed by finding the lane. The same average describes both.</p>
+
+        <p><strong>RTO rate against promise variance.</strong> Bucket orders by how late they were — on time, one to two days, three to five days, more than five — and compute RTO rate in each bucket. If the rate climbs with lateness in your own data, you now have an internal, defensible case for spending money on dispatch speed, and a rough figure for what each day of delay costs you. Do this on your own orders rather than borrowing anyone's benchmark; the shape of the curve differs by category, price point and how discretionary the purchase is.</p>
+
+        <p>Segment the hit rate by courier and by zone before you do anything else. A single national figure will tell you that you are mostly fine while one lane quietly produces most of the damage.</p>
+
+        <h2 id="lanes">Promises that differ by lane</h2>
+
+        <p>Once you have measured transit by zone, the obvious move is to stop quoting one number to the whole country. Shopify's manual delivery dates are calculated from the transit times set on your shipping rates, so rate zones are the lever: configure them to reflect what each zone actually takes, and the dates shown follow.</p>
+
+        <p>Two cases deserve their own treatment.</p>
+
+        <p><strong>ODA and remote pincodes.</strong> Out-of-delivery-area destinations run on a different clock, often with a handover to a last-mile partner and a longer attempt cycle. Promising the standard range into an ODA pincode is a scheduled failure. Either widen the range for those pincodes or, if the economics are already marginal there, restrict COD rather than ship a promise you know is wrong.</p>
+
+        <p><strong>Peak season.</strong> Transit times stretch during festive peaks and so does your own handover time. A promise built on October data and left running through a peak will miss for weeks. Widen the range before the peak rather than apologising through it, and narrow it again afterwards.</p>
+
+        <h2 id="breaks">When you have already broken it</h2>
+
+        <p>Some orders will miss, and the window between knowing and the rider knocking is the cheapest place to intervene in the entire COD lifecycle. The parcel is still in the network, the buyer has not yet refused, and a message costs almost nothing.</p>
+
+        <p>Set a trigger on the gap rather than on a courier status: when an order passes its promised date without a first attempt, it goes on a list. What you do with the list depends on how late it is.</p>
+
+        <p>A day or two late, a short proactive message that names the new expected date is usually enough, and it is strictly better than silence — the buyer who hears from you keeps a reason to accept, and the one who hears nothing starts to suspect the order was never real. Keep the message factual and specific; a vague apology without a date invites the reply you do not want.</p>
+
+        <p>Materially late, and on something bought for an occasion, the honest move is to ask. A message that offers to hold the parcel, reship later, or cancel before it reaches the door gives you something a refusal never does: a decision taken early enough to stop the return leg. A customer who cancels on day five costs you one forward leg if you can intercept the parcel; the same customer refusing on day eight costs you both legs, the handling and a write-down.</p>
+
+        <p>The cases worth escalating hardest are the ones where lateness and value coincide. A high-value order that has gone past its promise is the single most expensive parcel in your network, and it is worth a phone call rather than a template.</p>
+
+        <h2 id="first">What to change first</h2>
+
+        <p>In order, because the first two cost nothing.</p>
+
+        <p>Audit every surface that states a date or duration and make them agree. Then publish a cut-off and enforce it, including the weekend rule. Then measure the promise-versus-attempt gap for one settled month and segment it by courier and zone. Only then start widening or tightening ranges, because before you have the measurement you are guessing at the buffer.</p>
+
+        <p>The thing to resist is the instinct to compete on the promise itself. A shorter promise does lift conversion, and on COD it lifts refusals at the same time — and a refusal costs both freight legs against a conversion that was never worth full margin. The promise you want is the shortest one you can actually hit, not the shortest one a competitor's product page displays.</p>
+
+        <p>COD King's part in this is mostly on the front half of the clock: verification that resolves fast enough to make the same-day cut-off, prepaid conversion offers at the point of order, and rules that keep COD off the lanes where the promise cannot be kept. The measurement — promised date against first attempt — is yours to build from your Shopify and courier exports, and it is worth building first, because it is what tells you whether any of the rest helped.</p>
+      </div>
+    </div>
+
+    <div className="ck-col-right"><div className="ck-sticky"><div className="ck-toc-label">On this page</div><div className="ck-toc"><a href="#why">Lateness on COD</a><a href="#surfaces">Where the promise is made</a><a href="#building">Building a keepable promise</a><a href="#cutoff">The cut-off</a><a href="#measuring">Measuring accuracy</a><a href="#lanes">Promises by lane</a><a href="#breaks">When you break it</a><a href="#first">What to change first</a></div><div className="ck-cta"><input type="email" placeholder="Email address" /><a href="https://codking.tech" className="ck-btn-primary">Start for free</a><a href="https://codking.tech" className="ck-btn-secondary">Contact sales</a></div></div></div>
+  </div>
+
+  <div className="ck-footer">
+    <div className="ck-footer-inner">
+      <div className="ck-footer-brand">
+        <div className="ck-footer-logo">COD King</div>
+        <p className="ck-footer-tagline">Practical guides, strategies, and product insights for Shopify merchants managing Cash on Delivery.</p>
+      </div>
+
+      <div className="ck-footer-cols">
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">Blog</div>
+          <a href="/blog">All articles</a>
+          <a href="/blog/delivery-promise-cod-rto">The Delivery Promise and the Refused Parcel</a>
+          <a href="/blog/cod-unit-economics">What a COD Order Actually Earns You</a>
+          <a href="/blog/cod-king-vs-codify">COD King vs Codify COD & OTP</a>
+          <a href="/blog/weekly-cod-operations-review">The Weekly COD Review</a>
+          <a href="/blog/cod-phone-number-quality">Phone Number Quality for COD Orders</a>
+          <a href="/blog/first-mile-pickup-failures">Pickup Failures and Manifest Discipline</a>
+          <a href="/blog/lost-damaged-shipment-claims">Lost and Damaged COD Shipments</a>
+          <a href="/blog/oda-pincodes-cod-orders">ODA Pincodes and COD Orders</a>
+          <a href="/blog/cod-confirmation-desk">Running a COD Confirmation Desk</a>
+          <a href="/blog/verify-all-vs-risk-based-cod-verification">Verify Every COD Order, or Only the Risky Ones?</a>
+          <a href="/blog/cod-inventory-planning">Inventory Planning for a COD Business</a>
+          <a href="/blog/post-dispatch-communication-cod">The Dispatch-to-Delivery Window</a>
+          <a href="/blog/partial-payment-vs-full-prepaid">Partial Payment or Full Prepaid</a>
+          <a href="/blog/digital-cod-collection">Collecting COD Digitally at the Doorstep</a>
+          <a href="/blog/cod-verification-message-deliverability">Why COD Verification Messages Don't Arrive</a>
+          <a href="/blog/rto-by-acquisition-channel">RTO by Acquisition Channel</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs Cashfree CODFIRM</a>
+          <a href="/blog/cod-remittance-reconciliation">COD Remittance Reconciliation</a>
+          <a href="/blog/shopify-automation-cod-operations">Automating COD Operations</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing for COD Operations</a>
+          <a href="/blog/courier-ndr-reason-codes">Courier NDR Reason Codes</a>
+          <a href="/blog/understanding-cod-verification">Understanding COD Verification</a>
+          <a href="/blog/reduce-rto-for-cod-orders">How to Reduce RTO for COD Orders</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging and COD Refusals</a>
+          <a href="/blog/cod-returns-qc-restocking">COD Returns QC and Restocking</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange or Refund on a COD Order</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat COD Buyers</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing and COD Returns</a>
+          <a href="/blog/cod-fraud-repeat-offenders">COD Fraud and Repeat Refusers</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/address-quality-cod-orders">Address Quality for COD Orders</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">COD Pincode Serviceability</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 and Tier-3 COD Operations</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed for COD Orders</a>
+          <a href="/blog/cod-return-cost-reverse-logistics">What a COD Return Costs</a>
+          <a href="/blog/festive-season-cod-operations">Running COD Through a Festive Peak</a>
+          <a href="/blog/rto-benchmarks-india">RTO Benchmarks for Indian D2C</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid Conversion</a>
+          <a href="/blog/prepaid-incentive-design">Designing a Prepaid Incentive</a>
+          <a href="/blog/partial-cod-payment-advance-amount">How Much COD Advance to Collect</a>
+          <a href="/blog/courier-weight-disputes">Courier Weight Disputes</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Best COD Verification Apps</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Native Checkout vs COD Form</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">How to Reduce COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization for Shopify Stores</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options for Indian E-commerce</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycles and Cash Flow</a>
+          <a href="/blog/cod-order-value-thresholds">COD Order Value Thresholds</a>
+        </div>
+
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">COD King</div>
+          <a href="https://apps.shopify.com/cash-on-delivery-cod-order-confirmation" target="_blank" rel="noreferrer">Shopify App Store</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-footer-bottom">© 2026 COD King</div>
+  </div>
+</div>
