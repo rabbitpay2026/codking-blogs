@@ -1,0 +1,247 @@
+---
+title: "When a Lane Goes Down"
+sidebarTitle: "Disruption Playbook"
+description: "Floods, strikes, embargoes and carrier outages do not announce themselves in your Shopify admin. They arrive as a quiet pile of parcels that stopped scanning. A practical playbook for the three queues a COD store has to triage when a lane closes, and for the backlog week after it reopens."
+mode: "custom"
+public: true
+isPublic: true
+hideFooterPagination: true
+tag: "COD & RTO"
+---
+
+<div className="ck-shell">
+  <a href="/blog" className="ck-back">← All articles</a>
+
+  <div className="ck-head">
+    <div className="ck-eyebrow">COD & RTO · December 2026</div>
+    <h1 className="ck-title">When a Lane Goes Down</h1>
+    <div className="ck-readtime">11 minutes read</div>
+  </div>
+
+  <div className="ck-layout">
+    <div className="ck-col-left">
+      <div className="ck-sticky">
+        <div className="ck-author-mount" data-category="COD & RTO" data-slug="cod-operations-disruptions" />
+
+        <div className="ck-navlabel" style={{marginTop:'32px',paddingTop:'24px',borderTop:'1px solid var(--ck-border)'}}>COD & RTO</div>
+
+        <div className="ck-nav">
+          <a href="/blog/cod-operations-disruptions" className="is-current">Disruption Playbook</a>
+          <a href="/blog/delivery-promise-cod-rto">Delivery Promise & RTO</a>
+          <a href="/blog/cod-unit-economics">COD Unit Economics</a>
+          <a href="/blog/weekly-cod-operations-review">Weekly COD Review</a>
+          <a href="/blog/cod-phone-number-quality">Phone Number Quality</a>
+          <a href="/blog/first-mile-pickup-failures">First-Mile Pickups</a>
+          <a href="/blog/oda-pincodes-cod-orders">ODA Pincodes</a>
+          <a href="/blog/cod-confirmation-desk">COD Confirmation Desk</a>
+          <a href="/blog/cod-inventory-planning">Inventory Planning</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Payments & Pricing</div>
+
+        <div className="ck-nav">
+          <a href="/blog/lost-damaged-shipment-claims">Lost & Damaged Claims</a>
+          <a href="/blog/digital-cod-collection">Digital COD Collection</a>
+          <a href="/blog/cod-remittance-reconciliation">Remittance Reconciliation</a>
+          <a href="/blog/prepaid-incentive-design">Prepaid Incentive Design</a>
+          <a href="/blog/courier-weight-disputes">Weight Disputes</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid</a>
+          <a href="/blog/partial-cod-payment-advance-amount">COD Advance Amount</a>
+          <a href="/blog/cod-order-value-thresholds">COD Value Thresholds</a>
+        </div>
+
+        <div className="ck-navlabel" style={{marginTop:'24px'}}>Tooling & Checkout</div>
+
+        <div className="ck-nav">
+          <a href="/blog/cod-king-vs-codify">COD King vs Codify</a>
+          <a href="/blog/verify-all-vs-risk-based-cod-verification">Verify All vs Risk-Based</a>
+          <a href="/blog/partial-payment-vs-full-prepaid">Partial vs Full Prepaid</a>
+          <a href="/blog/cod-verification-message-deliverability">Verification Deliverability</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs CODFIRM</a>
+          <a href="/blog/shopify-automation-cod-operations">COD Automation Rules</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Choosing a COD App</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-col-main">
+      <div className="ck-cover ck-cover--rto" style={{background:'#F1ECFF','--ck-cover-fg':'#2A1E5C','--ck-cover-accent':'#734DFF',aspectRatio:'2 / 1'}}><div className="ck-cover-art"><svg viewBox="0 0 680 340" style={{width:'100%'}} xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A decision flow for a disrupted lane. One trigger, a lane or region flagged non-serviceable, splits into three queues: parcels already in transit, parcels packed but not yet picked up, and new orders still arriving at checkout. Each queue has its own two actions."><g fontFamily="system-ui, -apple-system, sans-serif"><text x="20" y="28" fontSize="13" fontWeight="700" fill="#667085" letterSpacing="1.4">ONE TRIGGER, THREE QUEUES</text><rect x="190" y="46" width="300" height="44" rx="10" fill="#734DFF" /><text x="340" y="74" fontSize="13" fontWeight="700" fill="#FFFFFF" textAnchor="middle">Lane or region flagged non-serviceable</text><path d="M340 90 L340 110 L120 110 L120 130" fill="none" stroke="#3613B6" strokeWidth="2" /><path d="M340 90 L340 130" fill="none" stroke="#3613B6" strokeWidth="2" /><path d="M340 90 L340 110 L560 110 L560 130" fill="none" stroke="#3613B6" strokeWidth="2" /><rect x="20" y="130" width="200" height="42" rx="8" fill="#FFFFFF" stroke="#734DFF" strokeWidth="2" /><text x="120" y="156" fontSize="12" fontWeight="700" fill="#111111" textAnchor="middle">Already in transit</text><rect x="240" y="130" width="200" height="42" rx="8" fill="#FFFFFF" stroke="#734DFF" strokeWidth="2" /><text x="340" y="156" fontSize="12" fontWeight="700" fill="#111111" textAnchor="middle">Packed, not picked up</text><rect x="460" y="130" width="200" height="42" rx="8" fill="#FFFFFF" stroke="#734DFF" strokeWidth="2" /><text x="560" y="156" fontSize="12" fontWeight="700" fill="#111111" textAnchor="middle">New orders at checkout</text><text x="20" y="200" fontSize="12" fill="#2A1E5C">1. Hold, do not auto-RTO</text><text x="20" y="222" fontSize="12" fill="#2A1E5C">2. Message with a new date</text><text x="240" y="200" fontSize="12" fill="#2A1E5C">1. Stop the manifest</text><text x="240" y="222" fontSize="12" fill="#2A1E5C">2. Re-route or park</text><text x="460" y="200" fontSize="12" fill="#2A1E5C">1. Block COD in the lane</text><text x="460" y="222" fontSize="12" fill="#2A1E5C">2. Widen the promise</text><rect x="20" y="258" width="640" height="52" rx="10" fill="#7CD548" opacity="0.18" /><text x="40" y="282" fontSize="12" fontWeight="700" fill="#2A1E5C">On restart: release the backlog in waves, oldest orders re-verified first</text><text x="40" y="300" fontSize="11" fill="#667085">A parcel that sat for ten days is a different risk from the one you packed yesterday</text></g></svg></div></div>
+      <div className="ck-summary"><div className="ck-summary-label">Summary</div><p>A disruption is not one problem. It is three queues with three different owners — parcels in the network, parcels in your warehouse, and orders still arriving — plus a backlog week after the lane reopens that does more RTO damage than the closure itself. Decide the triage rules while nothing is on fire, because the window to act is the two days before everyone notices.</p></div>
+
+      <div className="ck-body">
+        <p className="ck-lede">Every Indian D2C operator has lived this week. Rain in Chennai, a transport strike in Punjab, a hub fire, a political shutdown, a carrier's system outage, an election-week embargo on cash movement. Nothing appears in Shopify. Orders keep converting, labels keep printing, the pickup still happens. Then four days later a cluster of parcels has not scanned since the origin hub, the support inbox fills with one question, and a week after that your RTO rate for the month is ruined — not by the closure, but by what you did on autopilot while it was happening.</p>
+
+        <h2 id="cod">Why a disruption costs more on COD</h2>
+
+        <p>On a prepaid book, a regional disruption is an annoyance. The money is collected, the goods are yours to deliver late, and the worst case is a refund on a small tail of impatient buyers. On a COD book, the same event is a compounding loss, for three reasons.</p>
+
+        <p><strong>Every delayed parcel is an unexercised option to walk away.</strong> The buyer has paid nothing. Each extra day the parcel sits in a stranded hub raises the chance that the reason for buying has passed, the item was bought elsewhere, or the household budget has moved on. The parcel does not just arrive late; it arrives to a decision that has already been made.</p>
+
+        <p><strong>Cash is physically harder to move than goods.</strong> Some disruptions affect delivery, and some affect collection and remittance separately. Banking holidays, currency-handling restrictions and local cash shortages can leave a courier willing to attempt delivery but unable to settle the COD float on the usual cycle, which hits your working capital at exactly the moment your dispatch volume is also wrong.</p>
+
+        <p><strong>The failure mode is a return, not a complaint.</strong> A late prepaid parcel produces a ticket. A late COD parcel produces an NDR, then a second attempt into the same disrupted lane, then an RTO — and you pay forward freight, return freight, handling and a restocking cost on an order that earned you nothing. The cost of inaction during a disruption is paid about three weeks later, in a line item that looks like ordinary RTO.</p>
+
+        <h2 id="shape">The four shapes, and why the distinction matters</h2>
+
+        <p>"The courier is down" is not actionable. These are, and each has a different correct response.</p>
+
+        <p><strong>Destination-side.</strong> Floods, cyclones, a local shutdown, communal tension, a long festival closure in a particular district. Deliveries into a set of pincodes stop; everything else is normal. The right move is narrow and surgical: stop COD into those pincodes, hold what is already in the network, keep the rest of the country running untouched.</p>
+
+        <p><strong>Origin-side.</strong> A strike or flood where your warehouse sits, a pickup rider shortage, a building or estate closure. Nothing is wrong with the destinations; you simply cannot hand parcels over. Here the destination rules stay as they are and the lever is the promise — widen delivery dates, be honest about dispatch, and protect the oldest unverified orders first.</p>
+
+        <p><strong>Network-side.</strong> A hub fire, a sorting-centre closure, an air network disruption, a carrier's IT outage. One courier is impaired while others in the same lanes work normally. This is the only shape where re-routing to a second courier is the primary answer rather than a nice idea.</p>
+
+        <p><strong>Systemic.</strong> Fuel shortages, a national transporter strike, a peak that has overwhelmed the whole network. Everything slows at once; there is nowhere to re-route to. The only real levers are intake — fewer, better orders — and expectation management.</p>
+
+        <p>The practical value of naming the shape is that it tells you which of the three queues in the diagram above you are allowed to ignore. A destination-side event does not need a manifest freeze. An origin-side event does not need pincode blocks. Teams that skip this step tend to apply all the controls at once, which is how a two-day local event turns into a week of lost national revenue.</p>
+
+        <h2 id="detect">Detecting it before your customers do</h2>
+
+        <p>Most stores learn about a disruption from their own support inbox, which is several days too late. There are three earlier signals, and all three are free.</p>
+
+        <p><strong>The scan-gap report.</strong> This is the one that matters. Once a day, list every in-transit shipment whose last courier scan is older than your normal transit time for that lane — not older than some fixed figure, but older than what that courier usually takes to that zone. Group the list by destination city and by origin hub. A disruption shows up as a cluster long before it shows up as a complaint, because a stranded hub produces dozens of parcels whose last scan is the same location and the same timestamp window. One stale parcel is noise; thirty stale parcels sharing a hub is an event.</p>
+
+        <p><strong>Carrier and aggregator advisories.</strong> Couriers and aggregators publish service alerts, and some maintain a standing page for them — <a href="https://shadowfax.in/alertpage" target="_blank" rel="noreferrer">Shadowfax, for instance, keeps a public alerts page</a>. Find the equivalent page or mailing list for each carrier you use and put it where an operations person actually looks, because these notices usually precede the scan gap by a day. Treat them as the earliest warning and the scan-gap report as confirmation, not the other way round — advisories are written conservatively and sometimes arrive after the trucks have already stopped.</p>
+
+        <p><strong>Serviceability feed changes.</strong> If your aggregator exposes pincode serviceability, a daily diff of it is a disruption detector you already pay for. Pincodes that were COD-serviceable yesterday and are not today are the exact set you should be blocking at checkout, and the change usually lands before any human tells you.</p>
+
+        <p>Set a threshold in advance that converts signal into action — a count of stale parcels per hub per day that triggers the playbook — so the decision does not wait for someone senior to form an opinion.</p>
+
+        <h2 id="triage">Queue one: the parcels already moving</h2>
+
+        <p>These are the most expensive and the most neglected. They are in a network you do not control, attached to buyers who are not being told anything.</p>
+
+        <p>The first rule is to suppress automation. Most COD stores run NDR automation that fires reattempt requests and, after a set number of failures, lets the shipment go to RTO. During a disruption that automation is actively harmful: it burns the reattempt allowance on days when no vehicle is moving, and it converts a temporary closure into permanent returns. Add a kill switch keyed to a lane or pincode set, so that flagged shipments stop auto-escalating and go onto a manual list instead. Many NDRs raised during a disruption are not buyer behaviour at all — they are network behaviour recorded against the buyer's address, and treating them as refusals is how a clean customer ends up on your blocklist.</p>
+
+        <p>The second rule is that silence is the expensive option. A buyer who hears nothing assumes the order is lost and treats the eventual knock as an unwanted surprise. A short, specific message — the parcel is held because of the situation in their area, it has not been lost, here is the new expected window — costs nothing and converts a future refusal into a delayed acceptance. Name the reason plainly. Vague apologies invite the reply you do not want.</p>
+
+        <p>The third rule is to pick off the tail deliberately. Sort the stranded list by order value. The top slice is worth a phone call and an explicit choice: hold it, reship it later, or cancel it now before it travels back. A customer who cancels while the parcel is parked costs you one leg; the same customer refusing it a fortnight later costs you both legs plus handling.</p>
+
+        <h2 id="intake">Queue two and three: the manifest and the checkout</h2>
+
+        <p>Parcels that are packed but not yet handed over are the easiest money you will save all month, because they are still in a building you control. Pull them from the manifest, park them physically in a marked area so nobody reintroduces them, and decide once a day whether to hold or re-route them. The discipline that matters is physical — a stack that stays on the normal outbound bench will leave on the normal outbound truck.</p>
+
+        <p>New orders are the other side of the same valve. For a destination-side event, the correct response is to stop offering COD into the affected pincodes rather than to stop selling into them. Prepaid orders are far less exposed to delay, because the money is already yours and a late prepaid parcel costs you patience rather than both freight legs. Keeping the store open on prepaid while closing COD is almost always better than a blanket block, and much better than taking COD orders you already know you cannot deliver this week.</p>
+
+        <p>Whatever you do at the checkout, change the delivery promise to match. A disruption with an unchanged delivery date is a promise you have decided to break in advance, and the resulting refusals are yours rather than the weather's.</p>
+
+        <p>Write the block as a rule with an expiry, not as a permanent entry on a list. The single most common operational scar from a disruption is a set of pincodes that got blocked during a flood in 2024 and were never unblocked, quietly costing revenue for years because nobody remembers who added them or why. Every emergency block needs a date and an owner from the moment it is created.</p>
+
+        <h2 id="restart">The restart is more dangerous than the closure</h2>
+
+        <p>When the lane reopens, the instinct is to release everything at once. This is the single most reliable way to turn a disruption into an RTO spike.</p>
+
+        <p>The backlog is not a normal day's volume. It is a pile of orders of wildly different ages, delivered into a network that is simultaneously clearing everybody else's backlog, to buyers who placed the order a week or two ago and have had time to change their mind. Three things follow.</p>
+
+        <p><strong>Re-verify the oldest orders before they ship.</strong> An order confirmed twelve days ago is not a confirmed order any more. A short re-confirmation on the stale slice — a WhatsApp message that asks for a yes before dispatch — is cheap, and the ones who say no are the cheapest returns you will ever avoid, because they never leave the building. Set the age threshold at roughly the point where your own data shows acceptance falling off, and if you do not have that data yet, start at a week and refine.</p>
+
+        <p><strong>Release in waves, oldest first, sized to the lane's real capacity.</strong> A courier that has just reopened is not running at full speed. Dumping a fortnight of parcels into it produces slow transit and second-order NDRs, which look like buyer refusals in your dashboard and are not.</p>
+
+        <p><strong>Expect the attempt profile to be wrong for a fortnight.</strong> Riders are clearing their own backlogs, attempts are bunched, and NDR codes during this period are less reliable than usual. Do not use restart-period data to judge couriers, to tune your risk scoring, or to decide a customer is a repeat refuser. Mark the window in your records so that the weekly review knows to read those two weeks differently.</p>
+
+        <h2 id="cost">Who pays for the disruption</h2>
+
+        <p>Some of the cost is contractual and worth knowing before you negotiate rather than after.</p>
+
+        <p>Carriers price disruption into their tariffs, and those charges are stickier than the disruptions that produced them. Blue Dart's own page on its Emergency Situation Surcharge describes a temporary 25% surcharge applied to freight and COD charges across its products, in effect from 1 April 2020 and, as that page read when this article was written on 22 December 2026, still stated as applying until further notice. Whatever your carrier's equivalent, read the clause: ask what triggers it, what base it applies to, and what ends it.</p>
+
+        <p>Second, understand what force majeure does to your service-level claims. Most contracts suspend transit-time guarantees during declared disruptions, which means the late deliveries you are absorbing are not claimable and the weight of recovery sits entirely with you. That is not unreasonable, but it should inform how fast you re-route rather than wait.</p>
+
+        <p>Third, separate disruption losses in your own books. If an RTO wave caused by a two-week closure is reported as ordinary RTO, you will draw the wrong conclusions in two places: you will under-react to the structural RTO you actually have, and you will over-react to a month that was not representative. Tag the affected orders at the time, while the lane list still exists. Nobody reconstructs this accurately three months later.</p>
+
+        <h2 id="playbook">Write it before you need it</h2>
+
+        <p>The reason most stores handle disruptions badly is not that the decisions are hard. It is that they are made at 11pm by whoever noticed, without authority to stop the manifest or block a region. A one-page playbook fixes most of it. It needs five things.</p>
+
+        <p>A trigger — the number of stale parcels per hub, or an advisory from a named carrier, that starts the process. An owner, by name, who can block pincodes and stop a manifest without asking. A default set of actions per disruption shape, so nobody debates the basics in the first hour. A communication template per queue, already written and already approved, because the messages that work are the ones that go out on day one. And an expiry rule, so every block, every hold and every widened delivery promise has a review date attached.</p>
+
+        <p>Then rehearse it once on a small event. The time to find out that nobody has permission to turn off NDR automation is during a two-day local strike, not during a flood.</p>
+
+        <p>Most of this is operational discipline that no app can do for you. Where COD King fits is the checkout end of it: COD rules that can be switched off for a set of pincodes while prepaid stays open, and verification that lets you re-confirm a stale backlog before it ships rather than discovering the cancellations at the door. The detection, the triage and the restart sequencing are yours, and they are where the money is.</p>
+      </div>
+    </div>
+
+    <div className="ck-col-right"><div className="ck-sticky"><div className="ck-toc-label">On this page</div><div className="ck-toc"><a href="#cod">Why it costs more on COD</a><a href="#shape">The four shapes</a><a href="#detect">Detecting it early</a><a href="#triage">Parcels already moving</a><a href="#intake">Manifest and checkout</a><a href="#restart">The restart</a><a href="#cost">Who pays</a><a href="#playbook">Write it first</a></div><div className="ck-cta"><input type="email" placeholder="Email address" /><a href="https://codking.tech" className="ck-btn-primary">Start for free</a><a href="https://codking.tech" className="ck-btn-secondary">Contact sales</a></div></div></div>
+  </div>
+
+  <div className="ck-footer">
+    <div className="ck-footer-inner">
+      <div className="ck-footer-brand">
+        <div className="ck-footer-logo">COD King</div>
+        <p className="ck-footer-tagline">Practical guides, strategies, and product insights for Shopify merchants managing Cash on Delivery.</p>
+      </div>
+
+      <div className="ck-footer-cols">
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">Blog</div>
+          <a href="/blog">All articles</a>
+          <a href="/blog/cod-operations-disruptions">When a Lane Goes Down</a>
+          <a href="/blog/delivery-promise-cod-rto">The Delivery Promise and the Refused Parcel</a>
+          <a href="/blog/cod-unit-economics">What a COD Order Actually Earns You</a>
+          <a href="/blog/cod-king-vs-codify">COD King vs Codify COD & OTP</a>
+          <a href="/blog/weekly-cod-operations-review">The Weekly COD Review</a>
+          <a href="/blog/cod-phone-number-quality">Phone Number Quality for COD Orders</a>
+          <a href="/blog/first-mile-pickup-failures">Pickup Failures and Manifest Discipline</a>
+          <a href="/blog/lost-damaged-shipment-claims">Lost and Damaged COD Shipments</a>
+          <a href="/blog/oda-pincodes-cod-orders">ODA Pincodes and COD Orders</a>
+          <a href="/blog/cod-confirmation-desk">Running a COD Confirmation Desk</a>
+          <a href="/blog/verify-all-vs-risk-based-cod-verification">Verify Every COD Order, or Only the Risky Ones?</a>
+          <a href="/blog/cod-inventory-planning">Inventory Planning for a COD Business</a>
+          <a href="/blog/post-dispatch-communication-cod">The Dispatch-to-Delivery Window</a>
+          <a href="/blog/partial-payment-vs-full-prepaid">Partial Payment or Full Prepaid</a>
+          <a href="/blog/digital-cod-collection">Collecting COD Digitally at the Doorstep</a>
+          <a href="/blog/cod-verification-message-deliverability">Why COD Verification Messages Don't Arrive</a>
+          <a href="/blog/rto-by-acquisition-channel">RTO by Acquisition Channel</a>
+          <a href="/blog/cod-king-vs-cashfree-codfirm">COD King vs Cashfree CODFIRM</a>
+          <a href="/blog/cod-remittance-reconciliation">COD Remittance Reconciliation</a>
+          <a href="/blog/shopify-automation-cod-operations">Automating COD Operations</a>
+          <a href="/blog/seasonal-staffing-cod-operations">Seasonal Staffing for COD Operations</a>
+          <a href="/blog/courier-ndr-reason-codes">Courier NDR Reason Codes</a>
+          <a href="/blog/understanding-cod-verification">Understanding COD Verification</a>
+          <a href="/blog/reduce-rto-for-cod-orders">How to Reduce RTO for COD Orders</a>
+          <a href="/blog/packaging-damage-cod-refusals">Packaging and COD Refusals</a>
+          <a href="/blog/cod-returns-qc-restocking">COD Returns QC and Restocking</a>
+          <a href="/blog/cod-exchange-vs-refund">Exchange or Refund on a COD Order</a>
+          <a href="/blog/first-time-vs-repeat-cod-buyers">First-Time vs Repeat COD Buyers</a>
+          <a href="/blog/apparel-sizing-cod-returns">Apparel Sizing and COD Returns</a>
+          <a href="/blog/cod-fraud-repeat-offenders">COD Fraud and Repeat Refusers</a>
+          <a href="/blog/ndr-management-cod-orders">NDR Management</a>
+          <a href="/blog/courier-allocation-cod-orders">Courier Allocation</a>
+          <a href="/blog/address-quality-cod-orders">Address Quality for COD Orders</a>
+          <a href="/blog/cod-risk-scoring">COD Risk Scoring</a>
+          <a href="/blog/cod-pincode-serviceability">COD Pincode Serviceability</a>
+          <a href="/blog/cod-tier-2-tier-3-cities">Tier-2 and Tier-3 COD Operations</a>
+          <a href="/blog/dispatch-speed-cod-orders">Dispatch Speed for COD Orders</a>
+          <a href="/blog/cod-return-cost-reverse-logistics">What a COD Return Costs</a>
+          <a href="/blog/festive-season-cod-operations">Running COD Through a Festive Peak</a>
+          <a href="/blog/rto-benchmarks-india">RTO Benchmarks for Indian D2C</a>
+          <a href="/blog/cod-to-prepaid-conversion">COD to Prepaid Conversion</a>
+          <a href="/blog/prepaid-incentive-design">Designing a Prepaid Incentive</a>
+          <a href="/blog/partial-cod-payment-advance-amount">How Much COD Advance to Collect</a>
+          <a href="/blog/courier-weight-disputes">Courier Weight Disputes</a>
+          <a href="/blog/best-cod-verification-apps-shopify">Best COD Verification Apps</a>
+          <a href="/blog/in-house-ndr-vs-3pl">In-House NDR vs 3PL</a>
+          <a href="/blog/native-checkout-vs-cod-order-form">Native Checkout vs COD Form</a>
+          <a href="/blog/cod-king-vs-releasit">COD King vs Releasit</a>
+          <a href="/blog/cod-king-vs-hillteck">COD King vs HillTeck</a>
+          <a href="/blog/cod-king-vs-easysell">COD King vs EasySell</a>
+          <a href="/blog/cod-king-vs-kwik-cod">COD King vs Kwik COD</a>
+          <a href="/blog/whatsapp-vs-sms-vs-ivr-cod-verification">WhatsApp vs SMS vs IVR</a>
+          <a href="/blog/how-to-reduce-cod-cancellations">How to Reduce COD Cancellations</a>
+          <a href="/blog/shopify-checkout-optimization">Checkout Optimization for Shopify Stores</a>
+          <a href="/blog/payment-options-indian-ecommerce">Payment Options for Indian E-commerce</a>
+          <a href="/blog/cod-remittance-cycle-cash-flow">COD Remittance Cycles and Cash Flow</a>
+          <a href="/blog/cod-order-value-thresholds">COD Order Value Thresholds</a>
+        </div>
+
+        <div className="ck-footer-col">
+          <div className="ck-footer-head">COD King</div>
+          <a href="https://apps.shopify.com/cash-on-delivery-cod-order-confirmation" target="_blank" rel="noreferrer">Shopify App Store</a>
+        </div>
+      </div>
+    </div>
+
+    <div className="ck-footer-bottom">© 2026 COD King</div>
+  </div>
+</div>
